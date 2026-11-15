@@ -1319,6 +1319,41 @@
         0
       ],
       "hint": "str 三子音群；短母音後面的 /tʃ/ 拼成 tch。"
+    },
+    {
+      "number": "🏋️ 蹲；蹲下",
+      "word": "squat",
+      "ipa": "/skwɑt/",
+      "graphemes": [
+        "s",
+        "qu",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/s",
+        "kw",
+        "ɑ",
+        "t/"
+      ],
+      "phonics": [
+        "/s",
+        "kw",
+        "ŏ",
+        "t/"
+      ],
+      "tags": [
+        "cluster",
+        "digraph",
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "squ- 發 /skw/；a 在 w 音後不規則發 /ŏ/。"
     }
   ]
 }

@@ -1348,6 +1348,41 @@
         0
       ],
       "hint": "nk 前的 n 發 /ŋ/；a 發短母音 ă。"
+    },
+    {
+      "number": "👥 小隊；小組",
+      "word": "squad",
+      "ipa": "/skwɑd/",
+      "graphemes": [
+        "s",
+        "qu",
+        "a",
+        "d"
+      ],
+      "phonemes": [
+        "/s",
+        "kw",
+        "ɑ",
+        "d/"
+      ],
+      "phonics": [
+        "/s",
+        "kw",
+        "ŏ",
+        "d/"
+      ],
+      "tags": [
+        "cluster",
+        "digraph",
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "squ- 發 /skw/；a 在 w 音後不規則發 /ŏ/。"
     }
   ]
 }

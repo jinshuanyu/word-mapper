@@ -678,6 +678,37 @@
         0
       ],
       "hint": "time 的複數；字尾 s 發 /z/。three times 三倍。"
+    },
+    {
+      "number": "🥛 夸脫（容量單位）",
+      "word": "quart",
+      "ipa": "/kwɔrt/",
+      "graphemes": [
+        "qu",
+        "ar",
+        "t"
+      ],
+      "phonemes": [
+        "/kw",
+        "ɔr",
+        "t/"
+      ],
+      "phonics": [
+        "/kw",
+        "or",
+        "t/"
+      ],
+      "tags": [
+        "digraph",
+        "rcontrolled",
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "qu 發 /kw/；ar 在 w 音後發 /or/（跟 quarter 一樣）。"
     }
   ]
 }

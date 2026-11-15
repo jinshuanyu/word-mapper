@@ -1385,6 +1385,40 @@
         0
       ],
       "hint": "短母音後面的 /tʃ/ 拼成 tch；a 發短母音 ă。"
+    },
+    {
+      "number": "🦑 魷魚",
+      "word": "squid",
+      "ipa": "/skwɪd/",
+      "graphemes": [
+        "s",
+        "qu",
+        "i",
+        "d"
+      ],
+      "phonemes": [
+        "/s",
+        "kw",
+        "ɪ",
+        "d/"
+      ],
+      "phonics": [
+        "/s",
+        "kw",
+        "ĭ",
+        "d/"
+      ],
+      "tags": [
+        "cluster",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "squ- 發 /skw/，qu 永遠一起發 /kw/；i 發短母音 ĭ。"
     }
   ]
 }

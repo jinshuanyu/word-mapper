@@ -1521,6 +1521,40 @@
         0
       ],
       "hint": "u 發短母音 ŭ。"
+    },
+    {
+      "number": "🫧 擠壓；壓扁",
+      "word": "squish",
+      "ipa": "/skwɪʃ/",
+      "graphemes": [
+        "s",
+        "qu",
+        "i",
+        "sh"
+      ],
+      "phonemes": [
+        "/s",
+        "kw",
+        "ɪ",
+        "ʃ/"
+      ],
+      "phonics": [
+        "/s",
+        "kw",
+        "ĭ",
+        "sh/"
+      ],
+      "tags": [
+        "cluster",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "squ- 發 /skw/；i 發短母音 ĭ；sh 發 /ʃ/。"
     }
   ]
 }

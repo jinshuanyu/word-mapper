@@ -1973,6 +1973,41 @@
         0
       ],
       "hint": "peach 的複數：ch 後加 es，多一個音節發 /ɪz/。"
+    },
+    {
+      "number": "🎃 南瓜類蔬菜；壓扁",
+      "word": "squash",
+      "ipa": "/skwɑʃ/",
+      "graphemes": [
+        "s",
+        "qu",
+        "a",
+        "sh"
+      ],
+      "phonemes": [
+        "/s",
+        "kw",
+        "ɑ",
+        "ʃ/"
+      ],
+      "phonics": [
+        "/s",
+        "kw",
+        "ŏ",
+        "sh/"
+      ],
+      "tags": [
+        "cluster",
+        "digraph",
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "squ- 發 /skw/；a 在 w 音後不規則發 /ŏ/（跟 wash 一樣）。"
     }
   ]
 }
