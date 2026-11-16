@@ -1229,6 +1229,40 @@
         0
       ],
       "hint": "短母音後面的 /tʃ/ 拼成 tch；i 發短母音 ĭ。"
+    },
+    {
+      "number": "🏀 唰地揮動；空心進球",
+      "word": "swish",
+      "ipa": "/swɪʃ/",
+      "graphemes": [
+        "s",
+        "w",
+        "i",
+        "sh"
+      ],
+      "phonemes": [
+        "/s",
+        "w",
+        "ɪ",
+        "ʃ/"
+      ],
+      "phonics": [
+        "/s",
+        "w",
+        "ĭ",
+        "sh/"
+      ],
+      "tags": [
+        "cluster",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "sw 子音群；i 發短母音 ĭ；sh 發 /ʃ/。"
     }
   ]
 }
