@@ -1,0 +1,820 @@
+{
+  "items": [
+    {
+      "number": "🛑 避免",
+      "word": "avoid",
+      "ipa": "/əˈvɔɪd/",
+      "graphemes": [
+        "a",
+        "v",
+        "oi",
+        "d"
+      ],
+      "phonemes": [
+        "ə",
+        "'v",
+        "ɔɪ",
+        "d"
+      ],
+      "phonics": [
+        "ə",
+        "'v",
+        "oi",
+        "d"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 弱化 /ə/；oi 對應 /ɔɪ/。"
+    },
+    {
+      "number": "🍲 煮沸",
+      "word": "boil",
+      "ipa": "/bɔɪl/",
+      "graphemes": [
+        "b",
+        "oi",
+        "l"
+      ],
+      "phonemes": [
+        "/b",
+        "ɔɪ",
+        "l/"
+      ],
+      "phonics": [
+        "/b",
+        "oi",
+        "l/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oi 發 /ɔɪ/。"
+    },
+    {
+      "number": "👦🏻男孩",
+      "word": "boy",
+      "ipa": "/bɔɪ/",
+      "graphemes": [
+        "b",
+        "oy"
+      ],
+      "phonemes": [
+        "/b",
+        "ɔɪ/"
+      ],
+      "phonics": [
+        "/b",
+        "oi/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        false,
+        false
+      ],
+      "hint": "oy 發雙母音 oi /ɔɪ/。"
+    },
+    {
+      "number": "🔀 選擇",
+      "word": "choice",
+      "ipa": "/tʃɔɪs/",
+      "graphemes": [
+        "ch",
+        "oi",
+        "ce"
+      ],
+      "phonemes": [
+        "/tʃ",
+        "ɔɪ",
+        "s/"
+      ],
+      "phonics": [
+        "/ch",
+        "oi",
+        "s/"
+      ],
+      "tags": [
+        "digraph",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ch 發 /tʃ/；oi 發 /ɔɪ/；ce 發 /s/。"
+    },
+    {
+      "number": "🌀 線圈；一捲",
+      "word": "coil",
+      "ipa": "/kɔɪl/",
+      "graphemes": [
+        "c",
+        "oi",
+        "l"
+      ],
+      "phonemes": [
+        "/k",
+        "ɔɪ",
+        "l/"
+      ],
+      "phonics": [
+        "/k",
+        "oi",
+        "l/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oi 發 /ɔɪ/。"
+    },
+    {
+      "number": "🪙 硬幣",
+      "word": "coin",
+      "ipa": "/kɔɪn/",
+      "graphemes": [
+        "c",
+        "oi",
+        "n"
+      ],
+      "phonemes": [
+        "/k",
+        "ɔɪ",
+        "n/"
+      ],
+      "phonics": [
+        "/k",
+        "oi",
+        "n/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oi 發 /oi/。"
+    },
+    {
+      "number": "🧑‍💻 雇用",
+      "word": "employ",
+      "ipa": "/ɪmˈplɔɪ/",
+      "graphemes": [
+        "e",
+        "m",
+        "p",
+        "l",
+        "oy"
+      ],
+      "phonemes": [
+        "/ɪ",
+        "m",
+        "'p",
+        "l",
+        "ɔɪ/"
+      ],
+      "phonics": [
+        "/ĭ",
+        "m",
+        "'p",
+        "l",
+        "oi/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -ploy；pl 混合音；oy 對應 /ɔɪ/。"
+    },
+    {
+      "number": "😊 享受",
+      "word": "enjoy",
+      "ipa": "/ɪnˈdʒɔɪ/",
+      "graphemes": [
+        "e",
+        "n",
+        "j",
+        "oy"
+      ],
+      "phonemes": [
+        "/ɪ",
+        "n",
+        "'dʒ",
+        "ɔɪ/"
+      ],
+      "phonics": [
+        "/ĭ",
+        "n",
+        "'j",
+        "oi/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -joy；j 對應 /dʒ/；oy 對應 /ɔɪ/；字尾母音加 -ed 發 /d/。"
+    },
+    {
+      "number": "🥫 鋁箔紙",
+      "word": "foil",
+      "ipa": "/fɔɪl/",
+      "graphemes": [
+        "f",
+        "oi",
+        "l"
+      ],
+      "phonemes": [
+        "/f",
+        "ɔɪ",
+        "l/"
+      ],
+      "phonics": [
+        "/f",
+        "oi",
+        "l/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oi 發 /ɔɪ/。"
+    },
+    {
+      "number": "🤝 加入",
+      "word": "join",
+      "ipa": "/dʒɔɪn/",
+      "graphemes": [
+        "j",
+        "oi",
+        "n"
+      ],
+      "phonemes": [
+        "/dʒ",
+        "ɔɪ",
+        "n/"
+      ],
+      "phonics": [
+        "/j",
+        "oi",
+        "n/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；j 對應 /dʒ/；oi 對應 /ɔɪ/；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "😊 喜悅",
+      "word": "joy",
+      "ipa": "/dʒɔɪ/",
+      "graphemes": [
+        "j",
+        "oy"
+      ],
+      "phonemes": [
+        "/dʒ",
+        "ɔɪ/"
+      ],
+      "phonics": [
+        "/-j",
+        "oi/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "j 發 /dʒ/；oy 發 /ɔɪ/。"
+    },
+    {
+      "number": "💧 潮濕的；濕潤的",
+      "word": "moist",
+      "ipa": "/mɔɪst/",
+      "graphemes": [
+        "m",
+        "oi",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/m",
+        "ɔɪ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/m",
+        "oi",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "vowel_team",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "oi 發 /ɔɪ/；字尾 st 子音群。"
+    },
+    {
+      "number": "🔊 噪音",
+      "word": "noise",
+      "ipa": "/nɔɪz/",
+      "graphemes": [
+        "n",
+        "oi",
+        "s",
+        "e"
+      ],
+      "phonemes": [
+        "/n",
+        "ɔɪ",
+        "z",
+        "-/"
+      ],
+      "phonics": [
+        "/n",
+        "oi",
+        "z",
+        "-/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "oi 發 /ɔɪ/；s 發 /z/，字尾 e 靜音。"
+    },
+    {
+      "number": "📢 吵鬧的",
+      "word": "noisy",
+      "ipa": "/ˈnɔɪzi/",
+      "graphemes": [
+        "n",
+        "oi",
+        "s",
+        "y"
+      ],
+      "phonemes": [
+        "/'n",
+        "ɔɪ",
+        "z",
+        "i/"
+      ],
+      "phonics": [
+        "/'n",
+        "oi",
+        "z",
+        "ē/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "oi 發 /ɔɪ/；s 發 /z/；y 字尾發 /i/。"
+    },
+    {
+      "number": "🛢️ 油",
+      "word": "oil",
+      "ipa": "/ɔɪl/",
+      "graphemes": [
+        "oi",
+        "l"
+      ],
+      "phonemes": [
+        "/ɔɪ",
+        "l/"
+      ],
+      "phonics": [
+        "/oi",
+        "l/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "oi 發 /ɔɪ/。"
+    },
+    {
+      "number": "👉 指向",
+      "word": "point",
+      "ipa": "/pɔɪnt/",
+      "graphemes": [
+        "p",
+        "oi",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/p",
+        "ɔɪ",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/p",
+        "oi",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "vowel_team",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；oi 對應 /ɔɪ/；字尾 t 加 -ed 發 /ɪd/。"
+    },
+    {
+      "number": "☠️ 毒藥",
+      "word": "poison",
+      "ipa": "/ˈpɔɪzən/",
+      "graphemes": [
+        "p",
+        "oi",
+        "s",
+        "o",
+        "n"
+      ],
+      "phonemes": [
+        "/'p",
+        "ɔɪ",
+        "z",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'p",
+        "oi",
+        "z",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 poi-；oi 對應 /oi/；s 發 /z/。"
+    },
+    {
+      "number": "🪨 土壤",
+      "word": "soil",
+      "ipa": "/sɔɪl/",
+      "graphemes": [
+        "s",
+        "oi",
+        "l"
+      ],
+      "phonemes": [
+        "/s",
+        "ɔɪ",
+        "l/"
+      ],
+      "phonics": [
+        "/s",
+        "oi",
+        "l/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oi 發 /ɔɪ/。"
+    },
+    {
+      "number": "🫘 黃豆",
+      "word": "soy",
+      "ipa": "/sɔɪ/",
+      "graphemes": [
+        "s",
+        "oy"
+      ],
+      "phonemes": [
+        "/s",
+        "ɔɪ/"
+      ],
+      "phonics": [
+        "/s",
+        "oi/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "oy 發 /ɔɪ/。"
+    },
+    {
+      "number": "🧴 醬油",
+      "word": "soy sauce",
+      "ipa": "/sɔɪ sɔs/",
+      "graphemes": [
+        "s",
+        "oy",
+        " ",
+        "s",
+        "au",
+        "ce"
+      ],
+      "phonemes": [
+        "/'s",
+        "ɔɪ",
+        "-",
+        "s",
+        "ɔ",
+        "s/"
+      ],
+      "phonics": [
+        "/'s",
+        "oi",
+        "-",
+        "s",
+        "aw",
+        "s/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "oy 發 /ɔɪ/；au 發 /ɔ/。"
+    },
+    {
+      "number": "🫘 黃豆（複數）",
+      "word": "soybeans",
+      "ipa": "/ˈsɔɪbinz/",
+      "graphemes": [
+        "s",
+        "oy",
+        "b",
+        "ea",
+        "n",
+        "s"
+      ],
+      "phonemes": [
+        "/'s",
+        "ɔɪ",
+        "b",
+        "i",
+        "n",
+        "z/"
+      ],
+      "phonics": [
+        "/'s",
+        "oi",
+        "b",
+        "ē",
+        "n",
+        "z/"
+      ],
+      "tags": [
+        "vowel_team",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "soy + beans；oy 發 /ɔɪ/，ea 發 /i/。"
+    },
+    {
+      "number": "🍌 腐壞；寵壞",
+      "word": "spoil",
+      "ipa": "/spɔɪl/",
+      "graphemes": [
+        "s",
+        "p",
+        "oi",
+        "l"
+      ],
+      "phonemes": [
+        "/s",
+        "p",
+        "ɔɪ",
+        "l/"
+      ],
+      "phonics": [
+        "/s",
+        "p",
+        "oi",
+        "l/"
+      ],
+      "tags": [
+        "vowel_team",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "sp 子音群；oi 發 /ɔɪ/。"
+    },
+    {
+      "number": "💪 辛苦工作",
+      "word": "toil",
+      "ipa": "/tɔɪl/",
+      "graphemes": [
+        "t",
+        "oi",
+        "l"
+      ],
+      "phonemes": [
+        "/t",
+        "ɔɪ",
+        "l/"
+      ],
+      "phonics": [
+        "/t",
+        "oi",
+        "l/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oi 發 /ɔɪ/。"
+    },
+    {
+      "number": "🚽 馬桶；廁所",
+      "word": "toilet",
+      "ipa": "/ˈtɔɪlət/",
+      "graphemes": [
+        "t",
+        "oi",
+        "l",
+        "e",
+        "t"
+      ],
+      "phonemes": [
+        "/'t",
+        "ɔɪ",
+        "l",
+        "ə",
+        "t/"
+      ],
+      "phonics": [
+        "/'t",
+        "oi",
+        "l",
+        "ə",
+        "t/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "oi 發 /ɔɪ/；e 弱化。"
+    },
+    {
+      "number": "🧸 玩具",
+      "word": "toy",
+      "ipa": "/tɔɪ/",
+      "graphemes": [
+        "t",
+        "oy"
+      ],
+      "phonemes": [
+        "/t",
+        "ɔɪ/"
+      ],
+      "phonics": [
+        "/t",
+        "oi/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "oy 發 /oi/（/ɔɪ/）。"
+    },
+    {
+      "number": "🗣️ 聲音",
+      "word": "voice",
+      "ipa": "/vɔɪs/",
+      "graphemes": [
+        "v",
+        "oi",
+        "ce"
+      ],
+      "phonemes": [
+        "/v",
+        "ɔɪ",
+        "s/"
+      ],
+      "phonics": [
+        "/v",
+        "oi",
+        "s/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oi 發 /ɔɪ/；ce 發 /s/。"
+    }
+  ]
+}

@@ -1,0 +1,1564 @@
+{
+  "items": [
+    {
+      "number": "📖 書",
+      "word": "book",
+      "ipa": "/bʊk/",
+      "graphemes": [
+        "b",
+        "oo",
+        "k"
+      ],
+      "phonemes": [
+        "/b",
+        "ʊ",
+        "k/"
+      ],
+      "phonics": [
+        "/b",
+        "oo",
+        "k/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oo 發短音 /ʊ/。"
+    },
+    {
+      "number": "📚 書櫃",
+      "word": "bookcase",
+      "ipa": "/ˈbʊkkeɪs/",
+      "graphemes": [
+        "b",
+        "oo",
+        "k",
+        "c",
+        "a",
+        "s",
+        "e"
+      ],
+      "phonemes": [
+        "/'b",
+        "ʊ",
+        "k",
+        "k",
+        "eɪ",
+        "s",
+        "-/"
+      ],
+      "phonics": [
+        "/'b",
+        "oo",
+        "k",
+        "k",
+        "ā",
+        "s",
+        "-/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "oo 發 /oo/ (短)。"
+    },
+    {
+      "number": "📚 書店",
+      "word": "bookstore",
+      "ipa": "/ˈbʊkˌstɔr/",
+      "graphemes": [
+        "b",
+        "oo",
+        "k",
+        "s",
+        "t",
+        "ore"
+      ],
+      "phonemes": [
+        "/'b",
+        "ʊ",
+        "k",
+        "s",
+        "t",
+        "ɔr/"
+      ],
+      "phonics": [
+        "/'b",
+        "oo",
+        "k",
+        "s",
+        "t",
+        "or/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "oo 發書本的短音 /oo/。"
+    },
+    {
+      "number": "👨‍🍳 煮",
+      "word": "cook",
+      "ipa": "/kʊk/",
+      "graphemes": [
+        "c",
+        "oo",
+        "k"
+      ],
+      "phonemes": [
+        "/k",
+        "ʊ",
+        "k/"
+      ],
+      "phonics": [
+        "/k",
+        "oo",
+        "k/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；oo 對應 /ʊ/；字尾無聲子音加 -ed 發 /t/。",
+      "audio": "audio/food-5/cook.mp3"
+    },
+    {
+      "number": "🍳 烹煮（過去式）",
+      "word": "cooked",
+      "ipa": "/kʊkt/",
+      "graphemes": [
+        "c",
+        "oo",
+        "k",
+        "ed"
+      ],
+      "phonemes": [
+        "/k",
+        "ʊ",
+        "k",
+        "t/"
+      ],
+      "phonics": [
+        "/k",
+        "oo",
+        "k",
+        "t/"
+      ],
+      "tags": [
+        "vowel_team",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "cook + ed；k 後的 ed 發 /t/。"
+    },
+    {
+      "number": "🍪 餅乾",
+      "word": "cookie",
+      "ipa": "/ˈkʊki/",
+      "graphemes": [
+        "c",
+        "oo",
+        "k",
+        "ie"
+      ],
+      "phonemes": [
+        "/'k",
+        "ʊ",
+        "k",
+        "i/"
+      ],
+      "phonics": [
+        "/'k",
+        "oo",
+        "k",
+        "ē/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "oo 發短音 /ʊ/；ie 發 /i/。"
+    },
+    {
+      "number": "🍪 餅乾（複數）",
+      "word": "cookies",
+      "ipa": "/ˈkʊkiz/",
+      "graphemes": [
+        "c",
+        "oo",
+        "k",
+        "ie",
+        "s"
+      ],
+      "phonemes": [
+        "/'k",
+        "ʊ",
+        "k",
+        "i",
+        "z/"
+      ],
+      "phonics": [
+        "/'k",
+        "oo",
+        "k",
+        "ē",
+        "z/"
+      ],
+      "tags": [
+        "vowel_team",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "cookie 的複數；ie 發 /i/，字尾 s 發 /z/。"
+    },
+    {
+      "number": "可以；能（過去式）",
+      "word": "could",
+      "ipa": "/kʊd/",
+      "graphemes": [
+        "c",
+        "ou",
+        "l",
+        "d"
+      ],
+      "phonemes": [
+        "/k",
+        "ʊ",
+        "-",
+        "d/"
+      ],
+      "phonics": [
+        "/k",
+        "oo",
+        "-",
+        "d/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "hint": "ou 發 oo /ʊ/；l 不發音。"
+    },
+    {
+      "number": "不能；無法（could not）",
+      "word": "couldn't",
+      "ipa": "/kʊdnt/",
+      "graphemes": [
+        "c",
+        "ou",
+        "l",
+        "d",
+        "n",
+        "'",
+        "t"
+      ],
+      "phonemes": [
+        "/k",
+        "ʊ",
+        "-",
+        "d",
+        "n",
+        " ",
+        "t/"
+      ],
+      "phonics": [
+        "/k",
+        "oo",
+        "-",
+        "d",
+        "n",
+        " ",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "audio": "audio/auxi/couldnt.mp3",
+      "hint": "could + not；ou 發 /ʊ/；l 與 ' 不發音。"
+    },
+    {
+      "number": "💊 治癒；治好",
+      "word": "cure",
+      "ipa": "/kjʊr/",
+      "graphemes": [
+        "c",
+        "u",
+        "r",
+        "e"
+      ],
+      "phonemes": [
+        "/k",
+        "jʊ",
+        "r",
+        "-/"
+      ],
+      "phonics": [
+        "/k",
+        "yoo",
+        "r",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "拼字 cu + re，發音接近 kyur /kjʊr/；u_e 在此發 /jʊ/（類似 yū），字尾 e 不發音。"
+    },
+    {
+      "number": "🤔 好奇的",
+      "word": "curious",
+      "ipa": "/ˈkjʊriəs/",
+      "graphemes": [
+        "c",
+        "u",
+        "r",
+        "i",
+        "ou",
+        "s"
+      ],
+      "phonemes": [
+        "/'k",
+        "jʊ",
+        "r",
+        "i",
+        "ə",
+        "s/"
+      ],
+      "phonics": [
+        "/'k",
+        "yoo",
+        "r",
+        "ē",
+        "ə",
+        "s/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "ur 發 /yʊr/；ou 發 /ə/。"
+    },
+    {
+      "number": "在…期間",
+      "word": "during",
+      "ipa": "/ˈdjʊrɪŋ/",
+      "graphemes": [
+        "d",
+        "u",
+        "r",
+        "i",
+        "ng"
+      ],
+      "phonemes": [
+        "/'d",
+        "ʊ",
+        "r",
+        "ɪ",
+        "ŋ/"
+      ],
+      "phonics": [
+        "/'d",
+        "oo",
+        "r",
+        "ĭ",
+        "ŋ/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "digraph"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "ur 發 oor /ʊr/；ng 發 /ŋ/。"
+    },
+    {
+      "number": "歐洲",
+      "word": "Europe",
+      "ipa": "/ˈjʊrəp/",
+      "graphemes": [
+        "Eu",
+        "r",
+        "o",
+        "p",
+        "e"
+      ],
+      "phonemes": [
+        "/'jʊ",
+        "r",
+        "ə",
+        "p",
+        "-/"
+      ],
+      "phonics": [
+        "/'yoo",
+        "r",
+        "ə",
+        "p",
+        "-/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "重音在 Eu；Eu 不規則對應 /jʊ/；o 弱化為 /ə/；字尾 e 不發音。"
+    },
+    {
+      "number": "🦶 腳",
+      "word": "foot",
+      "ipa": "/fʊt/",
+      "graphemes": [
+        "f",
+        "oo",
+        "t"
+      ],
+      "phonemes": [
+        "/f",
+        "ʊ",
+        "t/"
+      ],
+      "phonics": [
+        "/f",
+        "oo",
+        "t/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "oo 發 /ʊ/。"
+    },
+    {
+      "number": "🏈 美式足球",
+      "word": "football",
+      "ipa": "/ˈfʊtbɔl/",
+      "graphemes": [
+        "f",
+        "oo",
+        "t",
+        "b",
+        "a",
+        "ll"
+      ],
+      "phonemes": [
+        "/'f",
+        "ʊ",
+        "t",
+        "b",
+        "ɔ",
+        "l/"
+      ],
+      "phonics": [
+        "/'f",
+        "oo",
+        "t",
+        "b",
+        "aw",
+        "l/"
+      ],
+      "tags": [
+        "vowel_team",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "oo 在此發 /ʊ/（book 音）。"
+    },
+    {
+      "number": "🫄 飽的",
+      "word": "full",
+      "ipa": "/fʊl/",
+      "graphemes": [
+        "f",
+        "u",
+        "ll"
+      ],
+      "phonemes": [
+        "/f",
+        "ʊ",
+        "l/"
+      ],
+      "phonics": [
+        "/f",
+        "ʊ",
+        "l/"
+      ],
+      "tags": [
+        "cvc",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "u 不規則發 /ʊ/。"
+    },
+    {
+      "number": "👍 好的",
+      "word": "good",
+      "ipa": "/ɡʊd/",
+      "graphemes": [
+        "g",
+        "oo",
+        "d"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "ʊ",
+        "d/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "oo",
+        "d/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oo 發短音 /ʊ/。"
+    },
+    {
+      "number": "😇 善良",
+      "word": "goodness",
+      "ipa": "/ˈgʊdnəs/",
+      "graphemes": [
+        "g",
+        "oo",
+        "d",
+        "n",
+        "e",
+        "ss"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "ʊ",
+        "d",
+        "n",
+        "ə",
+        "s/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "oo",
+        "d",
+        "n",
+        "ə",
+        "s/"
+      ],
+      "tags": [
+        "floss",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 good-；oo 對應 /ʊ/；ss 為 floss。"
+    },
+    {
+      "number": "👀 看",
+      "word": "look",
+      "ipa": "/lʊk/",
+      "graphemes": [
+        "l",
+        "oo",
+        "k"
+      ],
+      "phonemes": [
+        "/l",
+        "ʊ",
+        "k/"
+      ],
+      "phonics": [
+        "/l",
+        "oo",
+        "k/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；oo 對應 /ʊ/；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "弄錯(過去式)",
+      "word": "mistook",
+      "ipa": "/mɪˈstʊk/",
+      "graphemes": [
+        "m",
+        "i",
+        "s",
+        "t",
+        "oo",
+        "k"
+      ],
+      "phonemes": [
+        "/m",
+        "ɪ",
+        "s",
+        "'t",
+        "ʊ",
+        "k/"
+      ],
+      "phonics": [
+        "/m",
+        "ĭ",
+        "s",
+        "'t",
+        "oo",
+        "k/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "oo 發 oo"
+    },
+    {
+      "number": "好看的",
+      "word": "nice looking",
+      "ipa": "/naɪs ˈlʊkɪŋ/",
+      "graphemes": [
+        "n",
+        "i",
+        "ce",
+        " ",
+        "l",
+        "oo",
+        "k",
+        "i",
+        "ng"
+      ],
+      "phonemes": [
+        "/'n",
+        "aɪ",
+        "s",
+        " ",
+        "'l",
+        "ʊ",
+        "k",
+        "ɪ",
+        "ŋ/"
+      ],
+      "phonics": [
+        "/'n",
+        "ī",
+        "s",
+        " ",
+        "'l",
+        "oo",
+        "k",
+        "ĭ",
+        "ŋ/"
+      ],
+      "tags": [
+        "open",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "nice 為 magic e；oo 發短音 /ʊ/。"
+    },
+    {
+      "number": "🏚 貧窮的",
+      "word": "poor",
+      "ipa": "/pʊr/",
+      "graphemes": [
+        "p",
+        "oo",
+        "r"
+      ],
+      "phonemes": [
+        "/p",
+        "ʊ",
+        "r/"
+      ],
+      "phonics": [
+        "/p",
+        "oo",
+        "r/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oor 發 /oor/。"
+    },
+    {
+      "number": "🚗 拉",
+      "word": "pull",
+      "ipa": "/pʊl/",
+      "graphemes": [
+        "p",
+        "u",
+        "ll"
+      ],
+      "phonemes": [
+        "/p",
+        "ʊ",
+        "l/"
+      ],
+      "phonics": [
+        "/p",
+        "oo",
+        "l/"
+      ],
+      "tags": [
+        "irregular",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "單音節；u 對應 /ʊ/（需記）；ll 為 floss；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "💧 純的；純粹的",
+      "word": "pure",
+      "ipa": "/pjʊr/",
+      "graphemes": [
+        "p",
+        "u",
+        "r",
+        "e"
+      ],
+      "phonemes": [
+        "/p",
+        "jʊ",
+        "r",
+        "-/"
+      ],
+      "phonics": [
+        "/p",
+        "yoo",
+        "r",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "u_e：u 發 /jʊ/（yoo），字尾 e 不發音；跟 cure、sure 同一組。"
+    },
+    {
+      "number": "👉 推",
+      "word": "push",
+      "ipa": "/pʊʃ/",
+      "graphemes": [
+        "p",
+        "u",
+        "sh"
+      ],
+      "phonemes": [
+        "/p",
+        "ʊ",
+        "ʃ/"
+      ],
+      "phonics": [
+        "/p",
+        "oo",
+        "sh/"
+      ],
+      "tags": [
+        "digraph",
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "單音節；u 對應 /ʊ/（需記）；sh 為 digraph；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "放(三態相同)",
+      "word": "put",
+      "ipa": "/pʊt/",
+      "graphemes": [
+        "p",
+        "u",
+        "t"
+      ],
+      "phonemes": [
+        "/p",
+        "ʊ",
+        "t/"
+      ],
+      "phonics": [
+        "/p",
+        "oo",
+        "t/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "u 發 oo(不規則)"
+    },
+    {
+      "number": "搖動(過去式)",
+      "word": "shook",
+      "ipa": "/ʃʊk/",
+      "graphemes": [
+        "sh",
+        "oo",
+        "k"
+      ],
+      "phonemes": [
+        "/ʃ",
+        "ʊ",
+        "k/"
+      ],
+      "phonics": [
+        "/sh",
+        "oo",
+        "k/"
+      ],
+      "tags": [
+        "digraph",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "sh 是 digraph;oo 發 oo"
+    },
+    {
+      "number": "應該",
+      "word": "should",
+      "ipa": "/ʃʊd/",
+      "graphemes": [
+        "sh",
+        "ou",
+        "l",
+        "d"
+      ],
+      "phonemes": [
+        "/ʃ",
+        "ʊ",
+        "-",
+        "d/"
+      ],
+      "phonics": [
+        "/sh",
+        "oo",
+        "-",
+        "d/"
+      ],
+      "tags": [
+        "digraph",
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "hint": "sh 發 /ʃ/；ou 發 oo /ʊ/；l 不發音。"
+    },
+    {
+      "number": "不應該（should not）",
+      "word": "shouldn't",
+      "ipa": "/ʃʊdnt/",
+      "graphemes": [
+        "sh",
+        "ou",
+        "l",
+        "d",
+        "n",
+        "'",
+        "t"
+      ],
+      "phonemes": [
+        "/ʃ",
+        "ʊ",
+        "-",
+        "d",
+        "n",
+        " ",
+        "t/"
+      ],
+      "phonics": [
+        "/sh",
+        "oo",
+        "-",
+        "d",
+        "n",
+        " ",
+        "t/"
+      ],
+      "tags": [
+        "digraph",
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "audio": "audio/auxi/shouldnt.mp3",
+      "hint": "should + not；sh 發 /ʃ/；ou 發 /ʊ/；l 與 ' 不發音。"
+    },
+    {
+      "number": "站立(過去式/過去分詞)",
+      "word": "stood",
+      "ipa": "/stʊd/",
+      "graphemes": [
+        "s",
+        "t",
+        "oo",
+        "d"
+      ],
+      "phonemes": [
+        "/s",
+        "t",
+        "ʊ",
+        "d/"
+      ],
+      "phonics": [
+        "/s",
+        "t",
+        "oo",
+        "d/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "st 是 cluster;oo 發 oo"
+    },
+    {
+      "number": "🧂 糖",
+      "word": "sugar",
+      "ipa": "/ˈʃʊɡɚ/",
+      "graphemes": [
+        "s",
+        "u",
+        "g",
+        "ar"
+      ],
+      "phonemes": [
+        "/'ʃ",
+        "ʊ",
+        "ɡ",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'sh",
+        "ʊ",
+        "ɡ",
+        "er/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "hint": "s 不規則發 /ʃ/；u 發 /ʊ/。"
+    },
+    {
+      "number": "✔️ 確定的",
+      "word": "sure",
+      "ipa": "/ʃʊr/",
+      "graphemes": [
+        "s",
+        "u",
+        "r",
+        "e"
+      ],
+      "phonemes": [
+        "/ʃ",
+        "ʊ",
+        "r",
+        "-/"
+      ],
+      "phonics": [
+        "/sh",
+        "oo",
+        "r",
+        "-/"
+      ],
+      "tags": [
+        "magic_e",
+        "digraph"
+      ],
+      "hearts": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；s 對應 /ʃ/（irregular）；ure 對應 /ʊr/；r-controlled。"
+    },
+    {
+      "number": "拿(過去式)",
+      "word": "took",
+      "ipa": "/tʊk/",
+      "graphemes": [
+        "t",
+        "oo",
+        "k"
+      ],
+      "phonemes": [
+        "/t",
+        "ʊ",
+        "k/"
+      ],
+      "phonics": [
+        "/t",
+        "oo",
+        "k/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oo 發 oo"
+    },
+    {
+      "number": "🧳 旅遊行程",
+      "word": "tour",
+      "ipa": "/tʊr/",
+      "graphemes": [
+        "t",
+        "ou",
+        "r"
+      ],
+      "phonemes": [
+        "/t",
+        "ʊ",
+        "r/"
+      ],
+      "phonics": [
+        "/t",
+        "oo",
+        "r/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "ou 發 /ʊ/（像 your）。"
+    },
+    {
+      "number": "⛢ 天王星",
+      "word": "Uranus",
+      "ipa": "/ˈjʊrənəs/",
+      "graphemes": [
+        "U",
+        "r",
+        "a",
+        "n",
+        "u",
+        "s"
+      ],
+      "phonemes": [
+        "/'jʊ",
+        "r",
+        "ə",
+        "n",
+        "ə",
+        "s/"
+      ],
+      "phonics": [
+        "/'yoo",
+        "r",
+        "ə",
+        "n",
+        "ə",
+        "s/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "U 發 /yoo/；a 與 u 皆弱化。"
+    },
+    {
+      "number": "🐺 狼",
+      "word": "wolf",
+      "ipa": "/wʊlf/",
+      "graphemes": [
+        "w",
+        "o",
+        "l",
+        "f"
+      ],
+      "phonemes": [
+        "/w",
+        "ʊ",
+        "l",
+        "f/"
+      ],
+      "phonics": [
+        "/w",
+        "oo",
+        "l",
+        "f/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "o 發 oo /ʊ/。"
+    },
+    {
+      "number": "👩🏻女人",
+      "word": "woman",
+      "ipa": "/ˈwʊ.mən/",
+      "graphemes": [
+        "w",
+        "o",
+        "m",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/'w",
+        "ʊ",
+        "m",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'w",
+        "oo",
+        "m",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "hint": "o 發 oo /ʊ/。"
+    },
+    {
+      "number": "🪵 木頭",
+      "word": "wood",
+      "ipa": "/wʊd/",
+      "graphemes": [
+        "w",
+        "oo",
+        "d"
+      ],
+      "phonemes": [
+        "/w",
+        "ʊ",
+        "d/"
+      ],
+      "phonics": [
+        "/w",
+        "oo",
+        "d/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "oo 發短音 /ʊ/。"
+    },
+    {
+      "number": "🌳 樹林",
+      "word": "woods",
+      "ipa": "/wʊdz/",
+      "graphemes": [
+        "w",
+        "oo",
+        "d",
+        "s"
+      ],
+      "phonemes": [
+        "/w",
+        "ʊ",
+        "d",
+        "z/"
+      ],
+      "phonics": [
+        "/w",
+        "oo",
+        "d",
+        "z/"
+      ],
+      "tags": [
+        "vowel_team",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "oo 發短音 /ʊ/；字尾 s 發 /z/。"
+    },
+    {
+      "number": "將；會（過去式）",
+      "word": "would",
+      "ipa": "/wʊd/",
+      "graphemes": [
+        "w",
+        "ou",
+        "l",
+        "d"
+      ],
+      "phonemes": [
+        "/w",
+        "ʊ",
+        "-",
+        "d/"
+      ],
+      "phonics": [
+        "/w",
+        "oo",
+        "-",
+        "d/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "hint": "ou 發 oo /ʊ/；l 不發音。"
+    },
+    {
+      "number": "不會；不願意（would not）",
+      "word": "wouldn't",
+      "ipa": "/wʊdnt/",
+      "graphemes": [
+        "w",
+        "ou",
+        "l",
+        "d",
+        "n",
+        "'",
+        "t"
+      ],
+      "phonemes": [
+        "/w",
+        "ʊ",
+        "-",
+        "d",
+        "n",
+        " ",
+        "t/"
+      ],
+      "phonics": [
+        "/w",
+        "oo",
+        "-",
+        "d",
+        "n",
+        " ",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "audio": "audio/auxi/wouldnt.mp3",
+      "hint": "would + not；ou 發 /ʊ/；l 與 ' 不發音。"
+    },
+    {
+      "number": "你是",
+      "word": "you're",
+      "ipa": "/jʊr/",
+      "graphemes": [
+        "y",
+        "ou",
+        "'",
+        "r",
+        "e"
+      ],
+      "phonemes": [
+        "/j",
+        "ʊ",
+        "-",
+        "r",
+        "-/"
+      ],
+      "phonics": [
+        "/y",
+        "oo",
+        "-",
+        "r",
+        "-/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "hint": "you + are；ou 發 /ʊ/；' 和字尾 e 不發音；與 your 同音。"
+    },
+    {
+      "number": "你的/你們的（所有格）",
+      "word": "your",
+      "ipa": "/jʊr/",
+      "graphemes": [
+        "y",
+        "ou",
+        "r"
+      ],
+      "phonemes": [
+        "/j",
+        "ʊ",
+        "r/"
+      ],
+      "phonics": [
+        "/y",
+        "oo",
+        "r/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        false,
+        true,
+        false
+      ],
+      "hint": "ou 發 oo /ʊ/；與 you're（you are）同音。"
+    },
+    {
+      "number": "你的/你們的（所有格代名詞）",
+      "word": "yours",
+      "ipa": "/jʊrz/",
+      "graphemes": [
+        "y",
+        "ou",
+        "r",
+        "s"
+      ],
+      "phonemes": [
+        "/j",
+        "ʊ",
+        "r",
+        "z/"
+      ],
+      "phonics": [
+        "/y",
+        "oo",
+        "r",
+        "z/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "hint": "ou 發 oo /ʊ/；字尾 s 發 /z/。"
+    }
+  ]
+}
