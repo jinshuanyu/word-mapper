@@ -23,6 +23,72 @@
       ]
     },
     {
+      "slug": "vowel_practice",
+      "title": "🎯 母音字表 Vowel Practice",
+      "levels": [
+        {
+          "label": "① /ɑ/ ㄚ",
+          "src": "data/vowel-01.json"
+        },
+        {
+          "label": "② /æ/ ★",
+          "src": "data/vowel-02.json"
+        },
+        {
+          "label": "③ /ɛ/ ㄝ",
+          "src": "data/vowel-03.json"
+        },
+        {
+          "label": "④ /i/ 一",
+          "src": "data/vowel-04.json"
+        },
+        {
+          "label": "⑤ /ɪ/ ★",
+          "src": "data/vowel-05.json"
+        },
+        {
+          "label": "⑥ /ɔ/ ㄛ",
+          "src": "data/vowel-06.json"
+        },
+        {
+          "label": "⑦ /u/ ㄨ",
+          "src": "data/vowel-07.json"
+        },
+        {
+          "label": "⑧ /ʊ/ ★",
+          "src": "data/vowel-08.json"
+        },
+        {
+          "label": "⑨ /ʌ/ ㄜ",
+          "src": "data/vowel-09.json"
+        },
+        {
+          "label": "⑪ /ɝ/ r 母音",
+          "src": "data/vowel-11.json"
+        },
+        {
+          "label": "⑬ /eɪ/ ㄟ",
+          "src": "data/vowel-13.json"
+        },
+        {
+          "label": "⑭ /aɪ/ ㄞ",
+          "src": "data/vowel-14.json"
+        },
+        {
+          "label": "⑮ /ɔɪ/ ★",
+          "src": "data/vowel-15.json"
+        },
+        {
+          "label": "⑯ /aʊ/ ㄠ",
+          "src": "data/vowel-16.json"
+        },
+        {
+          "label": "⑰ /oʊ/ ㄡ",
+          "src": "data/vowel-17.json"
+        }
+      ]
+    },
+    {
       "slug": "first-words",
       "title": "Function Words 功能詞",
       "levels": [

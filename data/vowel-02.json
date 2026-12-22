@@ -1,0 +1,11677 @@
+{
+  "items": [
+    {
+      "number": "🚫 缺席的",
+      "word": "absent",
+      "ipa": "/ˈæbsənt/",
+      "graphemes": [
+        "a",
+        "b",
+        "s",
+        "e",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/'æ",
+        "b",
+        "s",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/'ă",
+        "b",
+        "s",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "closed",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 ab-；閉音節短母音；-ent 字尾。"
+    },
+    {
+      "number": "🚗 意外",
+      "word": "accident",
+      "ipa": "/ˈæksɪdənt/",
+      "graphemes": [
+        "a",
+        "c",
+        "c",
+        "i",
+        "d",
+        "e",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/'æ",
+        "k",
+        "s",
+        "ɪ",
+        "d",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/'ă",
+        "k",
+        "s",
+        "ĭ",
+        "d",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "closed",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 ac-（閉音節）；a 發短音 /ă/；c 發 /k/ 和 /s/。"
+    },
+    {
+      "number": "🎬 行動",
+      "word": "act",
+      "ipa": "/ækt/",
+      "graphemes": [
+        "a",
+        "c",
+        "t"
+      ],
+      "phonemes": [
+        "æ",
+        "k",
+        "t"
+      ],
+      "phonics": [
+        "ă",
+        "k",
+        "t"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短音 ă。"
+    },
+    {
+      "number": "🎬 行動",
+      "word": "action",
+      "ipa": "/ˈækʃən/",
+      "graphemes": [
+        "a",
+        "c",
+        "tion"
+      ],
+      "phonemes": [
+        "/'æ",
+        "k",
+        "ʃən/"
+      ],
+      "phonics": [
+        "/'ă",
+        "k",
+        "shən/"
+      ],
+      "tags": [
+        "irregular",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        1
+      ],
+      "hint": "重音在 ac-（閉音節）；a 發短音 /ă/；tion 對應 /ʃən/（需記）。"
+    },
+    {
+      "number": "🏃‍♂️ 活躍的",
+      "word": "active",
+      "ipa": "/ˈæktɪv/",
+      "graphemes": [
+        "a",
+        "c",
+        "t",
+        "i",
+        "v",
+        "e"
+      ],
+      "phonemes": [
+        "/'æ",
+        "k",
+        "t",
+        "ɪ",
+        "v",
+        "-/"
+      ],
+      "phonics": [
+        "/'ă",
+        "k",
+        "t",
+        "ĭ",
+        "v",
+        "-/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ve 字尾 e 不發音。"
+    },
+    {
+      "number": "🎭 演員",
+      "word": "actor",
+      "ipa": "/ˈæktɚ/",
+      "graphemes": [
+        "a",
+        "c",
+        "t",
+        "or"
+      ],
+      "phonemes": [
+        "/'æ",
+        "k",
+        "t",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'ă",
+        "k",
+        "t",
+        "er/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "重音在 act；字尾 or 對應 /ɚ/。"
+    },
+    {
+      "number": "🎭 女演員",
+      "word": "actress",
+      "ipa": "/ˈæktrəs/",
+      "graphemes": [
+        "a",
+        "c",
+        "t",
+        "r",
+        "e",
+        "ss"
+      ],
+      "phonemes": [
+        "/'æ",
+        "k",
+        "t",
+        "r",
+        "ə",
+        "s/"
+      ],
+      "phonics": [
+        "/'ă",
+        "k",
+        "t",
+        "r",
+        "ə",
+        "s/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "e 弱化為 /ə/。"
+    },
+    {
+      "number": "📌 實際上",
+      "word": "actually",
+      "ipa": "/ˈæktʃuəli/",
+      "graphemes": [
+        "a",
+        "c",
+        "t",
+        "u",
+        "a",
+        "ll",
+        "y"
+      ],
+      "phonemes": [
+        "/'æ",
+        "k",
+        "tʃ",
+        "u",
+        "ə",
+        "l",
+        "i/"
+      ],
+      "phonics": [
+        "/'ă",
+        "k",
+        "ch",
+        "ū",
+        "ə",
+        "l",
+        "ē/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 ac-（閉音節）；a 發短音 /ă/；t+u 變成 /tʃ/；第二個 a 弱化為 /ə/；y 發 /ē/。"
+    },
+    {
+      "number": "➕ 加",
+      "word": "add",
+      "ipa": "/æd/",
+      "graphemes": [
+        "a",
+        "dd"
+      ],
+      "phonemes": [
+        "æ",
+        "d"
+      ],
+      "phonics": [
+        "ă",
+        "d"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        1
+      ],
+      "hint": "a 發短音 ă；dd 對應 /d/。"
+    },
+    {
+      "number": "🏠 地址",
+      "word": "address",
+      "ipa": "/ˈædrɛs/",
+      "graphemes": [
+        "a",
+        "dd",
+        "r",
+        "e",
+        "ss"
+      ],
+      "phonemes": [
+        "/ə",
+        "'d",
+        "r",
+        "ɛ",
+        "s/"
+      ],
+      "phonics": [
+        "/ə",
+        "'d",
+        "r",
+        "ĕ",
+        "s/"
+      ],
+      "tags": [
+        "closed",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "dd 與 ss 發單音。"
+    },
+    {
+      "number": "非洲",
+      "word": "Africa",
+      "ipa": "/ˈæfrɪkə/",
+      "graphemes": [
+        "A",
+        "f",
+        "r",
+        "i",
+        "c",
+        "a"
+      ],
+      "phonemes": [
+        "/'æ",
+        "f",
+        "r",
+        "ɪ",
+        "k",
+        "ə/"
+      ],
+      "phonics": [
+        "/'ă",
+        "f",
+        "r",
+        "ĭ",
+        "k",
+        "ə/"
+      ],
+      "tags": [
+        "cluster",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "重音在 A（閉音節）；fr 是混合音；字尾 a 弱化為 /ə/。"
+    },
+    {
+      "number": "在…之後",
+      "word": "after",
+      "ipa": "/ˈæftɚ/",
+      "graphemes": [
+        "a",
+        "f",
+        "t",
+        "er"
+      ],
+      "phonemes": [
+        "/'æ",
+        "f",
+        "t",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'ă",
+        "f",
+        "t",
+        "er/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "👦 艾倫（人名）",
+      "word": "Alan",
+      "ipa": "/ˈælən/",
+      "graphemes": [
+        "A",
+        "l",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/'æ",
+        "l",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'ă",
+        "l",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "重音在 Al-；第二個 a 弱化發 /ə/。"
+    },
+    {
+      "number": "📔 相簿",
+      "word": "album",
+      "ipa": "/ˈælbəm/",
+      "graphemes": [
+        "a",
+        "l",
+        "b",
+        "u",
+        "m"
+      ],
+      "phonemes": [
+        "/'æ",
+        "l",
+        "b",
+        "ə",
+        "m/"
+      ],
+      "phonics": [
+        "/'ă",
+        "l",
+        "b",
+        "ə",
+        "m/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 al-（閉音節）；a 發短音 /ă/。"
+    },
+    {
+      "number": "🔤 字母",
+      "word": "alphabet",
+      "ipa": "/ˈælfəbɛt/",
+      "graphemes": [
+        "a",
+        "l",
+        "ph",
+        "a",
+        "b",
+        "e",
+        "t"
+      ],
+      "phonemes": [
+        "/'æ",
+        "l",
+        "f",
+        "ə",
+        "b",
+        "ɛ",
+        "t/"
+      ],
+      "phonics": [
+        "/'ă",
+        "l",
+        "f",
+        "ə",
+        "b",
+        "ĕ",
+        "t/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ph 發 /f/。"
+    },
+    {
+      "number": "是（現在式；與 I 連用）",
+      "word": "am",
+      "ipa": "/æm/",
+      "graphemes": [
+        "a",
+        "m"
+      ],
+      "phonemes": [
+        "/æ",
+        "m/"
+      ],
+      "phonics": [
+        "/ă",
+        "m/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false
+      ],
+      "hint": "a 發短母音 /æ/。"
+    },
+    {
+      "number": "👧 安柏（人名）",
+      "word": "Amber",
+      "ipa": "/ˈæmbɚ/",
+      "graphemes": [
+        "A",
+        "m",
+        "b",
+        "er"
+      ],
+      "phonemes": [
+        "/'æ",
+        "m",
+        "b",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'ă",
+        "m",
+        "b",
+        "er/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 Am-；er 發 /ɚ/。"
+    },
+    {
+      "number": "🚑 救護車",
+      "word": "ambulance",
+      "ipa": "/ˈæmbjələns/",
+      "graphemes": [
+        "a",
+        "m",
+        "b",
+        "u",
+        "l",
+        "a",
+        "n",
+        "ce"
+      ],
+      "phonemes": [
+        "/'æ",
+        "m",
+        "b",
+        "jə",
+        "l",
+        "ə",
+        "n",
+        "s/"
+      ],
+      "phonics": [
+        "/'ă",
+        "m",
+        "b",
+        "yə",
+        "l",
+        "ə",
+        "n",
+        "s/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 am-（閉音節）；u 對應 /jə/（需記）。"
+    },
+    {
+      "number": "和；及",
+      "word": "and",
+      "ipa": "/ænd/",
+      "graphemes": [
+        "a",
+        "n",
+        "d"
+      ],
+      "phonemes": [
+        "/æ",
+        "n",
+        "d/"
+      ],
+      "phonics": [
+        "/ă",
+        "n",
+        "d/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/；口語常弱化為 /ən(d)/。"
+    },
+    {
+      "number": "😠 憤怒",
+      "word": "anger",
+      "ipa": "/ˈæŋɡɚ/",
+      "graphemes": [
+        "a",
+        "n",
+        "g",
+        "er"
+      ],
+      "phonemes": [
+        "/'æ",
+        "ŋ",
+        "ɡ",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'ă",
+        "ŋ",
+        "ɡ",
+        "er/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 an-；n 在 g 前發 /ŋ/；er 發 /ɚ/。"
+    },
+    {
+      "number": "📐 角度",
+      "word": "angle",
+      "ipa": "/ˈæŋɡl/",
+      "graphemes": [
+        "a",
+        "n",
+        "g",
+        "le"
+      ],
+      "phonemes": [
+        "/'æ",
+        "ŋ",
+        "ɡ",
+        "əl/"
+      ],
+      "phonics": [
+        "/'ă",
+        "ŋ",
+        "ɡ",
+        "əl/"
+      ],
+      "tags": [
+        "closed",
+        "cle"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "an 發鼻音 /ăng/，le 發 /l/。"
+    },
+    {
+      "number": "😡 生氣的",
+      "word": "angry",
+      "ipa": "/ˈæŋɡri/",
+      "graphemes": [
+        "a",
+        "n",
+        "g",
+        "r",
+        "y"
+      ],
+      "phonemes": [
+        "/'æ",
+        "ŋ",
+        "ɡ",
+        "r",
+        "i/"
+      ],
+      "phonics": [
+        "/'ă",
+        "ŋ",
+        "ɡ",
+        "r",
+        "ē/"
+      ],
+      "tags": [
+        "closed",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "n 在 g 前發 /ŋ/。"
+    },
+    {
+      "number": "🐾 動物",
+      "word": "animal",
+      "ipa": "/ˈænəməl/",
+      "graphemes": [
+        "a",
+        "n",
+        "i",
+        "m",
+        "a",
+        "l"
+      ],
+      "phonemes": [
+        "/'æ",
+        "n",
+        "ə",
+        "m",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'ă",
+        "n",
+        "ə",
+        "m",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "第一個 a 發短母音 a /æ/；i 發弱化 /ə/。"
+    },
+    {
+      "number": "📺 動畫片",
+      "word": "anime",
+      "ipa": "/ˈænəˌmeɪ/",
+      "graphemes": [
+        "a",
+        "n",
+        "i",
+        "m",
+        "e"
+      ],
+      "phonemes": [
+        "/'æ",
+        "n",
+        "ə",
+        "m",
+        "eɪ/"
+      ],
+      "phonics": [
+        "/'ă",
+        "n",
+        "ə",
+        "m",
+        "ā/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "hint": "來自日文；字尾 e 發 /eɪ/，不是魔法 e。"
+    },
+    {
+      "number": "🦶 腳踝",
+      "word": "ankle",
+      "ipa": "/ˈæŋkəl/",
+      "graphemes": [
+        "a",
+        "n",
+        "k",
+        "le"
+      ],
+      "phonemes": [
+        "/'æ",
+        "ŋ",
+        "k",
+        "əl/"
+      ],
+      "phonics": [
+        "/'ă",
+        "ŋ",
+        "k",
+        "əl/"
+      ],
+      "tags": [
+        "closed",
+        "cle"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "n 在 k 前發鼻音 /ŋ/；le 發 /əl/。"
+    },
+    {
+      "number": "💡🙋 回答",
+      "word": "answer",
+      "ipa": "/ˈænsɚ/",
+      "graphemes": [
+        "a",
+        "n",
+        "s",
+        "w",
+        "er"
+      ],
+      "phonemes": [
+        "/'æ",
+        "n",
+        "s",
+        "-",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'ă",
+        "n",
+        "s",
+        "-",
+        "er/"
+      ],
+      "tags": [
+        "closed",
+        "silent_consonant"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "w 不發音。"
+    },
+    {
+      "number": "🐜 螞蟻",
+      "word": "ant",
+      "ipa": "/ænt/",
+      "graphemes": [
+        "a",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/æ",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/ă",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 /æ/。"
+    },
+    {
+      "number": "🍎 蘋果",
+      "word": "apple",
+      "ipa": "/ˈæpəl/",
+      "graphemes": [
+        "a",
+        "pp",
+        "le"
+      ],
+      "phonemes": [
+        "/'æ",
+        "p",
+        "əl/"
+      ],
+      "phonics": [
+        "/'ă",
+        "p",
+        "əl/"
+      ],
+      "tags": [
+        "closed",
+        "cle"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "le 字尾發 /l/。"
+    },
+    {
+      "number": "🍎 蘋果（複數）",
+      "word": "apples",
+      "ipa": "/ˈæpəlz/",
+      "graphemes": [
+        "a",
+        "pp",
+        "le",
+        "s"
+      ],
+      "phonemes": [
+        "/'æ",
+        "p",
+        "əl",
+        "z/"
+      ],
+      "phonics": [
+        "/'ă",
+        "p",
+        "əl",
+        "z/"
+      ],
+      "tags": [
+        "closed",
+        "cle",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "apple 的複數；字尾 s 發 /z/。"
+    },
+    {
+      "number": "由於；當……時",
+      "word": "as",
+      "ipa": "/æz/",
+      "graphemes": [
+        "a",
+        "s"
+      ],
+      "phonemes": [
+        "/æ",
+        "z/"
+      ],
+      "phonics": [
+        "/ă",
+        "z/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/；s 發 /z/。"
+    },
+    {
+      "number": "❓ 問",
+      "word": "ask",
+      "ipa": "/æsk/",
+      "graphemes": [
+        "a",
+        "s",
+        "k"
+      ],
+      "phonemes": [
+        "/æ",
+        "s",
+        "k/"
+      ],
+      "phonics": [
+        "/ă",
+        "s",
+        "k/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節閉音節；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "🛰 太空人",
+      "word": "astronaut",
+      "ipa": "/ˈæstrənɔt/",
+      "graphemes": [
+        "a",
+        "s",
+        "t",
+        "r",
+        "o",
+        "n",
+        "au",
+        "t"
+      ],
+      "phonemes": [
+        "/'æ",
+        "s",
+        "t",
+        "r",
+        "ə",
+        "n",
+        "ɔ",
+        "t/"
+      ],
+      "phonics": [
+        "/'ă",
+        "s",
+        "t",
+        "r",
+        "ə",
+        "n",
+        "aw",
+        "t/"
+      ],
+      "tags": [
+        "closed",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 as-（閉音節）；str 混合音；au 對應 /ɔ/。"
+    },
+    {
+      "number": "在…；到…",
+      "word": "at",
+      "ipa": "/æt/",
+      "graphemes": [
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/æ",
+        "t/"
+      ],
+      "phonics": [
+        "/ă",
+        "t/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "大西洋",
+      "word": "Atlantic",
+      "ipa": "/ətˈlæntɪk/",
+      "graphemes": [
+        "A",
+        "t",
+        "l",
+        "a",
+        "n",
+        "t",
+        "i",
+        "c"
+      ],
+      "phonemes": [
+        "/ə",
+        "t",
+        "'l",
+        "æ",
+        "n",
+        "t",
+        "ɪ",
+        "k/"
+      ],
+      "phonics": [
+        "/ə",
+        "t",
+        "'l",
+        "ă",
+        "n",
+        "t",
+        "ĭ",
+        "k/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "開頭 A 常弱化 /ə/；重音在 -lan-（閉音節）。"
+    },
+    {
+      "number": "⚔️ 攻擊",
+      "word": "attack",
+      "ipa": "/əˈtæk/",
+      "graphemes": [
+        "a",
+        "tt",
+        "a",
+        "ck"
+      ],
+      "phonemes": [
+        "/ə",
+        "'t",
+        "æ",
+        "k/"
+      ],
+      "phonics": [
+        "/ə",
+        "'t",
+        "ă",
+        "k/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "重音在 -tack（閉音節）；ck 為 digraph；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "👩🏻阿姨；姑姑",
+      "word": "aunt",
+      "ipa": "/ænt/",
+      "graphemes": [
+        "au",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/æ",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/ă",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        true,
+        false,
+        false
+      ],
+      "hint": "au 發短母音 a /æ/。"
+    },
+    {
+      "number": "背部",
+      "word": "back",
+      "ipa": "/bæk/",
+      "graphemes": [
+        "b",
+        "a",
+        "ck"
+      ],
+      "phonemes": [
+        "/b",
+        "æ",
+        "k/"
+      ],
+      "phonics": [
+        "/b",
+        "ă",
+        "k/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/；ck 發 /k/。"
+    },
+    {
+      "number": "🎒 背包",
+      "word": "backpack",
+      "ipa": "/ˈbækpæk/",
+      "graphemes": [
+        "b",
+        "a",
+        "ck",
+        "p",
+        "a",
+        "ck"
+      ],
+      "phonemes": [
+        "/'b",
+        "æ",
+        "k",
+        "p",
+        "æ",
+        "k/"
+      ],
+      "phonics": [
+        "/'b",
+        "ă",
+        "k",
+        "p",
+        "ă",
+        "k/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ck 發 /k/。"
+    },
+    {
+      "number": "🔙 向後地",
+      "word": "backward",
+      "ipa": "/ˈbækwərd/",
+      "graphemes": [
+        "b",
+        "a",
+        "ck",
+        "w",
+        "ar",
+        "d"
+      ],
+      "phonemes": [
+        "/'b",
+        "æ",
+        "k",
+        "w",
+        "ɚ",
+        "d/"
+      ],
+      "phonics": [
+        "/'b",
+        "ă",
+        "k",
+        "w",
+        "er",
+        "d/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "ck 是二合字母；字尾 ar 在非重音節發弱化音 /er/。"
+    },
+    {
+      "number": "👎 壞的",
+      "word": "bad",
+      "ipa": "/bæd/",
+      "graphemes": [
+        "b",
+        "a",
+        "d"
+      ],
+      "phonemes": [
+        "/b",
+        "æ",
+        "d/"
+      ],
+      "phonics": [
+        "/b",
+        "ă",
+        "d/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /ă/。"
+    },
+    {
+      "number": "🪪 徽章；名牌",
+      "word": "badge",
+      "ipa": "/bædʒ/",
+      "graphemes": [
+        "b",
+        "a",
+        "dge"
+      ],
+      "phonemes": [
+        "/b",
+        "æ",
+        "dʒ/"
+      ],
+      "phonics": [
+        "/b",
+        "ă",
+        "-j/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "短母音後面的 /dʒ/ 拼成 dge；a 發短母音 ă。"
+    },
+    {
+      "number": "🏸 羽毛球",
+      "word": "badminton",
+      "ipa": "/ˈbædmɪntən/",
+      "graphemes": [
+        "b",
+        "a",
+        "d",
+        "m",
+        "i",
+        "n",
+        "t",
+        "o",
+        "n"
+      ],
+      "phonemes": [
+        "/'b",
+        "æ",
+        "d",
+        "m",
+        "ɪ",
+        "n",
+        "t",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'b",
+        "ă",
+        "d",
+        "m",
+        "ĭ",
+        "n",
+        "t",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o 弱化發 /ə/。"
+    },
+    {
+      "number": "👜 袋子",
+      "word": "bag",
+      "ipa": "/bæg/",
+      "graphemes": [
+        "b",
+        "a",
+        "g"
+      ],
+      "phonemes": [
+        "/b",
+        "æ",
+        "ɡ/"
+      ],
+      "phonics": [
+        "/b",
+        "ă",
+        "ɡ/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "⚖️ 平衡",
+      "word": "balance",
+      "ipa": "/ˈbæləns/",
+      "graphemes": [
+        "b",
+        "a",
+        "l",
+        "a",
+        "n",
+        "ce"
+      ],
+      "phonemes": [
+        "/'b",
+        "æ",
+        "l",
+        "ə",
+        "n",
+        "s/"
+      ],
+      "phonics": [
+        "/'b",
+        "ă",
+        "l",
+        "ə",
+        "n",
+        "s/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "第二個 a 弱化；ce 發 /s/。"
+    },
+    {
+      "number": "⚖️ 均衡的",
+      "word": "balanced",
+      "ipa": "/ˈbælənst/",
+      "graphemes": [
+        "b",
+        "a",
+        "l",
+        "a",
+        "n",
+        "c",
+        "ed"
+      ],
+      "phonemes": [
+        "/'b",
+        "æ",
+        "l",
+        "ə",
+        "n",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/'b",
+        "ă",
+        "l",
+        "ə",
+        "n",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "hint": "balance + d；c 發 /s/，ed 發 /t/。"
+    },
+    {
+      "number": "🏡 陽台",
+      "word": "balcony",
+      "ipa": "/ˈbælkəni/",
+      "graphemes": [
+        "b",
+        "a",
+        "l",
+        "c",
+        "o",
+        "n",
+        "y"
+      ],
+      "phonemes": [
+        "/'b",
+        "æ",
+        "l",
+        "k",
+        "ə",
+        "n",
+        "i/"
+      ],
+      "phonics": [
+        "/'b",
+        "ă",
+        "l",
+        "k",
+        "ə",
+        "n",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 在重音節發 /ă/；o 弱化。"
+    },
+    {
+      "number": "🗳️ 選票",
+      "word": "ballot",
+      "ipa": "/ˈbælət/",
+      "graphemes": [
+        "b",
+        "a",
+        "ll",
+        "o",
+        "t"
+      ],
+      "phonemes": [
+        "/'b",
+        "æ",
+        "l",
+        "ə",
+        "t/"
+      ],
+      "phonics": [
+        "/'b",
+        "ă",
+        "l",
+        "ə",
+        "t/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "ll 只發一個 /l/；o 弱化。"
+    },
+    {
+      "number": "🍌 香蕉",
+      "word": "banana",
+      "ipa": "/bəˈnænə/",
+      "graphemes": [
+        "b",
+        "a",
+        "n",
+        "a",
+        "n",
+        "a"
+      ],
+      "phonemes": [
+        "/b",
+        "ə",
+        "'n",
+        "æ",
+        "n",
+        "ə/"
+      ],
+      "phonics": [
+        "/b",
+        "ə",
+        "'n",
+        "ă",
+        "n",
+        "ə/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "頭尾 a 弱化；中間 a 發短母音 /æ/。"
+    },
+    {
+      "number": "🍌 香蕉（複數）",
+      "word": "bananas",
+      "ipa": "/bəˈnænəz/",
+      "graphemes": [
+        "b",
+        "a",
+        "n",
+        "a",
+        "n",
+        "a",
+        "s"
+      ],
+      "phonemes": [
+        "/b",
+        "ə",
+        "'n",
+        "æ",
+        "n",
+        "ə",
+        "z/"
+      ],
+      "phonics": [
+        "/b",
+        "ə",
+        "'n",
+        "ă",
+        "n",
+        "ə",
+        "z/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "banana 的複數；重音在 -na-，頭尾 a 弱化。"
+    },
+    {
+      "number": "🎸 樂團",
+      "word": "band",
+      "ipa": "/bænd/",
+      "graphemes": [
+        "b",
+        "a",
+        "n",
+        "d"
+      ],
+      "phonemes": [
+        "/b",
+        "æ",
+        "n",
+        "d/"
+      ],
+      "phonics": [
+        "/b",
+        "ă",
+        "n",
+        "d/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": ""
+    },
+    {
+      "number": "🩹 繃帶",
+      "word": "bandage",
+      "ipa": "/ˈbændɪdʒ/",
+      "graphemes": [
+        "b",
+        "a",
+        "n",
+        "d",
+        "a",
+        "ge"
+      ],
+      "phonemes": [
+        "/'b",
+        "æ",
+        "n",
+        "d",
+        "ɪ",
+        "dʒ/"
+      ],
+      "phonics": [
+        "/'b",
+        "ă",
+        "n",
+        "d",
+        "ĭ",
+        "-j/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "ge（/dʒ/）讀 j；短母音 a /æ/。"
+    },
+    {
+      "number": "🏦 銀行",
+      "word": "bank",
+      "ipa": "/bæŋk/",
+      "graphemes": [
+        "b",
+        "a",
+        "n",
+        "k"
+      ],
+      "phonemes": [
+        "/b",
+        "æ",
+        "ŋ",
+        "k/"
+      ],
+      "phonics": [
+        "/b",
+        "ă",
+        "ŋ",
+        "k/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "n 在 k 前發鼻音 /ng/。"
+    },
+    {
+      "number": "🧺 籃子",
+      "word": "basket",
+      "ipa": "/ˈbæskɪt/",
+      "graphemes": [
+        "b",
+        "a",
+        "s",
+        "k",
+        "e",
+        "t"
+      ],
+      "phonemes": [
+        "/'b",
+        "æ",
+        "s",
+        "k",
+        "ɪ",
+        "t/"
+      ],
+      "phonics": [
+        "/'b",
+        "ă",
+        "s",
+        "k",
+        "ĭ",
+        "t/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "a 在重音節發 /ă/；e 弱化。"
+    },
+    {
+      "number": "🏀 籃球",
+      "word": "basketball",
+      "ipa": "/ˈbæskɪtbɔl/",
+      "graphemes": [
+        "b",
+        "a",
+        "s",
+        "k",
+        "e",
+        "t",
+        "b",
+        "a",
+        "ll"
+      ],
+      "phonemes": [
+        "/'b",
+        "æ",
+        "s",
+        "k",
+        "ɪ",
+        "t",
+        "b",
+        "ɔ",
+        "l/"
+      ],
+      "phonics": [
+        "/'b",
+        "ă",
+        "s",
+        "k",
+        "ĭ",
+        "t",
+        "b",
+        "aw",
+        "l/"
+      ],
+      "tags": [
+        "closed",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "ball 的 a 多發 /ɔ/。"
+    },
+    {
+      "number": "🦇 蝙蝠",
+      "word": "bat",
+      "ipa": "/bæt/",
+      "graphemes": [
+        "b",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/b",
+        "æ",
+        "t/"
+      ],
+      "phonics": [
+        "/b",
+        "ă",
+        "t/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "🛀 浴缸",
+      "word": "bath",
+      "ipa": "/bæθ/",
+      "graphemes": [
+        "b",
+        "a",
+        "th"
+      ],
+      "phonemes": [
+        "/b",
+        "æ",
+        "θ/"
+      ],
+      "phonics": [
+        "/b",
+        "ă",
+        "th/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "th 發 /th/。"
+    },
+    {
+      "number": "🚽 浴室",
+      "word": "bathroom",
+      "ipa": "/ˈbæθrum/",
+      "graphemes": [
+        "b",
+        "a",
+        "th",
+        "r",
+        "oo",
+        "m"
+      ],
+      "phonemes": [
+        "/'b",
+        "æ",
+        "θ",
+        "r",
+        "u",
+        "m/"
+      ],
+      "phonics": [
+        "/'b",
+        "ă",
+        "th",
+        "r",
+        "ū",
+        "m/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發 /ă/；th 發無聲 /th/；oo 發 /ū/。"
+    },
+    {
+      "number": "開始(過去式)",
+      "word": "began",
+      "ipa": "/bɪˈɡæn/",
+      "graphemes": [
+        "b",
+        "e",
+        "g",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/b",
+        "ɪ",
+        "'ɡ",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/b",
+        "ĭ",
+        "'ɡ",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "第一音節 e 發 ĭ;第二音節 a 發 ă"
+    },
+    {
+      "number": "⚫ 黑色；黑的",
+      "word": "black",
+      "ipa": "/blæk/",
+      "graphemes": [
+        "b",
+        "l",
+        "a",
+        "ck"
+      ],
+      "phonemes": [
+        "/b",
+        "l",
+        "æ",
+        "k/"
+      ],
+      "phonics": [
+        "/b",
+        "l",
+        "ă",
+        "k/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/；ck 發 /k/。"
+    },
+    {
+      "number": "🪧 黑板",
+      "word": "blackboard",
+      "ipa": "/ˈblækbɔrd/",
+      "graphemes": [
+        "b",
+        "l",
+        "a",
+        "ck",
+        "b",
+        "oar",
+        "d"
+      ],
+      "phonemes": [
+        "/'b",
+        "l",
+        "æ",
+        "k",
+        "b",
+        "ɔr",
+        "d/"
+      ],
+      "phonics": [
+        "/'b",
+        "l",
+        "ă",
+        "k",
+        "b",
+        "or",
+        "d/"
+      ],
+      "tags": [
+        "closed",
+        "digraph",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ck 發 /k/；oar 發 /or/。"
+    },
+    {
+      "number": "⬜ 空白的",
+      "word": "blank",
+      "ipa": "/blæŋk/",
+      "graphemes": [
+        "b",
+        "l",
+        "a",
+        "n",
+        "k"
+      ],
+      "phonemes": [
+        "/b",
+        "l",
+        "æ",
+        "ŋ",
+        "k/"
+      ],
+      "phonics": [
+        "/b",
+        "l",
+        "ă",
+        "ŋ",
+        "k/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "bl 子音群；n 在 k 前發 /ŋ/。"
+    },
+    {
+      "number": "毯子",
+      "word": "blanket",
+      "ipa": "/ˈblæŋkɪt/",
+      "graphemes": [
+        "b",
+        "l",
+        "a",
+        "n",
+        "k",
+        "e",
+        "t"
+      ],
+      "phonemes": [
+        "/'b",
+        "l",
+        "æ",
+        "ŋ",
+        "k",
+        "ɪ",
+        "t/"
+      ],
+      "phonics": [
+        "/'b",
+        "l",
+        "ă",
+        "ŋ",
+        "k",
+        "ĭ",
+        "t/"
+      ],
+      "tags": [
+        "cluster",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "bl 混合音；n 在 k 前發 /ng/。"
+    },
+    {
+      "number": "🌿 樹枝",
+      "word": "branch",
+      "ipa": "/bræntʃ/",
+      "graphemes": [
+        "b",
+        "r",
+        "a",
+        "n",
+        "ch"
+      ],
+      "phonemes": [
+        "/b",
+        "r",
+        "æ",
+        "n",
+        "tʃ/"
+      ],
+      "phonics": [
+        "/b",
+        "r",
+        "ă",
+        "n",
+        "ch/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "br 子音群；ch 發 /tʃ/。"
+    },
+    {
+      "number": "🚕 計程車",
+      "word": "cab",
+      "ipa": "/kæb/",
+      "graphemes": [
+        "c",
+        "a",
+        "b"
+      ],
+      "phonemes": [
+        "/k",
+        "æ",
+        "b/"
+      ],
+      "phonics": [
+        "/k",
+        "ă",
+        "b/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "CVC；a 發短母音 /æ/（ă）。"
+    },
+    {
+      "number": "🥬 高麗菜",
+      "word": "cabbage",
+      "ipa": "/ˈkæbɪdʒ/",
+      "graphemes": [
+        "c",
+        "a",
+        "bb",
+        "a",
+        "ge"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "b",
+        "ɪ",
+        "dʒ/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "b",
+        "ĭ",
+        "-j/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "ge 字尾發 /dʒ/；第二個 a 弱化。"
+    },
+    {
+      "number": "📅 ⽉曆",
+      "word": "calendar",
+      "ipa": "/ˈkæləndɚ/",
+      "graphemes": [
+        "c",
+        "a",
+        "l",
+        "e",
+        "n",
+        "d",
+        "ar"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "l",
+        "ə",
+        "n",
+        "d",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "l",
+        "ə",
+        "n",
+        "d",
+        "er/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "e 弱化；ar 弱化發 /er/。"
+    },
+    {
+      "number": "🐫 駱駝",
+      "word": "camel",
+      "ipa": "/ˈkæməl/",
+      "graphemes": [
+        "c",
+        "a",
+        "m",
+        "e",
+        "l"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "m",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "m",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "📷 相機",
+      "word": "camera",
+      "ipa": "/ˈkæmərə/",
+      "graphemes": [
+        "c",
+        "a",
+        "m",
+        "er",
+        "a"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "m",
+        "ɚ",
+        "ə/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "m",
+        "er",
+        "ə/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "er 發 /er/；字尾 a 弱化。"
+    },
+    {
+      "number": "⛺ 露營",
+      "word": "camp",
+      "ipa": "/kæmp/",
+      "graphemes": [
+        "c",
+        "a",
+        "m",
+        "p"
+      ],
+      "phonemes": [
+        "/k",
+        "æ",
+        "m",
+        "p/"
+      ],
+      "phonics": [
+        "/k",
+        "ă",
+        "m",
+        "p/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 為短母音 /ă/；mp 為尾音混合。"
+    },
+    {
+      "number": "⛺ 露營",
+      "word": "camping",
+      "ipa": "/ˈkæmpɪŋ/",
+      "graphemes": [
+        "c",
+        "a",
+        "m",
+        "p",
+        "i",
+        "ng"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "m",
+        "p",
+        "ɪ",
+        "ŋ/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "m",
+        "p",
+        "ĭ",
+        "ŋ/"
+      ],
+      "tags": [
+        "closed",
+        "cluster",
+        "digraph",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "camp + ing；ng 發 /ŋ/。go camping 去露營。"
+    },
+    {
+      "number": "🏫 校園",
+      "word": "campus",
+      "ipa": "/ˈkæmpəs/",
+      "graphemes": [
+        "c",
+        "a",
+        "m",
+        "p",
+        "u",
+        "s"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "m",
+        "p",
+        "ə",
+        "s/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "m",
+        "p",
+        "ə",
+        "s/"
+      ],
+      "tags": [
+        "closed",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "u 弱化發 /ə/。"
+    },
+    {
+      "number": "可以；能；罐頭",
+      "word": "can",
+      "ipa": "/kæn/",
+      "graphemes": [
+        "c",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/k",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/k",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/；常弱讀為 /ə/。"
+    },
+    {
+      "number": "可以；能；罐頭",
+      "word": "can't",
+      "ipa": "/kænt/",
+      "graphemes": [
+        "c",
+        "a",
+        "n",
+        "'",
+        "t"
+      ],
+      "phonemes": [
+        "/k",
+        "æ",
+        "n",
+        " ",
+        "t/"
+      ],
+      "phonics": [
+        "/k",
+        "ă",
+        "n",
+        " ",
+        "t/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        0
+      ],
+      "audio": "audio/auxi/cant.mp3",
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "加拿大",
+      "word": "Canada",
+      "ipa": "/ˈkænədə/",
+      "graphemes": [
+        "C",
+        "a",
+        "n",
+        "a",
+        "d",
+        "a"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "n",
+        "ə",
+        "d",
+        "ə/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "n",
+        "ə",
+        "d",
+        "ə/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "重音在 Can-（閉音節）；後兩個 a 弱化為 /ə/。"
+    },
+    {
+      "number": "❌ 取消",
+      "word": "cancel",
+      "ipa": "/ˈkænsəl/",
+      "graphemes": [
+        "c",
+        "a",
+        "n",
+        "c",
+        "e",
+        "l"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "n",
+        "s",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "n",
+        "s",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 can-（閉音節）；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "🎗️ 癌症",
+      "word": "cancer",
+      "ipa": "/ˈkænsɚ/",
+      "graphemes": [
+        "c",
+        "a",
+        "n",
+        "c",
+        "er"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "n",
+        "s",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "n",
+        "s",
+        "er/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "c 在 e 前多讀 /s/；er → /ɚ/。"
+    },
+    {
+      "number": "🗳️ 候選人",
+      "word": "candidate",
+      "ipa": "/ˈkændəˌdeɪt/",
+      "graphemes": [
+        "c",
+        "a",
+        "n",
+        "d",
+        "i",
+        "d",
+        "a",
+        "t",
+        "e"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "n",
+        "d",
+        "ə",
+        "d",
+        "eɪ",
+        "t",
+        "-/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "n",
+        "d",
+        "ə",
+        "d",
+        "ā",
+        "t",
+        "-/"
+      ],
+      "tags": [
+        "closed",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 can-；i 弱化；字尾 a_e 發 /eɪ/。"
+    },
+    {
+      "number": "🕯 蠟燭",
+      "word": "candle",
+      "ipa": "/ˈkændl/",
+      "graphemes": [
+        "c",
+        "a",
+        "n",
+        "d",
+        "le"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "n",
+        "d",
+        "əl/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "n",
+        "d",
+        "əl/"
+      ],
+      "tags": [
+        "closed",
+        "cle"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "le 發 /l/。"
+    },
+    {
+      "number": "🍬 糖果",
+      "word": "candy",
+      "ipa": "/ˈkændi/",
+      "graphemes": [
+        "c",
+        "a",
+        "n",
+        "d",
+        "y"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "n",
+        "d",
+        "i/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "n",
+        "d",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "y 字尾發 /i/。"
+    },
+    {
+      "number": "🧢 帽子（無簷便帽）",
+      "word": "cap",
+      "ipa": "/kæp/",
+      "graphemes": [
+        "c",
+        "a",
+        "p"
+      ],
+      "phonemes": [
+        "/k",
+        "æ",
+        "p/"
+      ],
+      "phonics": [
+        "/k",
+        "ă",
+        "p/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "🧑‍✈️ 隊長；船長",
+      "word": "captain",
+      "ipa": "/ˈkæptən/",
+      "graphemes": [
+        "c",
+        "a",
+        "p",
+        "t",
+        "ai",
+        "n"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "p",
+        "t",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "p",
+        "t",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "closed",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "重音在 cap-；pt 子音群；ai 弱化發 /ə/。"
+    },
+    {
+      "number": "📬 運送者",
+      "word": "carrier",
+      "ipa": "/ˈkæriɚ/",
+      "graphemes": [
+        "c",
+        "a",
+        "rr",
+        "i",
+        "er"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "r",
+        "i",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "r",
+        "ē",
+        "er/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "carry + er；rr 重複字母；i 發 /i/；er 發 /ɚ/。"
+    },
+    {
+      "number": "🥕 紅蘿蔔",
+      "word": "carrot",
+      "ipa": "/ˈkærət/",
+      "graphemes": [
+        "c",
+        "a",
+        "rr",
+        "o",
+        "t"
+      ],
+      "phonemes": [
+        "/'k",
+        "ɛ",
+        "r",
+        "ə",
+        "t/"
+      ],
+      "phonics": [
+        "/'k",
+        "ĕ",
+        "r",
+        "ə",
+        "t/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "arr 發 /ɛr/；o 弱化。"
+    },
+    {
+      "number": "🎒 攜帶",
+      "word": "carry",
+      "ipa": "/ˈkæri/",
+      "graphemes": [
+        "c",
+        "a",
+        "rr",
+        "y"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "r",
+        "i/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "r",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 car-（閉音節）；y 字尾發 /i/。"
+    },
+    {
+      "number": "💵 現金",
+      "word": "cash",
+      "ipa": "/kæʃ/",
+      "graphemes": [
+        "c",
+        "a",
+        "sh"
+      ],
+      "phonemes": [
+        "/k",
+        "æ",
+        "ʃ/"
+      ],
+      "phonics": [
+        "/k",
+        "ă",
+        "sh/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "c 發 /k/；sh 為二合字母發 /sh/。"
+    },
+    {
+      "number": "🏰 城堡",
+      "word": "castle",
+      "ipa": "/ˈkæsəl/",
+      "graphemes": [
+        "c",
+        "a",
+        "s",
+        "t",
+        "le"
+      ],
+      "phonemes": [
+        "/'k",
+        "æ",
+        "s",
+        "-",
+        "əl/"
+      ],
+      "phonics": [
+        "/'k",
+        "ă",
+        "s",
+        "-",
+        "əl/"
+      ],
+      "tags": [
+        "closed",
+        "silent_consonant",
+        "cle"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "重音在 cas-（閉音節）；a 發短音 /ă/；t 不發音。"
+    },
+    {
+      "number": "🐱 貓",
+      "word": "cat",
+      "ipa": "/kæt/",
+      "graphemes": [
+        "c",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/k",
+        "æ",
+        "t/"
+      ],
+      "phonics": [
+        "/k",
+        "ă",
+        "t/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "c 發 /k/；a 發短母音 a /æ/ 。"
+    },
+    {
+      "number": "抓住(原形)",
+      "word": "catch",
+      "ipa": "/kætʃ/",
+      "graphemes": [
+        "c",
+        "a",
+        "tch"
+      ],
+      "phonemes": [
+        "/k",
+        "æ",
+        "tʃ/"
+      ],
+      "phonics": [
+        "/k",
+        "ă",
+        "ch/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        1
+      ],
+      "hint": "tch 發 ch;短母音後常用 tch"
+    },
+    {
+      "number": "🎲 機會",
+      "word": "chance",
+      "ipa": "/tʃæns/",
+      "graphemes": [
+        "ch",
+        "a",
+        "n",
+        "ce"
+      ],
+      "phonemes": [
+        "/tʃ",
+        "æ",
+        "n",
+        "s/"
+      ],
+      "phonics": [
+        "/ch",
+        "ă",
+        "n",
+        "s/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "單音節閉音節；ch 為 digraph；a 發短音 /ă/。"
+    },
+    {
+      "number": "📺 頻道",
+      "word": "channel",
+      "ipa": "/ˈtʃænəl/",
+      "graphemes": [
+        "ch",
+        "a",
+        "nn",
+        "e",
+        "l"
+      ],
+      "phonemes": [
+        "/'tʃ",
+        "æ",
+        "n",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'ch",
+        "ă",
+        "n",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 chan-（閉音節）；ch 為 digraph；a 發短音 /ă/；nn 為 floss。"
+    },
+    {
+      "number": "💬 談話",
+      "word": "chat",
+      "ipa": "/tʃæt/",
+      "graphemes": [
+        "ch",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/tʃ",
+        "æ",
+        "t/"
+      ],
+      "phonics": [
+        "/ch",
+        "ă",
+        "t/"
+      ],
+      "tags": [
+        "digraph",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ch 發 /tʃ/；字尾 t 加 -ed 發 /ɪd/（chatted 要重複 t）。"
+    },
+    {
+      "number": "👏 拍手",
+      "word": "clap",
+      "ipa": "/klæp/",
+      "graphemes": [
+        "c",
+        "l",
+        "a",
+        "p"
+      ],
+      "phonemes": [
+        "/k",
+        "l",
+        "æ",
+        "p/"
+      ],
+      "phonics": [
+        "/k",
+        "l",
+        "ă",
+        "p/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節閉音節；cl 混合音；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "🏫 班級",
+      "word": "class",
+      "ipa": "/klæs/",
+      "graphemes": [
+        "c",
+        "l",
+        "a",
+        "ss"
+      ],
+      "phonemes": [
+        "/k",
+        "l",
+        "æ",
+        "s/"
+      ],
+      "phonics": [
+        "/k",
+        "l",
+        "ă",
+        "s/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /æ/；ss 發 /s/。"
+    },
+    {
+      "number": "🏫 班級（複數）",
+      "word": "classes",
+      "ipa": "/ˈklæsɪz/",
+      "graphemes": [
+        "c",
+        "l",
+        "a",
+        "ss",
+        "es"
+      ],
+      "phonemes": [
+        "/'k",
+        "l",
+        "æ",
+        "s",
+        "ɪz/"
+      ],
+      "phonics": [
+        "/'k",
+        "l",
+        "ă",
+        "s",
+        "ĭz/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc",
+        "floss",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "class 的複數：ss 後加 es，多一個音節發 /ɪz/。"
+    },
+    {
+      "number": "🎻 古典的",
+      "word": "classical",
+      "ipa": "/ˈklæsɪkəl/",
+      "graphemes": [
+        "c",
+        "l",
+        "a",
+        "ss",
+        "i",
+        "c",
+        "a",
+        "l"
+      ],
+      "phonemes": [
+        "/'k",
+        "l",
+        "æ",
+        "s",
+        "ɪ",
+        "k",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'k",
+        "l",
+        "ă",
+        "s",
+        "ĭ",
+        "k",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 clas-（閉音節）；cl 為 cluster；ss 為 floss。"
+    },
+    {
+      "number": "🏫👫🏻同學",
+      "word": "classmate",
+      "ipa": "/ˈklæs.meɪt/",
+      "graphemes": [
+        "c",
+        "l",
+        "a",
+        "ss",
+        "m",
+        "a",
+        "t",
+        "e"
+      ],
+      "phonemes": [
+        "/'k",
+        "l",
+        "æ",
+        "s",
+        "m",
+        "eɪ",
+        "t",
+        "-/"
+      ],
+      "phonics": [
+        "/'k",
+        "l",
+        "ă",
+        "s",
+        "m",
+        "ā",
+        "t",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "floss"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "class + mate。"
+    },
+    {
+      "number": "🏫 教室",
+      "word": "classroom",
+      "ipa": "/ˈklæsrum/",
+      "graphemes": [
+        "c",
+        "l",
+        "a",
+        "ss",
+        "r",
+        "oo",
+        "m"
+      ],
+      "phonemes": [
+        "/'k",
+        "l",
+        "æ",
+        "s",
+        "r",
+        "u",
+        "m/"
+      ],
+      "phonics": [
+        "/'k",
+        "l",
+        "ă",
+        "s",
+        "r",
+        "ū",
+        "m/"
+      ],
+      "tags": [
+        "cluster",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ss 發 /s/；oo 發 /u/。"
+    },
+    {
+      "number": "📢 命令",
+      "word": "command",
+      "ipa": "/kəˈmænd/",
+      "graphemes": [
+        "c",
+        "o",
+        "mm",
+        "a",
+        "n",
+        "d"
+      ],
+      "phonemes": [
+        "/k",
+        "ə",
+        "'m",
+        "æ",
+        "n",
+        "d/"
+      ],
+      "phonics": [
+        "/k",
+        "ə",
+        "'m",
+        "ă",
+        "n",
+        "d/"
+      ],
+      "tags": [
+        "closed",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -mand（閉音節）；o 弱化為 /ə/；a 發短音 /ă/；mm 為 floss。"
+    },
+    {
+      "number": "🦀 螃蟹",
+      "word": "crab",
+      "ipa": "/kræb/",
+      "graphemes": [
+        "c",
+        "r",
+        "a",
+        "b"
+      ],
+      "phonemes": [
+        "/k",
+        "r",
+        "æ",
+        "b/"
+      ],
+      "phonics": [
+        "/k",
+        "r",
+        "ă",
+        "b/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "📚 硬塞；死記",
+      "word": "cram",
+      "ipa": "/kræm/",
+      "graphemes": [
+        "c",
+        "r",
+        "a",
+        "m"
+      ],
+      "phonemes": [
+        "/k",
+        "r",
+        "æ",
+        "m/"
+      ],
+      "phonics": [
+        "/k",
+        "r",
+        "ă",
+        "m/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "cr 子音群；a 發短母音。cram school 補習班。"
+    },
+    {
+      "number": "👨🏻爸爸",
+      "word": "dad",
+      "ipa": "/dæd/",
+      "graphemes": [
+        "d",
+        "a",
+        "d"
+      ],
+      "phonemes": [
+        "/d",
+        "æ",
+        "d/"
+      ],
+      "phonics": [
+        "/d",
+        "ă",
+        "d/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "👨🏻爸爸",
+      "word": "daddy",
+      "ipa": "/ˈdædi/",
+      "graphemes": [
+        "d",
+        "a",
+        "dd",
+        "y"
+      ],
+      "phonemes": [
+        "/'d",
+        "æ",
+        "d",
+        "i/"
+      ],
+      "phonics": [
+        "/'d",
+        "ă",
+        "d",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/；字尾 y 發長母音 e /i/。"
+    },
+    {
+      "number": "💥 損害",
+      "word": "damage",
+      "ipa": "/ˈdæmɪdʒ/",
+      "graphemes": [
+        "d",
+        "a",
+        "m",
+        "a",
+        "ge"
+      ],
+      "phonemes": [
+        "/'d",
+        "æ",
+        "m",
+        "ɪ",
+        "dʒ/"
+      ],
+      "phonics": [
+        "/'d",
+        "ă",
+        "m",
+        "ĭ",
+        "-j/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "重音在 dam-；第二個 a 弱化發 /ɪ/；ge 發 /dʒ/。"
+    },
+    {
+      "number": "💃 跳舞",
+      "word": "dance",
+      "ipa": "/dæns/",
+      "graphemes": [
+        "d",
+        "a",
+        "n",
+        "ce"
+      ],
+      "phonemes": [
+        "/d",
+        "æ",
+        "n",
+        "s/"
+      ],
+      "phonics": [
+        "/d",
+        "ă",
+        "n",
+        "s/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ce 在此發 /s/。"
+    },
+    {
+      "number": "🐉 龍（幻想生物）",
+      "word": "dragon",
+      "ipa": "/ˈdrægən/",
+      "graphemes": [
+        "d",
+        "r",
+        "a",
+        "g",
+        "o",
+        "n"
+      ],
+      "phonemes": [
+        "/'d",
+        "r",
+        "æ",
+        "ɡ",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'d",
+        "r",
+        "ă",
+        "ɡ",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "closed"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "🐉 端午節",
+      "word": "Dragon Boat Festival",
+      "ipa": "/ˈdræɡən boʊt ˈfɛstəvəl/",
+      "graphemes": [
+        "D",
+        "r",
+        "a",
+        "g",
+        "o",
+        "n",
+        " ",
+        "B",
+        "oa",
+        "t",
+        " ",
+        "F",
+        "e",
+        "s",
+        "t",
+        "i",
+        "v",
+        "a",
+        "l"
+      ],
+      "phonemes": [
+        "/'d",
+        "r",
+        "æ",
+        "ɡ",
+        "ə",
+        "n",
+        " ",
+        "'b",
+        "oʊ",
+        "t",
+        " ",
+        "'f",
+        "ɛ",
+        "s",
+        "t",
+        "ə",
+        "v",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'d",
+        "r",
+        "ă",
+        "ɡ",
+        "ə",
+        "n",
+        " ",
+        "'b",
+        "ō",
+        "t",
+        " ",
+        "'f",
+        "ĕ",
+        "s",
+        "t",
+        "ə",
+        "v",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "oa 發 /oʊ/；festival 母音弱化。"
+    },
+    {
+      "number": "喝(過去式)",
+      "word": "drank",
+      "ipa": "/dræŋk/",
+      "graphemes": [
+        "d",
+        "r",
+        "a",
+        "n",
+        "k"
+      ],
+      "phonemes": [
+        "/d",
+        "r",
+        "æ",
+        "ŋ",
+        "k/"
+      ],
+      "phonics": [
+        "/d",
+        "r",
+        "ă",
+        "ŋ",
+        "k/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "dr 是 cluster;a 發短音 ă;nk 發 ng+k"
+    },
+    {
+      "number": "😳 使尷尬",
+      "word": "embarrass",
+      "ipa": "/ɪmˈbærəs/",
+      "graphemes": [
+        "e",
+        "m",
+        "b",
+        "a",
+        "rr",
+        "a",
+        "ss"
+      ],
+      "phonemes": [
+        "/ɪ",
+        "m",
+        "'b",
+        "æ",
+        "r",
+        "ə",
+        "s/"
+      ],
+      "phonics": [
+        "/ĭ",
+        "m",
+        "'b",
+        "ă",
+        "r",
+        "ə",
+        "s/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -bar-（閉音節）；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "📝 考試",
+      "word": "exam",
+      "ipa": "/ɪɡˈzæm/",
+      "graphemes": [
+        "e",
+        "x",
+        "a",
+        "m"
+      ],
+      "phonemes": [
+        "/ɪ",
+        "ɡ'z",
+        "æ",
+        "m/"
+      ],
+      "phonics": [
+        "/ĭ",
+        "ɡ'z",
+        "ă",
+        "m/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "x 發 /ɡz/。"
+    },
+    {
+      "number": "📝 例子",
+      "word": "example",
+      "ipa": "/ɪɡˈzæmpəl/",
+      "graphemes": [
+        "e",
+        "x",
+        "a",
+        "m",
+        "p",
+        "le"
+      ],
+      "phonemes": [
+        "/ɪ",
+        "ɡ'z",
+        "æ",
+        "m",
+        "p",
+        "əl/"
+      ],
+      "phonics": [
+        "/ĭ",
+        "ɡ'z",
+        "ă",
+        "m",
+        "p",
+        "əl/"
+      ],
+      "tags": [
+        "closed",
+        "cle"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "x 發 /ɡz/。"
+    },
+    {
+      "number": "✅ 事實",
+      "word": "fact",
+      "ipa": "/fækt/",
+      "graphemes": [
+        "f",
+        "a",
+        "c",
+        "t"
+      ],
+      "phonemes": [
+        "/f",
+        "æ",
+        "k",
+        "t/"
+      ],
+      "phonics": [
+        "/f",
+        "ă",
+        "k",
+        "t/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ct 子音群。"
+    },
+    {
+      "number": "✅ 查證事實的",
+      "word": "fact-checking",
+      "ipa": "/ˈfæktˌtʃɛkɪŋ/",
+      "graphemes": [
+        "f",
+        "a",
+        "c",
+        "t",
+        "-",
+        "ch",
+        "e",
+        "ck",
+        "i",
+        "ng"
+      ],
+      "phonemes": [
+        "/'f",
+        "æ",
+        "k",
+        "t",
+        "-",
+        "tʃ",
+        "ɛ",
+        "k",
+        "ɪ",
+        "ŋ/"
+      ],
+      "phonics": [
+        "/'f",
+        "ă",
+        "k",
+        "t",
+        "-",
+        "ch",
+        "ĕ",
+        "k",
+        "ĭ",
+        "ŋ/"
+      ],
+      "tags": [
+        "closed",
+        "cluster",
+        "digraph",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "fact + checking；ch 發 /tʃ/，ck 發 /k/。"
+    },
+    {
+      "number": "🏭 工廠",
+      "word": "factory",
+      "ipa": "/ˈfæktɚi/",
+      "graphemes": [
+        "f",
+        "a",
+        "c",
+        "t",
+        "or",
+        "y"
+      ],
+      "phonemes": [
+        "/'f",
+        "æ",
+        "k",
+        "t",
+        "ɚ",
+        "i/"
+      ],
+      "phonics": [
+        "/'f",
+        "ă",
+        "k",
+        "t",
+        "er",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 fac-（閉音節）；y 字尾 /i/。"
+    },
+    {
+      "number": "👨🏻‍👩🏻‍👧🏻‍👧🏻 家人；家庭",
+      "word": "family",
+      "ipa": "/ˈfæm.ə.li/",
+      "graphemes": [
+        "f",
+        "a",
+        "m",
+        "i",
+        "l",
+        "y"
+      ],
+      "phonemes": [
+        "/'f",
+        "æ",
+        "m",
+        "ə",
+        "l",
+        "i/"
+      ],
+      "phonics": [
+        "/'f",
+        "ă",
+        "m",
+        "ə",
+        "l",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "i 弱化為 /ə/；y 發長母音 e /i/。"
+    },
+    {
+      "number": "💨 風扇",
+      "word": "fan",
+      "ipa": "/fæn/",
+      "graphemes": [
+        "f",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/f",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/f",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /ă/。"
+    },
+    {
+      "number": "✨ 花俏的",
+      "word": "fancy",
+      "ipa": "/ˈfænsi/",
+      "graphemes": [
+        "f",
+        "a",
+        "n",
+        "c",
+        "y"
+      ],
+      "phonemes": [
+        "/'f",
+        "æ",
+        "n",
+        "s",
+        "i/"
+      ],
+      "phonics": [
+        "/'f",
+        "ă",
+        "n",
+        "s",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 fan-；閉音節短母音；-y 字尾。"
+    },
+    {
+      "number": "🎉 極好的",
+      "word": "fantastic",
+      "ipa": "/fænˈtæstɪk/",
+      "graphemes": [
+        "f",
+        "a",
+        "n",
+        "t",
+        "a",
+        "s",
+        "t",
+        "i",
+        "c"
+      ],
+      "phonemes": [
+        "/f",
+        "æ",
+        "n",
+        "'t",
+        "æ",
+        "s",
+        "t",
+        "ɪ",
+        "k/"
+      ],
+      "phonics": [
+        "/f",
+        "ă",
+        "n",
+        "'t",
+        "ă",
+        "s",
+        "t",
+        "ĭ",
+        "k/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -tas-；兩個閉音節短母音。"
+    },
+    {
+      "number": "👗 時尚",
+      "word": "fashion",
+      "ipa": "/ˈfæʃən/",
+      "graphemes": [
+        "f",
+        "a",
+        "sh",
+        "io",
+        "n"
+      ],
+      "phonemes": [
+        "/'f",
+        "æ",
+        "ʃ",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'f",
+        "ă",
+        "sh",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "重音在 fash-；sh 發 /ʃ/；io 弱化發 /ə/。"
+    },
+    {
+      "number": "👗 時尚的",
+      "word": "fashionable",
+      "ipa": "/ˈfæʃənəbəl/",
+      "graphemes": [
+        "f",
+        "a",
+        "shi",
+        "o",
+        "n",
+        "a",
+        "b",
+        "le"
+      ],
+      "phonemes": [
+        "/'f",
+        "æ",
+        "ʃ",
+        "ə",
+        "n",
+        "ə",
+        "b",
+        "əl/"
+      ],
+      "phonics": [
+        "/'f",
+        "ă",
+        "sh",
+        "ə",
+        "n",
+        "ə",
+        "b",
+        "əl/"
+      ],
+      "tags": [
+        "closed",
+        "digraph",
+        "cle",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 fash-；閉音節；sh 為 digraph；-able 字尾。"
+    },
+    {
+      "number": "⚡ 快速的",
+      "word": "fast",
+      "ipa": "/fæst/",
+      "graphemes": [
+        "f",
+        "a",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/f",
+        "æ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/f",
+        "ă",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /ă/。"
+    },
+    {
+      "number": "🍔 速食",
+      "word": "fast food",
+      "ipa": "/fæst fud/",
+      "graphemes": [
+        "f",
+        "a",
+        "s",
+        "t",
+        " ",
+        "f",
+        "oo",
+        "d"
+      ],
+      "phonemes": [
+        "/'f",
+        "æ",
+        "s",
+        "t",
+        " ",
+        "f",
+        "u",
+        "d/"
+      ],
+      "phonics": [
+        "/'f",
+        "ă",
+        "s",
+        "t",
+        " ",
+        "f",
+        "ū",
+        "d/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": ""
+    },
+    {
+      "number": "肥胖的",
+      "word": "fat",
+      "ipa": "/fæt/",
+      "graphemes": [
+        "f",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/f",
+        "æ",
+        "t/"
+      ],
+      "phonics": [
+        "/f",
+        "ă",
+        "t/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "🚩 旗子",
+      "word": "flag",
+      "ipa": "/flæɡ/",
+      "graphemes": [
+        "f",
+        "l",
+        "a",
+        "g"
+      ],
+      "phonemes": [
+        "/f",
+        "l",
+        "æ",
+        "ɡ/"
+      ],
+      "phonics": [
+        "/f",
+        "l",
+        "ă",
+        "ɡ/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "fl 子音群。"
+    },
+    {
+      "number": "🔦 手電筒",
+      "word": "flashlight",
+      "ipa": "/ˈflæʃˌlaɪt/",
+      "graphemes": [
+        "f",
+        "l",
+        "a",
+        "sh",
+        "l",
+        "igh",
+        "t"
+      ],
+      "phonemes": [
+        "/'f",
+        "l",
+        "æ",
+        "ʃ",
+        "l",
+        "aɪ",
+        "t/"
+      ],
+      "phonics": [
+        "/'f",
+        "l",
+        "ă",
+        "sh",
+        "l",
+        "ī",
+        "t/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "flash + light；sh 發 /ʃ/；igh 發 /aɪ/。"
+    },
+    {
+      "number": "法國",
+      "word": "France",
+      "ipa": "/fræns/",
+      "graphemes": [
+        "F",
+        "r",
+        "a",
+        "n",
+        "ce"
+      ],
+      "phonemes": [
+        "/f",
+        "r",
+        "æ",
+        "n",
+        "s/"
+      ],
+      "phonics": [
+        "/f",
+        "r",
+        "ă",
+        "n",
+        "s/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "fr 是混合音；ce 對應 /s/。"
+    },
+    {
+      "number": "坦率的",
+      "word": "frank",
+      "ipa": "/fræŋk/",
+      "graphemes": [
+        "f",
+        "r",
+        "a",
+        "n",
+        "k"
+      ],
+      "phonemes": [
+        "/f",
+        "r",
+        "æ",
+        "ŋ",
+        "k/"
+      ],
+      "phonics": [
+        "/f",
+        "r",
+        "ă",
+        "ŋ",
+        "k/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "n 在 k 前發 /ŋ/。"
+    },
+    {
+      "number": "🌀 星系",
+      "word": "galaxy",
+      "ipa": "/ˈɡæləksi/",
+      "graphemes": [
+        "g",
+        "a",
+        "l",
+        "a",
+        "x",
+        "y"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "æ",
+        "l",
+        "ə",
+        "ks",
+        "i/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "ă",
+        "l",
+        "ə",
+        "ks",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "x 發 /ks/；中間 a 弱化。"
+    },
+    {
+      "number": "↔️ 裂縫",
+      "word": "gap",
+      "ipa": "/ɡæp/",
+      "graphemes": [
+        "g",
+        "a",
+        "p"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "æ",
+        "p/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "ă",
+        "p/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /æ/。"
+    },
+    {
+      "number": "⛽ 瓦斯；汽油",
+      "word": "gas",
+      "ipa": "/ɡæs/",
+      "graphemes": [
+        "g",
+        "a",
+        "s"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "æ",
+        "s/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "ă",
+        "s/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /æ/。"
+    },
+    {
+      "number": "🤝 聚集",
+      "word": "gather",
+      "ipa": "/ˈɡæðɚ/",
+      "graphemes": [
+        "g",
+        "a",
+        "th",
+        "er"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "æ",
+        "ð",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "ă",
+        "th",
+        "er/"
+      ],
+      "tags": [
+        "closed",
+        "digraph",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 gath-（閉音節）；th 對應 /ð/；-er 字尾；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "🦒 長頸鹿",
+      "word": "giraffe",
+      "ipa": "/ʤɚæf/",
+      "graphemes": [
+        "g",
+        "i",
+        "r",
+        "a",
+        "ff",
+        "e"
+      ],
+      "phonemes": [
+        "/dʒ",
+        "ɪ",
+        "'r",
+        "æ",
+        "f",
+        "-/"
+      ],
+      "phonics": [
+        "/-j",
+        "ĭ",
+        "'r",
+        "ă",
+        "f",
+        "-/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "hint": "g 發 j /dʒ/；a 發短母音 a /æ/；ff 重複字母；字尾 e 靜音。"
+    },
+    {
+      "number": "😊 高興的",
+      "word": "glad",
+      "ipa": "/glæd/",
+      "graphemes": [
+        "g",
+        "l",
+        "a",
+        "d"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "l",
+        "æ",
+        "d/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "l",
+        "ă",
+        "d/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；gl 為 cluster；閉音節短母音。"
+    },
+    {
+      "number": "🥛 玻璃杯",
+      "word": "glass",
+      "ipa": "/ɡlæs/",
+      "graphemes": [
+        "g",
+        "l",
+        "a",
+        "ss"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "l",
+        "æ",
+        "s/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "l",
+        "ă",
+        "s/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ss 發單音 /s/。"
+    },
+    {
+      "number": "👓 眼鏡",
+      "word": "glasses",
+      "ipa": "/ˈɡlæsəz/",
+      "graphemes": [
+        "g",
+        "l",
+        "a",
+        "ss",
+        "es"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "l",
+        "æ",
+        "s",
+        "ɪz/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "l",
+        "ă",
+        "s",
+        "ĭz/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "floss",
+        "suffix"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "複數（兩片鏡片）；s 字尾複數型 +es，多加一個音節發 /ɪz/。"
+    },
+    {
+      "number": "🎓 畢業（動詞）",
+      "word": "graduate",
+      "ipa": "/ˈɡrædʒuˌeɪt/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "d",
+        "u",
+        "a",
+        "t",
+        "e"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "r",
+        "æ",
+        "dʒ",
+        "u",
+        "eɪ",
+        "t",
+        "-/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "r",
+        "ă",
+        "j",
+        "oo",
+        "ā",
+        "t",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "d 在 u 前發 /dʒ/；字尾 a_e 發 /eɪ/。"
+    },
+    {
+      "number": "⚖️ 公克",
+      "word": "gram",
+      "ipa": "/ɡræm/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "m"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "r",
+        "æ",
+        "m/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "r",
+        "ă",
+        "m/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /ă/。"
+    },
+    {
+      "number": "👧🏻孫女",
+      "word": "granddaughter",
+      "ipa": "/ˈɡrænˌdɔtɚ/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "n",
+        "d",
+        "d",
+        "augh",
+        "t",
+        "er"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "r",
+        "æ",
+        "n",
+        "-",
+        "d",
+        "ɔ",
+        "t",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "r",
+        "ă",
+        "n",
+        "-",
+        "d",
+        "aw",
+        "t",
+        "er/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "grand + daughter；d 通常不發音。"
+    },
+    {
+      "number": "👴🏻祖父",
+      "word": "grandfather",
+      "ipa": "/ˈɡrænˌfɑðɚ/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "n",
+        "d",
+        "f",
+        "a",
+        "th",
+        "er"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "r",
+        "æ",
+        "n",
+        "-",
+        "f",
+        "ɑ",
+        "ð",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "r",
+        "ă",
+        "n",
+        "-",
+        "f",
+        "ŏ",
+        "<u>th</u>",
+        "er/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "digraph",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "grand + father；d 通常不發音。"
+    },
+    {
+      "number": "👵🏻祖母",
+      "word": "grandma",
+      "ipa": "/ˈɡræn.mɑ/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "n",
+        "d",
+        "m",
+        "a"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "r",
+        "æ",
+        "n",
+        "-",
+        "m",
+        "ɑ/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "r",
+        "ă",
+        "n",
+        "-",
+        "m",
+        "ŏ/"
+      ],
+      "tags": [
+        "closed",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "口語；d 通常不發音。"
+    },
+    {
+      "number": "👵🏻祖母",
+      "word": "grandmother",
+      "ipa": "/ˈɡrænˌmʌðɚ/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "n",
+        "d",
+        "m",
+        "o",
+        "th",
+        "er"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "r",
+        "æ",
+        "n",
+        "-",
+        "m",
+        "ʌ",
+        "ð",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "r",
+        "ă",
+        "n",
+        "-",
+        "m",
+        "ŭ",
+        "<u>th</u>",
+        "er/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "digraph",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "grand + mother；d 通常不發音。"
+    },
+    {
+      "number": "👴🏻祖父",
+      "word": "grandpa",
+      "ipa": "/ˈɡræn.pɑ/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "n",
+        "d",
+        "p",
+        "a"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "r",
+        "æ",
+        "n",
+        "-",
+        "p",
+        "ɑ/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "r",
+        "ă",
+        "n",
+        "-",
+        "p",
+        "ŏ/"
+      ],
+      "tags": [
+        "closed",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "口語；d 通常不發音。"
+    },
+    {
+      "number": "🧓🏻👵🏻祖父母（之一）",
+      "word": "grandparent",
+      "ipa": "/ˈɡrænˌpɛrənt/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "n",
+        "d",
+        "p",
+        "a",
+        "r",
+        "e",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "r",
+        "æ",
+        "n",
+        "-",
+        "p",
+        "ɛ",
+        "r",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "r",
+        "ă",
+        "n",
+        "-",
+        "p",
+        "ĕ",
+        "r",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "hint": "grand + parent；d 通常不發音。"
+    },
+    {
+      "number": "👴👵 祖父母",
+      "word": "grandparents",
+      "ipa": "/ˈɡrænˌpɛrənts/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "n",
+        "d",
+        "p",
+        "a",
+        "r",
+        "e",
+        "n",
+        "t",
+        "s"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "r",
+        "æ",
+        "n",
+        "-",
+        "p",
+        "ɛ",
+        "r",
+        "ə",
+        "n",
+        "t",
+        "s/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "r",
+        "ă",
+        "n",
+        "-",
+        "p",
+        "ĕ",
+        "r",
+        "ə",
+        "n",
+        "t",
+        "s/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "silent_consonant",
+        "rcontrolled",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "grand + parents；d 不發音（像 grandpa）；par- 的 a 發 /ɛ/。"
+    },
+    {
+      "number": "👦🏻孫子",
+      "word": "grandson",
+      "ipa": "/ˈɡrænˌsʌn/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "n",
+        "d",
+        "s",
+        "o",
+        "n"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "r",
+        "æ",
+        "n",
+        "-",
+        "s",
+        "ʌ",
+        "n/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "r",
+        "ă",
+        "n",
+        "-",
+        "s",
+        "ŭ",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "hint": "grand + son；o 發短母音 u /ʌ/；d 通常不發音。"
+    },
+    {
+      "number": "🌿 草",
+      "word": "grass",
+      "ipa": "/ɡræs/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "ss"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "r",
+        "æ",
+        "s/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "r",
+        "ă",
+        "s/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "gr 混合音；ss 發單音 /s/。"
+    },
+    {
+      "number": "🍎 重力",
+      "word": "gravity",
+      "ipa": "/ˈɡrævɪti/",
+      "graphemes": [
+        "g",
+        "r",
+        "a",
+        "v",
+        "i",
+        "t",
+        "y"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "r",
+        "æ",
+        "v",
+        "ɪ",
+        "t",
+        "i/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "r",
+        "ă",
+        "v",
+        "ĭ",
+        "t",
+        "ē/"
+      ],
+      "tags": [
+        "cluster",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發 /ă/；y 字尾發 /ē/。"
+    },
+    {
+      "number": "🔄 習慣",
+      "word": "habit",
+      "ipa": "/ˈhæbɪt/",
+      "graphemes": [
+        "h",
+        "a",
+        "b",
+        "i",
+        "t"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "b",
+        "ɪ",
+        "t/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "b",
+        "ĭ",
+        "t/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 ha-（閉音節）；兩個短母音。"
+    },
+    {
+      "number": "有(過去式/過去分詞)",
+      "word": "had",
+      "ipa": "/hæd/",
+      "graphemes": [
+        "h",
+        "a",
+        "d"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "d/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "d/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "標準 CVC 閉音節"
+    },
+    {
+      "number": "沒有（had not）",
+      "word": "hadn't",
+      "ipa": "/hædənt/",
+      "graphemes": [
+        "h",
+        "a",
+        "d",
+        "n",
+        "'",
+        "t"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "d",
+        "n",
+        " ",
+        "t/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "d",
+        "n",
+        " ",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "audio": "audio/auxi/hadnt.mp3",
+      "hearts": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "had + not；a 發短母音 a /æ/。"
+    },
+    {
+      "number": "🌗 一半",
+      "word": "half",
+      "ipa": "/hæf/",
+      "graphemes": [
+        "h",
+        "a",
+        "l",
+        "f"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "-",
+        "f/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "-",
+        "f/"
+      ],
+      "tags": [
+        "cvc",
+        "silent_consonant",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "l 不發音。"
+    },
+    {
+      "number": "🍖 火腿",
+      "word": "ham",
+      "ipa": "/hæm/",
+      "graphemes": [
+        "h",
+        "a",
+        "m"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "m/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "m/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": ""
+    },
+    {
+      "number": "🍔 漢堡",
+      "word": "hamburger",
+      "ipa": "/ˈhæmbɝɡɚ/",
+      "graphemes": [
+        "h",
+        "a",
+        "m",
+        "b",
+        "ur",
+        "g",
+        "er"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "m",
+        "b",
+        "ɝ",
+        "ɡ",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "m",
+        "b",
+        "er",
+        "ɡ",
+        "er/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": ""
+    },
+    {
+      "number": "🍔 漢堡（複數）",
+      "word": "hamburgers",
+      "ipa": "/ˈhæmbɝɡɚz/",
+      "graphemes": [
+        "h",
+        "a",
+        "m",
+        "b",
+        "ur",
+        "g",
+        "er",
+        "s"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "m",
+        "b",
+        "ɝ",
+        "ɡ",
+        "ɚ",
+        "z/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "m",
+        "b",
+        "er",
+        "ɡ",
+        "er",
+        "z/"
+      ],
+      "tags": [
+        "closed",
+        "rcontrolled",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "hamburger 的複數；ur、er 都是 r 母音；字尾 s 發 /z/。"
+    },
+    {
+      "number": "🔨 鐵鎚",
+      "word": "hammer",
+      "ipa": "/ˈhæmɚ/",
+      "graphemes": [
+        "h",
+        "a",
+        "mm",
+        "er"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "m",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "m",
+        "er/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "mm 發單音 /m/。"
+    },
+    {
+      "number": "🤝 遞交",
+      "word": "hand",
+      "ipa": "/hænd/",
+      "graphemes": [
+        "h",
+        "a",
+        "n",
+        "d"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "n",
+        "d/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "n",
+        "d/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短音 ă。"
+    },
+    {
+      "number": "👜 手提包",
+      "word": "handbag",
+      "ipa": "/ˈhændbæɡ/",
+      "graphemes": [
+        "h",
+        "a",
+        "n",
+        "d",
+        "b",
+        "a",
+        "g"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "n",
+        "d",
+        "b",
+        "æ",
+        "ɡ/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "n",
+        "d",
+        "b",
+        "ă",
+        "ɡ/"
+      ],
+      "tags": [
+        "closed",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "hand + bag；兩個 a 都發短母音 a /æ/。"
+    },
+    {
+      "number": "手帕",
+      "word": "handkerchief",
+      "ipa": "/ˈhæŋkɚtʃɪf/",
+      "graphemes": [
+        "h",
+        "a",
+        "n",
+        "d",
+        "k",
+        "er",
+        "ch",
+        "ie",
+        "f"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "ŋ",
+        "-",
+        "k",
+        "ɚ",
+        "tʃ",
+        "ɪ",
+        "f/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "ŋ",
+        "-",
+        "k",
+        "er",
+        "ch",
+        "ĭ",
+        "f/"
+      ],
+      "tags": [
+        "closed",
+        "digraph",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "hint": "d 不發音；ch 發 /tʃ/；er 發 /ɚ/。"
+    },
+    {
+      "number": "🤲 處理",
+      "word": "handle",
+      "ipa": "/ˈhændəl/",
+      "graphemes": [
+        "h",
+        "a",
+        "n",
+        "d",
+        "le"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "n",
+        "d",
+        "əl/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "n",
+        "d",
+        "əl/"
+      ],
+      "tags": [
+        "closed",
+        "cle"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 han-（閉音節）；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "🙌 手（複數）",
+      "word": "hands",
+      "ipa": "/hændz/",
+      "graphemes": [
+        "h",
+        "a",
+        "n",
+        "d",
+        "s"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "n",
+        "d",
+        "z/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "n",
+        "d",
+        "z/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "hand 的複數；nd 子音群；字尾 s 發 /z/。"
+    },
+    {
+      "number": "🤵 英俊的",
+      "word": "handsome",
+      "ipa": "/ˈhænsəm/",
+      "graphemes": [
+        "h",
+        "a",
+        "n",
+        "d",
+        "s",
+        "o",
+        "m",
+        "e"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "n",
+        "-",
+        "s",
+        "ə",
+        "m",
+        "-/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "n",
+        "-",
+        "s",
+        "ə",
+        "m",
+        "-/"
+      ],
+      "tags": [
+        "closed",
+        "silent_consonant"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "d 不發音；some 的 o 不規則發弱音。"
+    },
+    {
+      "number": "懸掛(原形)",
+      "word": "hang",
+      "ipa": "/hæŋ/",
+      "graphemes": [
+        "h",
+        "a",
+        "ng"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "ŋ/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "ŋ/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ng 發 ŋ"
+    },
+    {
+      "number": "衣架",
+      "word": "hanger",
+      "ipa": "/ˈhæŋɚ/",
+      "graphemes": [
+        "h",
+        "a",
+        "ng",
+        "er"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "ŋ",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "ŋ",
+        "er/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "ng 發 /ng/。"
+    },
+    {
+      "number": "✨ 發生",
+      "word": "happen",
+      "ipa": "/ˈhæpən/",
+      "graphemes": [
+        "h",
+        "a",
+        "pp",
+        "e",
+        "n"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "p",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "p",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 hap-（閉音節）；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "😄 快樂的",
+      "word": "happy",
+      "ipa": "/ˈhæpi/",
+      "graphemes": [
+        "h",
+        "a",
+        "pp",
+        "y"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "p",
+        "i/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "p",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "pp 發單音 /p/。"
+    },
+    {
+      "number": "有（第三人稱單數）",
+      "word": "has",
+      "ipa": "/hæz/",
+      "graphemes": [
+        "h",
+        "a",
+        "s"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "z/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "z/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        false,
+        false,
+        true
+      ],
+      "hint": "a 發短母音 a /æ/；s 發 /z/。"
+    },
+    {
+      "number": "沒有（has not）",
+      "word": "hasn't",
+      "ipa": "/hæzənt/",
+      "graphemes": [
+        "h",
+        "a",
+        "s",
+        "n",
+        "'",
+        "t"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "z",
+        "n",
+        " ",
+        "t/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "z",
+        "n",
+        " ",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "audio": "audio/auxi/hasnt.mp3",
+      "hint": "has + not；a 發短母音 a /æ/；s 發 /z/。"
+    },
+    {
+      "number": "🎩 帽子",
+      "word": "hat",
+      "ipa": "/hæt/",
+      "graphemes": [
+        "h",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "t/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "t/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "🐣 孵化",
+      "word": "hatch",
+      "ipa": "/hætʃ/",
+      "graphemes": [
+        "h",
+        "a",
+        "tch"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "tʃ/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "ch/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "短母音後面的 /tʃ/ 拼成 tch；a 發短母音 ă。"
+    },
+    {
+      "number": "有(原形)",
+      "word": "have",
+      "ipa": "/hæv/",
+      "graphemes": [
+        "h",
+        "a",
+        "v",
+        "e"
+      ],
+      "phonemes": [
+        "/h",
+        "æ",
+        "v",
+        "-/"
+      ],
+      "phonics": [
+        "/h",
+        "ă",
+        "v",
+        "-/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "英文字尾不以 v 結尾,需加 e"
+    },
+    {
+      "number": "沒有（have not）",
+      "word": "haven't",
+      "ipa": "/ˈhævənt/",
+      "graphemes": [
+        "h",
+        "a",
+        "v",
+        "e",
+        "n",
+        "'",
+        "t"
+      ],
+      "phonemes": [
+        "/'h",
+        "æ",
+        "v",
+        "ə",
+        "n",
+        " ",
+        "t/"
+      ],
+      "phonics": [
+        "/'h",
+        "ă",
+        "v",
+        "ə",
+        "n",
+        " ",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "audio": "audio/auxi/havent.mp3",
+      "hint": "have + not；a 發短母音 a /æ/；' 只標示縮寫，不發音。"
+    },
+    {
+      "number": "💭 想像",
+      "word": "imagine",
+      "ipa": "/ɪˈmædʒɪn/",
+      "graphemes": [
+        "i",
+        "m",
+        "a",
+        "g",
+        "i",
+        "n",
+        "e"
+      ],
+      "phonemes": [
+        "/ɪ",
+        "'m",
+        "æ",
+        "dʒ",
+        "ɪ",
+        "n",
+        "-/"
+      ],
+      "phonics": [
+        "/ĭ",
+        "'m",
+        "ă",
+        "j",
+        "ĭ",
+        "n",
+        "-/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -mag-（閉音節）；g 在 i 前發 /dʒ/；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "🌍 國際的",
+      "word": "international",
+      "ipa": "/ˌɪntɚˈnæʃənəl/",
+      "graphemes": [
+        "i",
+        "n",
+        "t",
+        "er",
+        "n",
+        "a",
+        "tion",
+        "a",
+        "l"
+      ],
+      "phonemes": [
+        "/ɪ",
+        "n",
+        "t",
+        "ɚ",
+        "n",
+        "'æ",
+        "ʃən",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/ĭ",
+        "n",
+        "t",
+        "er",
+        "n",
+        "'ă",
+        "shən",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "irregular",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "重音在 -na-；第一音節閉音節；ti 對應 /ʃ/（需記）；-al 字尾。"
+    },
+    {
+      "number": "🎃 南瓜燈",
+      "word": "jack-o'-lantern",
+      "ipa": "/ˈdʒækəˌlæntɚn/",
+      "graphemes": [
+        "j",
+        "a",
+        "ck",
+        "-",
+        "o",
+        "'",
+        "-",
+        "l",
+        "a",
+        "n",
+        "t",
+        "er",
+        "n"
+      ],
+      "phonemes": [
+        "/'dʒ",
+        "æ",
+        "k",
+        "-",
+        "ə",
+        "-",
+        "-",
+        "l",
+        "æ",
+        "n",
+        "t",
+        "ɚ",
+        "n/"
+      ],
+      "phonics": [
+        "/'-j",
+        "ă",
+        "k",
+        "-",
+        "ə",
+        "-",
+        "-",
+        "l",
+        "ă",
+        "n",
+        "t",
+        "er",
+        "n/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "jack + o' + lantern；ck 發 /k/；o' 弱化發 /ə/；er 發 /ɚ/。"
+    },
+    {
+      "number": "🧥 夾克",
+      "word": "jacket",
+      "ipa": "/ˈdʒækɪt/",
+      "graphemes": [
+        "j",
+        "a",
+        "ck",
+        "e",
+        "t"
+      ],
+      "phonemes": [
+        "/'dʒ",
+        "æ",
+        "k",
+        "ɪ",
+        "t/"
+      ],
+      "phonics": [
+        "/'-j",
+        "ă",
+        "k",
+        "ĭ",
+        "t/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/；ck 發 /k/。"
+    },
+    {
+      "number": "🫙 果醬",
+      "word": "jam",
+      "ipa": "/dʒæm/",
+      "graphemes": [
+        "j",
+        "a",
+        "m"
+      ],
+      "phonemes": [
+        "/dʒ",
+        "æ",
+        "m/"
+      ],
+      "phonics": [
+        "/-j",
+        "ă",
+        "m/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /æ/。"
+    },
+    {
+      "number": "1️⃣ 一月",
+      "word": "January",
+      "ipa": "/ˈdʒænjuɛri/",
+      "graphemes": [
+        "J",
+        "a",
+        "n",
+        "u",
+        "a",
+        "r",
+        "y"
+      ],
+      "phonemes": [
+        "/'dʒ",
+        "æ",
+        "n",
+        "ju",
+        "ɛ",
+        "r",
+        "i/"
+      ],
+      "phonics": [
+        "/'-j",
+        "ă",
+        "n",
+        "yū",
+        "ĕ",
+        "r",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "重音在 Jan (閉音節)；u 發 /yū/；ary 的 a 發 /ɛ/。"
+    },
+    {
+      "number": "日本",
+      "word": "Japan",
+      "ipa": "/dʒəˈpæn/",
+      "graphemes": [
+        "J",
+        "a",
+        "p",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/dʒ",
+        "ə",
+        "'p",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/-j",
+        "ə",
+        "'p",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "第一個 a 弱化為 /ə/；重音在 -pan（閉音節）。"
+    },
+    {
+      "number": "🎷 爵士樂",
+      "word": "jazz",
+      "ipa": "/dʒæz/",
+      "graphemes": [
+        "j",
+        "a",
+        "zz"
+      ],
+      "phonemes": [
+        "/dʒ",
+        "æ",
+        "z/"
+      ],
+      "phonics": [
+        "/j",
+        "ă",
+        "z/"
+      ],
+      "tags": [
+        "cvc",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": ""
+    },
+    {
+      "number": "🧪 實驗室",
+      "word": "lab",
+      "ipa": "/læb/",
+      "graphemes": [
+        "l",
+        "a",
+        "b"
+      ],
+      "phonemes": [
+        "/l",
+        "æ",
+        "b/"
+      ],
+      "phonics": [
+        "/l",
+        "ă",
+        "b/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "laboratory 的縮寫；CVC 短母音。"
+    },
+    {
+      "number": "🚫 缺乏",
+      "word": "lack",
+      "ipa": "/læk/",
+      "graphemes": [
+        "l",
+        "a",
+        "ck"
+      ],
+      "phonemes": [
+        "/l",
+        "æ",
+        "k/"
+      ],
+      "phonics": [
+        "/l",
+        "ă",
+        "k/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ck 發 /k/。"
+    },
+    {
+      "number": "🐑 小綿羊",
+      "word": "lamb",
+      "ipa": "/læm/",
+      "graphemes": [
+        "l",
+        "a",
+        "m",
+        "b"
+      ],
+      "phonemes": [
+        "/l",
+        "æ",
+        "m",
+        "-/"
+      ],
+      "phonics": [
+        "/l",
+        "ă",
+        "m",
+        "-/"
+      ],
+      "tags": [
+        "cvc",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "hint": "sheep 的幼崽；a 發短母音 a /æ/；字尾 b 不發音。"
+    },
+    {
+      "number": "💡 燈",
+      "word": "lamp",
+      "ipa": "/læmp/",
+      "graphemes": [
+        "l",
+        "a",
+        "m",
+        "p"
+      ],
+      "phonemes": [
+        "/l",
+        "æ",
+        "m",
+        "p/"
+      ],
+      "phonics": [
+        "/l",
+        "ă",
+        "m",
+        "p/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發 /ă/；mp 混合音。"
+    },
+    {
+      "number": "🌍 陸地",
+      "word": "land",
+      "ipa": "/lænd/",
+      "graphemes": [
+        "l",
+        "a",
+        "n",
+        "d"
+      ],
+      "phonemes": [
+        "/l",
+        "æ",
+        "n",
+        "d/"
+      ],
+      "phonics": [
+        "/l",
+        "ă",
+        "n",
+        "d/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "nd 子音群。"
+    },
+    {
+      "number": "🛬 著陸（過去式）",
+      "word": "landed",
+      "ipa": "/ˈlændɪd/",
+      "graphemes": [
+        "l",
+        "a",
+        "n",
+        "d",
+        "ed"
+      ],
+      "phonemes": [
+        "/'l",
+        "æ",
+        "n",
+        "d",
+        "ɪd/"
+      ],
+      "phonics": [
+        "/'l",
+        "ă",
+        "n",
+        "d",
+        "ĭd/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "land + ed；d 後的 ed 發 /ɪd/，多一個音節。"
+    },
+    {
+      "number": "🗣️ 語言",
+      "word": "language",
+      "ipa": "/ˈlæŋɡwɪdʒ/",
+      "graphemes": [
+        "l",
+        "a",
+        "n",
+        "g",
+        "u",
+        "a",
+        "ge"
+      ],
+      "phonemes": [
+        "/'l",
+        "æ",
+        "ŋ",
+        "ɡ",
+        "w",
+        "ɪ",
+        "dʒ/"
+      ],
+      "phonics": [
+        "/'l",
+        "ă",
+        "ŋ",
+        "ɡ",
+        "w",
+        "ĭ",
+        "-j/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "gu 發 /gw/，age 弱化發 /ɪdʒ/。"
+    },
+    {
+      "number": "🏮 燈籠",
+      "word": "lantern",
+      "ipa": "/ˈlæntɚn/",
+      "graphemes": [
+        "l",
+        "a",
+        "n",
+        "t",
+        "er",
+        "n"
+      ],
+      "phonemes": [
+        "/'l",
+        "æ",
+        "n",
+        "t",
+        "ɚ",
+        "n/"
+      ],
+      "phonics": [
+        "/'l",
+        "ă",
+        "n",
+        "t",
+        "er",
+        "n/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "er 發 /ɚ/。"
+    },
+    {
+      "number": "🏮 元宵節",
+      "word": "Lantern Festival",
+      "ipa": "/ˈlæntɚn ˈfɛstəvəl/",
+      "graphemes": [
+        "L",
+        "a",
+        "n",
+        "t",
+        "er",
+        "n",
+        " ",
+        "F",
+        "e",
+        "s",
+        "t",
+        "i",
+        "v",
+        "a",
+        "l"
+      ],
+      "phonemes": [
+        "/'l",
+        "æ",
+        "n",
+        "t",
+        "ɚ",
+        "n",
+        " ",
+        "'f",
+        "ɛ",
+        "s",
+        "t",
+        "ə",
+        "v",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'l",
+        "ă",
+        "n",
+        "t",
+        "er",
+        "n",
+        " ",
+        "'f",
+        "ĕ",
+        "s",
+        "t",
+        "ə",
+        "v",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": ""
+    },
+    {
+      "number": "最後",
+      "word": "last",
+      "ipa": "/læst/",
+      "graphemes": [
+        "l",
+        "a",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/l",
+        "æ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/l",
+        "ă",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 /æ/。"
+    },
+    {
+      "number": "⏩ 後者的",
+      "word": "latter",
+      "ipa": "/ˈlætɚ/",
+      "graphemes": [
+        "l",
+        "a",
+        "tt",
+        "er"
+      ],
+      "phonemes": [
+        "/'l",
+        "æ",
+        "t",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'l",
+        "ă",
+        "t",
+        "er/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 lat-；閉音節短母音；-er 字尾。"
+    },
+    {
+      "number": "😂 笑",
+      "word": "laugh",
+      "ipa": "/læf/",
+      "graphemes": [
+        "l",
+        "au",
+        "gh"
+      ],
+      "phonemes": [
+        "/l",
+        "æ",
+        "-/"
+      ],
+      "phonics": [
+        "/l",
+        "ă",
+        "-/"
+      ],
+      "tags": [
+        "irregular",
+        "silent_consonant"
+      ],
+      "hearts": [
+        0,
+        1,
+        1
+      ],
+      "hint": "單音節閉音節；au 對應 /æ/（需記）；gh 不發音；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "👩 女士(口語)",
+      "word": "ma'am",
+      "ipa": "/mæm/",
+      "graphemes": [
+        "m",
+        "a",
+        "'am"
+      ],
+      "phonemes": [
+        "/m",
+        "æ",
+        "m/"
+      ],
+      "phonics": [
+        "/m",
+        "ă",
+        "m/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "Madam 的口語縮讀；'am 發 /m/。"
+    },
+    {
+      "number": "😠 瘋狂/生氣",
+      "word": "mad",
+      "ipa": "/mæd/",
+      "graphemes": [
+        "m",
+        "a",
+        "d"
+      ],
+      "phonemes": [
+        "/m",
+        "æ",
+        "d/"
+      ],
+      "phonics": [
+        "/m",
+        "ă",
+        "d/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /æ/。"
+    },
+    {
+      "number": "🪄 魔術",
+      "word": "magic",
+      "ipa": "/ˈmædʒɪk/",
+      "graphemes": [
+        "m",
+        "a",
+        "g",
+        "i",
+        "c"
+      ],
+      "phonemes": [
+        "/'m",
+        "æ",
+        "dʒ",
+        "ɪ",
+        "k/"
+      ],
+      "phonics": [
+        "/'m",
+        "ă",
+        "-j",
+        "ĭ",
+        "k/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 mag-；g 在 i 前發軟音 /dʒ/。"
+    },
+    {
+      "number": "👨🏻男人",
+      "word": "man",
+      "ipa": "/mæn/",
+      "graphemes": [
+        "m",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/m",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/m",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "🧑‍💼 經理",
+      "word": "manager",
+      "ipa": "/ˈmænɪdʒɚ/",
+      "graphemes": [
+        "m",
+        "a",
+        "n",
+        "a",
+        "g",
+        "er"
+      ],
+      "phonemes": [
+        "/'m",
+        "æ",
+        "n",
+        "ə",
+        "dʒ",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'m",
+        "ă",
+        "n",
+        "ə",
+        "-j",
+        "er/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 man-；g 發 /dʒ/（需記）；-er 字尾。"
+    },
+    {
+      "number": "中文/華語",
+      "word": "Mandarin",
+      "ipa": "/ˈmændərɪn/",
+      "graphemes": [
+        "M",
+        "a",
+        "n",
+        "d",
+        "a",
+        "r",
+        "i",
+        "n"
+      ],
+      "phonemes": [
+        "/'m",
+        "æ",
+        "n",
+        "d",
+        "ə",
+        "r",
+        "ɪ",
+        "n/"
+      ],
+      "phonics": [
+        "/'m",
+        "ă",
+        "n",
+        "d",
+        "ə",
+        "r",
+        "ĭ",
+        "n/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 Man-（閉音節）；中間 a 弱化為 /ə/。"
+    },
+    {
+      "number": "🥭 芒果",
+      "word": "mango",
+      "ipa": "/ˈmæŋɡoʊ/",
+      "graphemes": [
+        "m",
+        "a",
+        "n",
+        "g",
+        "o"
+      ],
+      "phonemes": [
+        "/'m",
+        "æ",
+        "ŋ",
+        "ɡ",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/'m",
+        "ă",
+        "ŋ",
+        "ɡ",
+        "ō/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "n 在 g 前發鼻音 /ŋ/。"
+    },
+    {
+      "number": "🎩 方式",
+      "word": "manner",
+      "ipa": "/ˈmænɚ/",
+      "graphemes": [
+        "m",
+        "a",
+        "nn",
+        "er"
+      ],
+      "phonemes": [
+        "/'m",
+        "æ",
+        "n",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'m",
+        "ă",
+        "n",
+        "er/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 man-（閉音節）；a 發短音 /ă/；nn 為 floss；-er 字尾。"
+    },
+    {
+      "number": "🗺 地圖",
+      "word": "map",
+      "ipa": "/mæp/",
+      "graphemes": [
+        "m",
+        "a",
+        "p"
+      ],
+      "phonemes": [
+        "/m",
+        "æ",
+        "p/"
+      ],
+      "phonics": [
+        "/m",
+        "ă",
+        "p/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短音 /ă/。"
+    },
+    {
+      "number": "結婚",
+      "word": "marry",
+      "ipa": "/ˈmæri/",
+      "graphemes": [
+        "m",
+        "a",
+        "rr",
+        "y"
+      ],
+      "phonemes": [
+        "/'m",
+        "ɛ",
+        "r",
+        "i/"
+      ],
+      "phonics": [
+        "/'m",
+        "ĕ",
+        "r",
+        "ē/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 e /ɛ/；部份地區 a 發短母音 a /æ/；字尾 y 發長母音 e /i/。"
+    },
+    {
+      "number": "😷 口罩；面罩",
+      "word": "mask",
+      "ipa": "/mæsk/",
+      "graphemes": [
+        "m",
+        "a",
+        "s",
+        "k"
+      ],
+      "phonemes": [
+        "/m",
+        "æ",
+        "s",
+        "k/"
+      ],
+      "phonics": [
+        "/m",
+        "ă",
+        "s",
+        "k/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "⚖️ 質量",
+      "word": "mass",
+      "ipa": "/mæs/",
+      "graphemes": [
+        "m",
+        "a",
+        "ss"
+      ],
+      "phonemes": [
+        "/m",
+        "æ",
+        "s/"
+      ],
+      "phonics": [
+        "/m",
+        "ă",
+        "s/"
+      ],
+      "tags": [
+        "cvc",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節閉音節；a 發短音 /ă/；ss 為 floss。"
+    },
+    {
+      "number": "🎓 大師",
+      "word": "master",
+      "ipa": "/ˈmæstɚ/",
+      "graphemes": [
+        "m",
+        "a",
+        "s",
+        "t",
+        "er"
+      ],
+      "phonemes": [
+        "/'m",
+        "æ",
+        "s",
+        "t",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'m",
+        "ă",
+        "s",
+        "t",
+        "er/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "er 發 /ɚ/。"
+    },
+    {
+      "number": "墊子",
+      "word": "mat",
+      "ipa": "/mæt/",
+      "graphemes": [
+        "m",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/m",
+        "æ",
+        "t/"
+      ],
+      "phonics": [
+        "/m",
+        "ă",
+        "t/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /ă/。"
+    },
+    {
+      "number": "🔥 匹配",
+      "word": "match",
+      "ipa": "/mætʃ/",
+      "graphemes": [
+        "m",
+        "a",
+        "tch"
+      ],
+      "phonemes": [
+        "/m",
+        "æ",
+        "tʃ/"
+      ],
+      "phonics": [
+        "/m",
+        "ă",
+        "ch/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節閉音節；tch 為 digraph；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "➕ 數學",
+      "word": "math",
+      "ipa": "/mæθ/",
+      "graphemes": [
+        "m",
+        "a",
+        "th"
+      ],
+      "phonemes": [
+        "/m",
+        "æ",
+        "θ/"
+      ],
+      "phonics": [
+        "/m",
+        "ă",
+        "th/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "th 發 /θ/。"
+    },
+    {
+      "number": "➗ 數學",
+      "word": "mathematics",
+      "ipa": "/ˌmæθəˈmætɪks/",
+      "graphemes": [
+        "m",
+        "a",
+        "th",
+        "e",
+        "m",
+        "a",
+        "t",
+        "i",
+        "c",
+        "s"
+      ],
+      "phonemes": [
+        "/m",
+        "æ",
+        "θ",
+        "ə",
+        "'m",
+        "æ",
+        "t",
+        "ɪ",
+        "k",
+        "s/"
+      ],
+      "phonics": [
+        "/m",
+        "ă",
+        "th",
+        "ə",
+        "'m",
+        "ă",
+        "t",
+        "ĭ",
+        "k",
+        "s/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -ma-；th 發 /θ/；第一個 e 弱化。"
+    },
+    {
+      "number": "要緊；事件；物質",
+      "word": "matter",
+      "ipa": "/ˈmætɚ/",
+      "graphemes": [
+        "m",
+        "a",
+        "tt",
+        "er"
+      ],
+      "phonemes": [
+        "/'m",
+        "æ",
+        "t",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'m",
+        "ă",
+        "t",
+        "er/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "er → /ɚ/；短母音 a /æ/。"
+    },
+    {
+      "number": "🔝 最大的",
+      "word": "maximum",
+      "ipa": "/ˈmæksəməm/",
+      "graphemes": [
+        "m",
+        "a",
+        "x",
+        "i",
+        "m",
+        "u",
+        "m"
+      ],
+      "phonemes": [
+        "/'m",
+        "æ",
+        "ks",
+        "ə",
+        "m",
+        "ə",
+        "m/"
+      ],
+      "phonics": [
+        "/'m",
+        "ă",
+        "ks",
+        "ə",
+        "m",
+        "ə",
+        "m/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 max-；兩個閉音節；x 對應 /ks/。"
+    },
+    {
+      "number": "🔧 修車師傅",
+      "word": "mechanic",
+      "ipa": "/məˈkænɪk/",
+      "graphemes": [
+        "m",
+        "e",
+        "ch",
+        "a",
+        "n",
+        "i",
+        "c"
+      ],
+      "phonemes": [
+        "/m",
+        "ə",
+        "'k",
+        "æ",
+        "n",
+        "ɪ",
+        "k/"
+      ],
+      "phonics": [
+        "/m",
+        "ə",
+        "'k",
+        "ă",
+        "n",
+        "ĭ",
+        "k/"
+      ],
+      "tags": [
+        "irregular",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -chan-（閉音節）；ch 讀 /k/（需記）。"
+    },
+    {
+      "number": "🧻 餐巾",
+      "word": "napkin",
+      "ipa": "/ˈnæpkɪn/",
+      "graphemes": [
+        "n",
+        "a",
+        "p",
+        "k",
+        "i",
+        "n"
+      ],
+      "phonemes": [
+        "/'n",
+        "æ",
+        "p",
+        "k",
+        "ɪ",
+        "n/"
+      ],
+      "phonics": [
+        "/'n",
+        "ă",
+        "p",
+        "k",
+        "ĭ",
+        "n/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發 /æ/；i 發 /ɪ/。"
+    },
+    {
+      "number": "🛤️ 狹窄的",
+      "word": "narrow",
+      "ipa": "/ˈnæroʊ/",
+      "graphemes": [
+        "n",
+        "a",
+        "rr",
+        "ow"
+      ],
+      "phonemes": [
+        "/'n",
+        "æ",
+        "r",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/'n",
+        "ă",
+        "r",
+        "ō/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 nar-（閉音節）；a 發短音 /ă/；rr 為 floss；ow 對應 /ō/。"
+    },
+    {
+      "number": "🇹🇼 國家的",
+      "word": "national",
+      "ipa": "/ˈnæʃənəl/",
+      "graphemes": [
+        "n",
+        "a",
+        "tion",
+        "a",
+        "l"
+      ],
+      "phonemes": [
+        "/'n",
+        "æ",
+        "ʃən",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'n",
+        "ă",
+        "shən",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 na-；a 發短母音 /æ/（不像 nation）；tion 發 /ʃən/。"
+    },
+    {
+      "number": "國籍",
+      "word": "nationality",
+      "ipa": "/næʃəˈnælɪti/",
+      "graphemes": [
+        "n",
+        "a",
+        "tion",
+        "a",
+        "l",
+        "i",
+        "t",
+        "y"
+      ],
+      "phonemes": [
+        "/n",
+        "æ",
+        "ʃə'n",
+        "æ",
+        "l",
+        "ɪ",
+        "t",
+        "i/"
+      ],
+      "phonics": [
+        "/n",
+        "ă",
+        "shə'n",
+        "ă",
+        "l",
+        "ĭ",
+        "t",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "刪除次重音；重音在 -nal（閉音節）；ti 對應 /sh/；o 弱化 /ə/；字尾 y 發 /ē/。"
+    },
+    {
+      "number": "🌳 自然的",
+      "word": "natural",
+      "ipa": "/ˈnætʃɚəl/",
+      "graphemes": [
+        "n",
+        "a",
+        "t",
+        "ur",
+        "a",
+        "l"
+      ],
+      "phonemes": [
+        "/'n",
+        "æ",
+        "tʃ",
+        "ɚ",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'n",
+        "ă",
+        "ch",
+        "er",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 nat-（閉音節）；a 發短音 /ă/；t+u 變成 /tʃ/。"
+    },
+    {
+      "number": "大洋洲",
+      "word": "Oceania",
+      "ipa": "/oʊʃiˈæniə/",
+      "graphemes": [
+        "O",
+        "c",
+        "e",
+        "a",
+        "n",
+        "i",
+        "a"
+      ],
+      "phonemes": [
+        "/oʊ",
+        "ʃ",
+        "i",
+        "'æ",
+        "n",
+        "i",
+        "ə/"
+      ],
+      "phonics": [
+        "/ō",
+        "sh",
+        "ē",
+        "'ă",
+        "n",
+        "ē",
+        "ə/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "刪除次重音；重音在 a；c 在此發 /sh/；字尾 a 弱化為 /ə/。"
+    },
+    {
+      "number": "🎒 打包",
+      "word": "pack",
+      "ipa": "/pæk/",
+      "graphemes": [
+        "p",
+        "a",
+        "ck"
+      ],
+      "phonemes": [
+        "/p",
+        "æ",
+        "k/"
+      ],
+      "phonics": [
+        "/p",
+        "ă",
+        "k/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節閉音節；ck 為 digraph；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "📦 包裹",
+      "word": "package",
+      "ipa": "/ˈpækɪdʒ/",
+      "graphemes": [
+        "p",
+        "a",
+        "ck",
+        "a",
+        "ge"
+      ],
+      "phonemes": [
+        "/'p",
+        "æ",
+        "k",
+        "ɪ",
+        "dʒ/"
+      ],
+      "phonics": [
+        "/'p",
+        "ă",
+        "k",
+        "ĭ",
+        "j/"
+      ],
+      "tags": [
+        "digraph",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "ck 發 /k/，age 字尾發 /ĭj/。"
+    },
+    {
+      "number": "🍳 平底鍋",
+      "word": "pan",
+      "ipa": "/pæn/",
+      "graphemes": [
+        "p",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/p",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/p",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /ă/。"
+    },
+    {
+      "number": "🥞 鬆餅",
+      "word": "pancake",
+      "ipa": "/ˈpænkeɪk/",
+      "graphemes": [
+        "p",
+        "a",
+        "n",
+        "c",
+        "a",
+        "k",
+        "e"
+      ],
+      "phonemes": [
+        "/'p",
+        "æ",
+        "n",
+        "k",
+        "eɪ",
+        "k",
+        "-/"
+      ],
+      "phonics": [
+        "/'p",
+        "ă",
+        "n",
+        "k",
+        "ā",
+        "k",
+        "-/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a_e 發長母音 /eɪ/。"
+    },
+    {
+      "number": "🐼 熊貓",
+      "word": "panda",
+      "ipa": "/ˈpændə/",
+      "graphemes": [
+        "p",
+        "a",
+        "n",
+        "d",
+        "a"
+      ],
+      "phonemes": [
+        "/'p",
+        "æ",
+        "n",
+        "d",
+        "ə/"
+      ],
+      "phonics": [
+        "/'p",
+        "ă",
+        "n",
+        "d",
+        "ə/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "第一個 a 發短母音 a /æ/。"
+    },
+    {
+      "number": "👖 長褲（美）",
+      "word": "pants",
+      "ipa": "/pænts/",
+      "graphemes": [
+        "p",
+        "a",
+        "n",
+        "ts"
+      ],
+      "phonemes": [
+        "/p",
+        "æ",
+        "n",
+        "ts/"
+      ],
+      "phonics": [
+        "/p",
+        "ă",
+        "n",
+        "ts/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster",
+        "suffix"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/；-nts 為子音群。"
+    },
+    {
+      "number": "🦜 鸚鵡",
+      "word": "parrot",
+      "ipa": "/ˈpærət/",
+      "graphemes": [
+        "p",
+        "a",
+        "rr",
+        "o",
+        "t"
+      ],
+      "phonemes": [
+        "/'p",
+        "æ",
+        "r",
+        "ə",
+        "t/"
+      ],
+      "phonics": [
+        "/'p",
+        "ă",
+        "r",
+        "ə",
+        "t/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/；rr 重複字母。"
+    },
+    {
+      "number": "✅ 通過",
+      "word": "pass",
+      "ipa": "/pæs/",
+      "graphemes": [
+        "p",
+        "a",
+        "ss"
+      ],
+      "phonemes": [
+        "/p",
+        "æ",
+        "s/"
+      ],
+      "phonics": [
+        "/p",
+        "ă",
+        "s/"
+      ],
+      "tags": [
+        "cvc",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節閉音節；ss 為 floss；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "👥 乘客",
+      "word": "passenger",
+      "ipa": "/ˈpæsəndʒɚ/",
+      "graphemes": [
+        "p",
+        "a",
+        "ss",
+        "e",
+        "n",
+        "g",
+        "er"
+      ],
+      "phonemes": [
+        "/'p",
+        "æ",
+        "s",
+        "ə",
+        "n",
+        "dʒ",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'p",
+        "ă",
+        "s",
+        "ə",
+        "n",
+        "-j",
+        "er/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "中間 e 弱化 /ə/；字尾 -er；g 在此發 /dʒ/。"
+    },
+    {
+      "number": "⏮ 經過/過去",
+      "word": "past",
+      "ipa": "/pæst/",
+      "graphemes": [
+        "p",
+        "a",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/p",
+        "æ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/p",
+        "ă",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /ă/。"
+    },
+    {
+      "number": "🤚 輕拍",
+      "word": "pat",
+      "ipa": "/pæt/",
+      "graphemes": [
+        "p",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/p",
+        "æ",
+        "t/"
+      ],
+      "phonics": [
+        "/p",
+        "ă",
+        "t/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "CVC；a 發短母音 /æ/（ă）。"
+    },
+    {
+      "number": "🩹 補丁；貼布",
+      "word": "patch",
+      "ipa": "/pætʃ/",
+      "graphemes": [
+        "p",
+        "a",
+        "tch"
+      ],
+      "phonemes": [
+        "/p",
+        "æ",
+        "tʃ/"
+      ],
+      "phonics": [
+        "/p",
+        "ă",
+        "ch/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "短母音後面的 /tʃ/ 拼成 tch；a 發短母音 ă。"
+    },
+    {
+      "number": "🛤️ 小路",
+      "word": "path",
+      "ipa": "/pæθ/",
+      "graphemes": [
+        "p",
+        "a",
+        "th"
+      ],
+      "phonemes": [
+        "/p",
+        "æ",
+        "θ/"
+      ],
+      "phonics": [
+        "/p",
+        "ă",
+        "th/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "th 發 /θ/。"
+    },
+    {
+      "number": "🔁 模式",
+      "word": "pattern",
+      "ipa": "/ˈpætɚn/",
+      "graphemes": [
+        "p",
+        "a",
+        "tt",
+        "er",
+        "n"
+      ],
+      "phonemes": [
+        "/'p",
+        "æ",
+        "t",
+        "ɚ",
+        "n/"
+      ],
+      "phonics": [
+        "/'p",
+        "ă",
+        "t",
+        "er",
+        "n/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 pat-（閉音節）；a 發短音 /ă/；tt 為 floss；-ern 字尾。"
+    },
+    {
+      "number": "🤷 或許",
+      "word": "perhaps",
+      "ipa": "/pɚˈhæps/",
+      "graphemes": [
+        "p",
+        "er",
+        "h",
+        "a",
+        "p",
+        "s"
+      ],
+      "phonemes": [
+        "/p",
+        "ɚ",
+        "'h",
+        "æ",
+        "p",
+        "s/"
+      ],
+      "phonics": [
+        "/p",
+        "er",
+        "'h",
+        "ă",
+        "p",
+        "s/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -haps（閉音節）；er 為 r-controlled；a 發短音 /ă/。"
+    },
+    {
+      "number": "🎹 鋼琴",
+      "word": "piano",
+      "ipa": "/piˈænoʊ/",
+      "graphemes": [
+        "p",
+        "i",
+        "a",
+        "n",
+        "o"
+      ],
+      "phonemes": [
+        "/p",
+        "i",
+        "'æ",
+        "n",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/p",
+        "ē",
+        "'ă",
+        "n",
+        "ō/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -a-；a 發 /ă/；o 發 /ō/（/oʊ/）。"
+    },
+    {
+      "number": "📝 計畫",
+      "word": "plan",
+      "ipa": "/plæn/",
+      "graphemes": [
+        "p",
+        "l",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/p",
+        "l",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/p",
+        "l",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節閉音節；pl 混合音；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "🪐 行星",
+      "word": "planet",
+      "ipa": "/ˈplænɪt/",
+      "graphemes": [
+        "p",
+        "l",
+        "a",
+        "n",
+        "e",
+        "t"
+      ],
+      "phonemes": [
+        "/'p",
+        "l",
+        "æ",
+        "n",
+        "ɪ",
+        "t/"
+      ],
+      "phonics": [
+        "/'p",
+        "l",
+        "ă",
+        "n",
+        "ĭ",
+        "t/"
+      ],
+      "tags": [
+        "cluster",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "重音在 plan-；pl 子音群；e 弱化發 /ɪ/。"
+    },
+    {
+      "number": "🌱 種植",
+      "word": "plant",
+      "ipa": "/plænt/",
+      "graphemes": [
+        "p",
+        "l",
+        "a",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/p",
+        "l",
+        "æ",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/p",
+        "l",
+        "ă",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節閉音節；pl 混合音；字尾 t 加 -ed 發 /ɪd/。"
+    },
+    {
+      "number": "🚉 月台",
+      "word": "platform",
+      "ipa": "/ˈplætˌfɔrm/",
+      "graphemes": [
+        "p",
+        "l",
+        "a",
+        "t",
+        "f",
+        "or",
+        "m"
+      ],
+      "phonemes": [
+        "/'p",
+        "l",
+        "æ",
+        "t",
+        "f",
+        "ɔr",
+        "m/"
+      ],
+      "phonics": [
+        "/'p",
+        "l",
+        "ă",
+        "t",
+        "f",
+        "or",
+        "m/"
+      ],
+      "tags": [
+        "cluster",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 plat-；pl 子音群；or 發 /ɔr/。"
+    },
+    {
+      "number": "📝 練習",
+      "word": "practice",
+      "ipa": "/ˈpræktɪs/",
+      "graphemes": [
+        "p",
+        "r",
+        "a",
+        "c",
+        "t",
+        "i",
+        "ce"
+      ],
+      "phonemes": [
+        "/'p",
+        "r",
+        "æ",
+        "k",
+        "t",
+        "ɪ",
+        "s/"
+      ],
+      "phonics": [
+        "/'p",
+        "r",
+        "ă",
+        "k",
+        "t",
+        "ĭ",
+        "s/"
+      ],
+      "tags": [
+        "cluster",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 prac-（閉音節）；pr 混合音；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "🐰 兔子",
+      "word": "rabbit",
+      "ipa": "/ˈræbɪt/",
+      "graphemes": [
+        "r",
+        "a",
+        "bb",
+        "i",
+        "t"
+      ],
+      "phonemes": [
+        "/'r",
+        "æ",
+        "b",
+        "ɪ",
+        "t/"
+      ],
+      "phonics": [
+        "/'r",
+        "ă",
+        "b",
+        "ĭ",
+        "t/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/，bb 重複字母。"
+    },
+    {
+      "number": "跑(過去式)",
+      "word": "ran",
+      "ipa": "/ræn/",
+      "graphemes": [
+        "r",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/r",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/r",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短音 ă"
+    },
+    {
+      "number": "響鈴(過去式)",
+      "word": "rang",
+      "ipa": "/ræŋ/",
+      "graphemes": [
+        "r",
+        "a",
+        "ng"
+      ],
+      "phonemes": [
+        "/r",
+        "æ",
+        "ŋ/"
+      ],
+      "phonics": [
+        "/r",
+        "ă",
+        "ŋ/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短音 ă;ng 發 ŋ"
+    },
+    {
+      "number": "🏅 名次；等級",
+      "word": "rank",
+      "ipa": "/ræŋk/",
+      "graphemes": [
+        "r",
+        "a",
+        "n",
+        "k"
+      ],
+      "phonemes": [
+        "/r",
+        "æ",
+        "ŋ",
+        "k/"
+      ],
+      "phonics": [
+        "/r",
+        "ă",
+        "ŋ",
+        "k/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "nk 前的 n 發 /ŋ/；a 發短母音 ă。"
+    },
+    {
+      "number": "🐀 老鼠",
+      "word": "rat",
+      "ipa": "/ræt/",
+      "graphemes": [
+        "r",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/r",
+        "æ",
+        "t/"
+      ],
+      "phonics": [
+        "/r",
+        "ă",
+        "t/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "a 發短母音 a /æ/。"
+    },
+    {
+      "number": "寧可",
+      "word": "rather",
+      "ipa": "/ˈræðɚ/",
+      "graphemes": [
+        "r",
+        "a",
+        "th",
+        "er"
+      ],
+      "phonemes": [
+        "/'r",
+        "æ",
+        "ð",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'r",
+        "ă",
+        "<u>th</u>",
+        "er/"
+      ],
+      "tags": [
+        "closed",
+        "digraph",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 rath-（閉音節）；a 發短音 /ă/；th 為 digraph。"
+    },
+    {
+      "number": "🛍️ 麻布袋",
+      "word": "sack",
+      "ipa": "/sæk/",
+      "graphemes": [
+        "s",
+        "a",
+        "ck"
+      ],
+      "phonemes": [
+        "/s",
+        "æ",
+        "k/"
+      ],
+      "phonics": [
+        "/s",
+        "ă",
+        "k/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ck 發 /k/。"
+    },
+    {
+      "number": "😢 難過的",
+      "word": "sad",
+      "ipa": "/sæd/",
+      "graphemes": [
+        "s",
+        "a",
+        "d"
+      ],
+      "phonemes": [
+        "/s",
+        "æ",
+        "d/"
+      ],
+      "phonics": [
+        "/s",
+        "ă",
+        "d/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短母音 /æ/。"
+    },
+    {
+      "number": "😢 令人遺憾地",
+      "word": "sadly",
+      "ipa": "/ˈsædli/",
+      "graphemes": [
+        "s",
+        "a",
+        "d",
+        "l",
+        "y"
+      ],
+      "phonemes": [
+        "/'s",
+        "æ",
+        "d",
+        "l",
+        "i/"
+      ],
+      "phonics": [
+        "/'s",
+        "ă",
+        "d",
+        "l",
+        "ē/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "sad + ly；y 字尾發 /i/。"
+    },
+    {
+      "number": "🥗 沙拉",
+      "word": "salad",
+      "ipa": "/ˈsæləd/",
+      "graphemes": [
+        "s",
+        "a",
+        "l",
+        "a",
+        "d"
+      ],
+      "phonemes": [
+        "/'s",
+        "æ",
+        "l",
+        "ə",
+        "d/"
+      ],
+      "phonics": [
+        "/'s",
+        "ă",
+        "l",
+        "ə",
+        "d/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": ""
+    },
+    {
+      "number": "🔬 樣本",
+      "word": "sample",
+      "ipa": "/ˈsæmpəl/",
+      "graphemes": [
+        "s",
+        "a",
+        "m",
+        "p",
+        "le"
+      ],
+      "phonemes": [
+        "/'s",
+        "æ",
+        "m",
+        "p",
+        "əl/"
+      ],
+      "phonics": [
+        "/'s",
+        "ă",
+        "m",
+        "p",
+        "əl/"
+      ],
+      "tags": [
+        "closed",
+        "cle"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 sam-（閉音節）；a 發短音 /ă/。"
+    },
+    {
+      "number": "🏖️ 沙",
+      "word": "sand",
+      "ipa": "/sænd/",
+      "graphemes": [
+        "s",
+        "a",
+        "n",
+        "d"
+      ],
+      "phonemes": [
+        "/s",
+        "æ",
+        "n",
+        "d/"
+      ],
+      "phonics": [
+        "/s",
+        "ă",
+        "n",
+        "d/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "nd 子音群。"
+    },
+    {
+      "number": "🥪 三明治",
+      "word": "sandwich",
+      "ipa": "/ˈsænwɪtʃ/",
+      "graphemes": [
+        "s",
+        "a",
+        "n",
+        "d",
+        "w",
+        "i",
+        "ch"
+      ],
+      "phonemes": [
+        "/'s",
+        "æ",
+        "n",
+        "-",
+        "w",
+        "ɪ",
+        "tʃ/"
+      ],
+      "phonics": [
+        "/'s",
+        "ă",
+        "n",
+        "-",
+        "w",
+        "ĭ",
+        "ch/"
+      ],
+      "tags": [
+        "closed",
+        "silent_consonant",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "d 通常不發音。"
+    },
+    {
+      "number": "🥪 三明治（複數）",
+      "word": "sandwiches",
+      "ipa": "/ˈsændwɪtʃɪz/",
+      "graphemes": [
+        "s",
+        "a",
+        "n",
+        "d",
+        "w",
+        "i",
+        "ch",
+        "es"
+      ],
+      "phonemes": [
+        "/'s",
+        "æ",
+        "n",
+        "d",
+        "w",
+        "ɪ",
+        "tʃ",
+        "ɪz/"
+      ],
+      "phonics": [
+        "/'s",
+        "ă",
+        "n",
+        "d",
+        "w",
+        "ĭ",
+        "ch",
+        "ĭz/"
+      ],
+      "tags": [
+        "closed",
+        "cluster",
+        "digraph",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "sandwich 的複數：ch 後加 es，發 /ɪz/。"
+    },
+    {
+      "number": "唱歌(過去式)",
+      "word": "sang",
+      "ipa": "/sæŋ/",
+      "graphemes": [
+        "s",
+        "a",
+        "ng"
+      ],
+      "phonemes": [
+        "/s",
+        "æ",
+        "ŋ/"
+      ],
+      "phonics": [
+        "/s",
+        "ă",
+        "ŋ/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短音 ă;ng 發 ŋ"
+    },
+    {
+      "number": "下沉(過去式)",
+      "word": "sank",
+      "ipa": "/sæŋk/",
+      "graphemes": [
+        "s",
+        "a",
+        "n",
+        "k"
+      ],
+      "phonemes": [
+        "/s",
+        "æ",
+        "ŋ",
+        "k/"
+      ],
+      "phonics": [
+        "/s",
+        "ă",
+        "ŋ",
+        "k/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短音 ă;nk 發 ng+k"
+    },
+    {
+      "number": "🎅 聖誕老人",
+      "word": "Santa",
+      "ipa": "/ˈsæntə/",
+      "graphemes": [
+        "S",
+        "a",
+        "n",
+        "t",
+        "a"
+      ],
+      "phonemes": [
+        "/'s",
+        "æ",
+        "n",
+        "t",
+        "ə/"
+      ],
+      "phonics": [
+        "/'s",
+        "ă",
+        "n",
+        "t",
+        "ə/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 San-；字尾 a 弱化。"
+    },
+    {
+      "number": "坐(過去式/過去分詞)",
+      "word": "sat",
+      "ipa": "/sæt/",
+      "graphemes": [
+        "s",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/s",
+        "æ",
+        "t/"
+      ],
+      "phonics": [
+        "/s",
+        "ă",
+        "t/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 發短音 ă"
+    },
+    {
+      "number": "📡 人造衛星",
+      "word": "satellite",
+      "ipa": "/ˈsætəlaɪt/",
+      "graphemes": [
+        "s",
+        "a",
+        "t",
+        "e",
+        "ll",
+        "i",
+        "t",
+        "e"
+      ],
+      "phonemes": [
+        "/'s",
+        "æ",
+        "t",
+        "ə",
+        "l",
+        "aɪ",
+        "t",
+        "-/"
+      ],
+      "phonics": [
+        "/'s",
+        "ă",
+        "t",
+        "ə",
+        "l",
+        "ī",
+        "t",
+        "-/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "e 弱化；i_e 發 /ī/。"
+    },
+    {
+      "number": "😊 使滿意",
+      "word": "satisfy",
+      "ipa": "/ˈsætɪsfaɪ/",
+      "graphemes": [
+        "s",
+        "a",
+        "t",
+        "i",
+        "s",
+        "f",
+        "y"
+      ],
+      "phonemes": [
+        "/'s",
+        "æ",
+        "t",
+        "ɪ",
+        "s",
+        "f",
+        "aɪ/"
+      ],
+      "phonics": [
+        "/'s",
+        "ă",
+        "t",
+        "ĭ",
+        "s",
+        "f",
+        "ī/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 sat-（閉音節）。"
+    },
+    {
+      "number": "🟣 星期六",
+      "word": "Saturday",
+      "ipa": "/ˈsætɚdeɪ/",
+      "graphemes": [
+        "S",
+        "a",
+        "t",
+        "ur",
+        "d",
+        "ay"
+      ],
+      "phonemes": [
+        "/'s",
+        "æ",
+        "t",
+        "ɚ",
+        "d",
+        "eɪ/"
+      ],
+      "phonics": [
+        "/'s",
+        "ă",
+        "t",
+        "er",
+        "d",
+        "ā/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ur 發 /er/。"
+    },
+    {
+      "number": "♄ 土星",
+      "word": "Saturn",
+      "ipa": "/ˈsætɚn/",
+      "graphemes": [
+        "S",
+        "a",
+        "t",
+        "ur",
+        "n"
+      ],
+      "phonemes": [
+        "/'s",
+        "æ",
+        "t",
+        "ɚ",
+        "n/"
+      ],
+      "phonics": [
+        "/'s",
+        "ă",
+        "t",
+        "er",
+        "n/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ur 在非重音節發 /er/。"
+    },
+    {
+      "number": "🤚 抓；搔",
+      "word": "scratch",
+      "ipa": "/skrætʃ/",
+      "graphemes": [
+        "s",
+        "c",
+        "r",
+        "a",
+        "tch"
+      ],
+      "phonemes": [
+        "/s",
+        "k",
+        "r",
+        "æ",
+        "tʃ/"
+      ],
+      "phonics": [
+        "/s",
+        "k",
+        "r",
+        "ă",
+        "ch/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "scr 三子音群；短母音後面的 /tʃ/ 拼成 tch。"
+    },
+    {
+      "number": "應該（正式）",
+      "word": "shall",
+      "ipa": "/ʃæl/",
+      "graphemes": [
+        "sh",
+        "a",
+        "ll"
+      ],
+      "phonemes": [
+        "/ʃ",
+        "æ",
+        "l/"
+      ],
+      "phonics": [
+        "/sh",
+        "ă",
+        "l/"
+      ],
+      "tags": [
+        "digraph",
+        "cvc",
+        "floss"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "sh 發 /ʃ/；a 發短母音 a /æ/；ll 為重複字母。"
+    },
+    {
+      "number": "不該（shall not）",
+      "word": "shan't",
+      "ipa": "/ʃænt/",
+      "graphemes": [
+        "sh",
+        "a",
+        "n",
+        "'",
+        "t"
+      ],
+      "phonemes": [
+        "/ʃ",
+        "æ",
+        "n",
+        " ",
+        "t/"
+      ],
+      "phonics": [
+        "/sh",
+        "ă",
+        "n",
+        " ",
+        "t/"
+      ],
+      "tags": [
+        "digraph",
+        "cvc",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "audio": "audio/auxi/shant.mp3",
+      "hint": "shall + not；sh 發 /ʃ/；a 發短母音 a /æ/；' 不發音。"
+    },
+    {
+      "number": "🍿 點心",
+      "word": "snack",
+      "ipa": "/snæk/",
+      "graphemes": [
+        "s",
+        "n",
+        "a",
+        "ck"
+      ],
+      "phonemes": [
+        "/s",
+        "n",
+        "æ",
+        "k/"
+      ],
+      "phonics": [
+        "/s",
+        "n",
+        "ă",
+        "k/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ck 發 /k/。"
+    },
+    {
+      "number": "🍪 點心（複數）",
+      "word": "snacks",
+      "ipa": "/snæks/",
+      "graphemes": [
+        "s",
+        "n",
+        "a",
+        "ck",
+        "s"
+      ],
+      "phonemes": [
+        "/s",
+        "n",
+        "æ",
+        "k",
+        "s/"
+      ],
+      "phonics": [
+        "/s",
+        "n",
+        "ă",
+        "k",
+        "s/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc",
+        "digraph",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "snack 的複數；ck 發 /k/。"
+    },
+    {
+      "number": "南非",
+      "word": "South Africa",
+      "ipa": "/saʊθ ˈæfrɪkə/",
+      "graphemes": [
+        "S",
+        "ou",
+        "th",
+        " ",
+        "A",
+        "f",
+        "r",
+        "i",
+        "c",
+        "a"
+      ],
+      "phonemes": [
+        "/s",
+        "aʊ",
+        "θ",
+        " ",
+        "'æ",
+        "f",
+        "r",
+        "ɪ",
+        "k",
+        "ə/"
+      ],
+      "phonics": [
+        "/s",
+        "ow",
+        "th",
+        " ",
+        "'ă",
+        "f",
+        "r",
+        "ĭ",
+        "k",
+        "ə/"
+      ],
+      "tags": [
+        "digraph",
+        "cluster",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "ou 對應 /ow/（/aʊ/）；th 為字母組合音；重音在 A（閉音節）；字尾 a 弱化為 /ə/。"
+    },
+    {
+      "number": "📏 跨度",
+      "word": "span",
+      "ipa": "/spæn/",
+      "graphemes": [
+        "s",
+        "p",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/s",
+        "p",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/s",
+        "p",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "sp 子音群。attention span 注意力持續時間。"
+    },
+    {
+      "number": "西班牙語",
+      "word": "Spanish",
+      "ipa": "/ˈspænɪʃ/",
+      "graphemes": [
+        "S",
+        "p",
+        "a",
+        "n",
+        "i",
+        "sh"
+      ],
+      "phonemes": [
+        "/'s",
+        "p",
+        "æ",
+        "n",
+        "ɪ",
+        "ʃ/"
+      ],
+      "phonics": [
+        "/'s",
+        "p",
+        "ă",
+        "n",
+        "ĭ",
+        "sh/"
+      ],
+      "tags": [
+        "cluster",
+        "digraph",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "sp 是混合音；sh 是字母組合音 /sh/。"
+    },
+    {
+      "number": "跳起(過去式)",
+      "word": "sprang",
+      "ipa": "/spræŋ/",
+      "graphemes": [
+        "s",
+        "p",
+        "r",
+        "a",
+        "ng"
+      ],
+      "phonemes": [
+        "/s",
+        "p",
+        "r",
+        "æ",
+        "ŋ/"
+      ],
+      "phonics": [
+        "/s",
+        "p",
+        "r",
+        "ă",
+        "ŋ/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "spr 是 cluster;a 發短音 ă;ng 發 ŋ"
+    },
+    {
+      "number": "👥 員工；全體職員",
+      "word": "staff",
+      "ipa": "/stæf/",
+      "graphemes": [
+        "s",
+        "t",
+        "a",
+        "ff"
+      ],
+      "phonemes": [
+        "/s",
+        "t",
+        "æ",
+        "f/"
+      ],
+      "phonics": [
+        "/s",
+        "t",
+        "ă",
+        "f/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "st 子音群；a 發短母音 ă；ff 為 floss 重複字母。"
+    },
+    {
+      "number": "📮 郵票",
+      "word": "stamp",
+      "ipa": "/stæmp/",
+      "graphemes": [
+        "s",
+        "t",
+        "a",
+        "m",
+        "p"
+      ],
+      "phonemes": [
+        "/s",
+        "t",
+        "æ",
+        "m",
+        "p/"
+      ],
+      "phonics": [
+        "/s",
+        "t",
+        "ă",
+        "m",
+        "p/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "st、mp 子音群。"
+    },
+    {
+      "number": "站立(原形)",
+      "word": "stand",
+      "ipa": "/stænd/",
+      "graphemes": [
+        "s",
+        "t",
+        "a",
+        "n",
+        "d"
+      ],
+      "phonemes": [
+        "/s",
+        "t",
+        "æ",
+        "n",
+        "d/"
+      ],
+      "phonics": [
+        "/s",
+        "t",
+        "ă",
+        "n",
+        "d/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "st 是 cluster;a 發短音 ă"
+    },
+    {
+      "number": "發臭(過去式)",
+      "word": "stank",
+      "ipa": "/stæŋk/",
+      "graphemes": [
+        "s",
+        "t",
+        "a",
+        "n",
+        "k"
+      ],
+      "phonemes": [
+        "/s",
+        "t",
+        "æ",
+        "ŋ",
+        "k/"
+      ],
+      "phonics": [
+        "/s",
+        "t",
+        "ă",
+        "ŋ",
+        "k/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "st 是 cluster;a 發短音 ă;nk 發 ng+k"
+    },
+    {
+      "number": "燕子；吞嚥",
+      "word": "swallow",
+      "ipa": "/ˈswæloʊ/",
+      "graphemes": [
+        "s",
+        "w",
+        "a",
+        "ll",
+        "ow"
+      ],
+      "phonemes": [
+        "/'s",
+        "w",
+        "ɑ",
+        "l",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/'s",
+        "w",
+        "ŏ",
+        "l",
+        "ō/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "a 在 w 之後常發短母音 o /ɑ/；ll 重複字母。"
+    },
+    {
+      "number": "游泳(過去式)",
+      "word": "swam",
+      "ipa": "/swæm/",
+      "graphemes": [
+        "s",
+        "w",
+        "a",
+        "m"
+      ],
+      "phonemes": [
+        "/s",
+        "w",
+        "æ",
+        "m/"
+      ],
+      "phonics": [
+        "/s",
+        "w",
+        "ă",
+        "m/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "sw 是 cluster;a 發短音 ă"
+    },
+    {
+      "number": "🌟 才能",
+      "word": "talent",
+      "ipa": "/ˈtælənt/",
+      "graphemes": [
+        "t",
+        "a",
+        "l",
+        "e",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/'t",
+        "æ",
+        "l",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/'t",
+        "ă",
+        "l",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "closed",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 tal-（閉音節）；a 發短音 /ă/。"
+    },
+    {
+      "number": "🌟 有才華的",
+      "word": "talented",
+      "ipa": "/ˈtæləntɪd/",
+      "graphemes": [
+        "t",
+        "a",
+        "l",
+        "e",
+        "n",
+        "t",
+        "ed"
+      ],
+      "phonemes": [
+        "/'t",
+        "æ",
+        "l",
+        "ə",
+        "n",
+        "t",
+        "ɪd/"
+      ],
+      "phonics": [
+        "/'t",
+        "ă",
+        "l",
+        "ə",
+        "n",
+        "t",
+        "ĭd/"
+      ],
+      "tags": [
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "talent + ed；t 後的 ed 發 /ɪd/。"
+    },
+    {
+      "number": "🛡️ 坦克",
+      "word": "tank",
+      "ipa": "/tæŋk/",
+      "graphemes": [
+        "t",
+        "a",
+        "n",
+        "k"
+      ],
+      "phonemes": [
+        "/t",
+        "æ",
+        "ŋ",
+        "k/"
+      ],
+      "phonics": [
+        "/t",
+        "ă",
+        "ŋ",
+        "k/"
+      ],
+      "tags": [
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "這裡的鼻音用 /ŋ/ 表示（保留符號）。"
+    },
+    {
+      "number": "👆 輕觸",
+      "word": "tap",
+      "ipa": "/tæp/",
+      "graphemes": [
+        "t",
+        "a",
+        "p"
+      ],
+      "phonemes": [
+        "/t",
+        "æ",
+        "p/"
+      ],
+      "phonics": [
+        "/t",
+        "ă",
+        "p/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "字尾無聲子音加 -ed 發 /t/（tapped 要重複 p）。"
+    },
+    {
+      "number": "🚕 計程車",
+      "word": "taxi",
+      "ipa": "/ˈtæksi/",
+      "graphemes": [
+        "t",
+        "a",
+        "x",
+        "i"
+      ],
+      "phonemes": [
+        "/'t",
+        "æ",
+        "ks",
+        "i/"
+      ],
+      "phonics": [
+        "/'t",
+        "ă",
+        "ks",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 tax-（閉音節）；x 對應 /ks/。"
+    },
+    {
+      "number": "比...更...",
+      "word": "than",
+      "ipa": "/ðæn/",
+      "graphemes": [
+        "th",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/ð",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/<u>th</u>",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "digraph",
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "th 發有聲吐舌音 /ð/；a 發短母音 a /æ/。"
+    },
+    {
+      "number": "🙏 感謝",
+      "word": "thank",
+      "ipa": "/θæŋk/",
+      "graphemes": [
+        "th",
+        "a",
+        "n",
+        "k"
+      ],
+      "phonemes": [
+        "/θ",
+        "æ",
+        "ŋ",
+        "k/"
+      ],
+      "phonics": [
+        "/th",
+        "ă",
+        "ŋ",
+        "k/"
+      ],
+      "tags": [
+        "digraph",
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節閉音節；th、ng 都是 digraph；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "🙏 感謝的",
+      "word": "thankful",
+      "ipa": "/ˈθæŋkfəl/",
+      "graphemes": [
+        "th",
+        "a",
+        "n",
+        "k",
+        "f",
+        "u",
+        "l"
+      ],
+      "phonemes": [
+        "/'θ",
+        "æ",
+        "ŋ",
+        "k",
+        "f",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'th",
+        "ă",
+        "ŋ",
+        "k",
+        "f",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "digraph",
+        "closed",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "thank + ful；n 在 k 前發 /ŋ/；-ful 的 u 弱化。"
+    },
+    {
+      "number": "🙏 謝謝",
+      "word": "thanks",
+      "ipa": "/θæŋks/",
+      "graphemes": [
+        "th",
+        "a",
+        "n",
+        "k",
+        "s"
+      ],
+      "phonemes": [
+        "/θ",
+        "æ",
+        "ŋ",
+        "k",
+        "s/"
+      ],
+      "phonics": [
+        "/th",
+        "ă",
+        "ŋ",
+        "k",
+        "s/"
+      ],
+      "tags": [
+        "digraph",
+        "cvc",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "th 發 /θ/；n 在 k 前發 /ŋ/。"
+    },
+    {
+      "number": "那個；連接詞",
+      "word": "that",
+      "ipa": "/ðæt/",
+      "graphemes": [
+        "th",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/ð",
+        "æ",
+        "t/"
+      ],
+      "phonics": [
+        "/<u>th</u>",
+        "ă",
+        "t/"
+      ],
+      "tags": [
+        "digraph",
+        "cvc"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "th 發有聲吐舌音 /ð/；a 發短母音 a /æ/。"
+    },
+    {
+      "number": "🚦 交通",
+      "word": "traffic",
+      "ipa": "/ˈtræfɪk/",
+      "graphemes": [
+        "t",
+        "r",
+        "a",
+        "ff",
+        "i",
+        "c"
+      ],
+      "phonemes": [
+        "/'t",
+        "r",
+        "æ",
+        "f",
+        "ɪ",
+        "k/"
+      ],
+      "phonics": [
+        "/'t",
+        "r",
+        "ă",
+        "f",
+        "ĭ",
+        "k/"
+      ],
+      "tags": [
+        "cluster",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 traf（閉音節）；ff 發 /f/。"
+    },
+    {
+      "number": "🔁 翻譯",
+      "word": "translate",
+      "ipa": "/ˈtrænsleɪt/",
+      "graphemes": [
+        "t",
+        "r",
+        "a",
+        "n",
+        "s",
+        "l",
+        "a",
+        "t",
+        "e"
+      ],
+      "phonemes": [
+        "/'t",
+        "r",
+        "æ",
+        "n",
+        "s",
+        "l",
+        "eɪ",
+        "t",
+        "-/"
+      ],
+      "phonics": [
+        "/'t",
+        "r",
+        "ă",
+        "n",
+        "s",
+        "l",
+        "ā",
+        "t",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "trans- 字首；字尾 a_e 發 /eɪ/。"
+    },
+    {
+      "number": "🪤 困住",
+      "word": "trap",
+      "ipa": "/træp/",
+      "graphemes": [
+        "t",
+        "r",
+        "a",
+        "p"
+      ],
+      "phonemes": [
+        "/t",
+        "r",
+        "æ",
+        "p/"
+      ],
+      "phonics": [
+        "/t",
+        "r",
+        "ă",
+        "p/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節閉音節；tr 混合音；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "🗑️ 垃圾",
+      "word": "trash",
+      "ipa": "/træʃ/",
+      "graphemes": [
+        "t",
+        "r",
+        "a",
+        "sh"
+      ],
+      "phonemes": [
+        "/t",
+        "r",
+        "æ",
+        "ʃ/"
+      ],
+      "phonics": [
+        "/t",
+        "r",
+        "ă",
+        "sh/"
+      ],
+      "tags": [
+        "cluster",
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "tr 子音群；sh 發 /ʃ/。"
+    },
+    {
+      "number": "🗑 垃圾桶",
+      "word": "trash can",
+      "ipa": "/træʃ kæn/",
+      "graphemes": [
+        "t",
+        "r",
+        "a",
+        "sh",
+        " ",
+        "c",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/'t",
+        "r",
+        "æ",
+        "ʃ",
+        " ",
+        "k",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/'t",
+        "r",
+        "ă",
+        "sh",
+        " ",
+        "k",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "closed",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "tr 混合音；sh 發 /sh/。"
+    },
+    {
+      "number": "✈️ 旅行",
+      "word": "travel",
+      "ipa": "/ˈtrævəl/",
+      "graphemes": [
+        "t",
+        "r",
+        "a",
+        "v",
+        "e",
+        "l"
+      ],
+      "phonemes": [
+        "/'t",
+        "r",
+        "æ",
+        "v",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'t",
+        "r",
+        "ă",
+        "v",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "cluster",
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 trav-（閉音節）；tr 混合音；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "😞 不快樂的",
+      "word": "unhappy",
+      "ipa": "/ʌnˈhæpi/",
+      "graphemes": [
+        "u",
+        "n",
+        "h",
+        "a",
+        "pp",
+        "y"
+      ],
+      "phonemes": [
+        "/ʌ",
+        "n",
+        "'h",
+        "æ",
+        "p",
+        "i/"
+      ],
+      "phonics": [
+        "/ŭ",
+        "n",
+        "'h",
+        "ă",
+        "p",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "un 字首 + happy。"
+    },
+    {
+      "number": "💘 情人節",
+      "word": "Valentine's Day",
+      "ipa": "/ˈvæləntaɪnz deɪ/",
+      "graphemes": [
+        "V",
+        "a",
+        "l",
+        "e",
+        "n",
+        "t",
+        "i",
+        "n",
+        "e",
+        "'s",
+        " ",
+        "D",
+        "ay"
+      ],
+      "phonemes": [
+        "/'v",
+        "æ",
+        "l",
+        "ə",
+        "n",
+        "t",
+        "aɪ",
+        "n",
+        "-",
+        "z",
+        " ",
+        "'d",
+        "eɪ/"
+      ],
+      "phonics": [
+        "/'v",
+        "ă",
+        "l",
+        "ə",
+        "n",
+        "t",
+        "ī",
+        "n",
+        "-",
+        "z",
+        " ",
+        "'d",
+        "ā/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "i_e 發 /aɪ/。"
+    },
+    {
+      "number": "🏞️ 山谷",
+      "word": "valley",
+      "ipa": "/ˈvæli/",
+      "graphemes": [
+        "v",
+        "a",
+        "ll",
+        "ey"
+      ],
+      "phonemes": [
+        "/'v",
+        "æ",
+        "l",
+        "i/"
+      ],
+      "phonics": [
+        "/'v",
+        "ă",
+        "l",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 val-；ll 重複字母；ey 字尾發 /i/。"
+    },
+    {
+      "number": "💰 有價值的",
+      "word": "valuable",
+      "ipa": "/ˈvæljuəbəl/",
+      "graphemes": [
+        "v",
+        "a",
+        "l",
+        "u",
+        "a",
+        "b",
+        "le"
+      ],
+      "phonemes": [
+        "/'v",
+        "æ",
+        "l",
+        "ju",
+        "ə",
+        "b",
+        "əl/"
+      ],
+      "phonics": [
+        "/'v",
+        "ă",
+        "l",
+        "yū",
+        "ə",
+        "b",
+        "əl/"
+      ],
+      "tags": [
+        "closed",
+        "suffix",
+        "cle"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 val-；閉音節短母音；u 開音節長母音；-able 字尾。"
+    },
+    {
+      "number": "💎 價值",
+      "word": "value",
+      "ipa": "/ˈvælju/",
+      "graphemes": [
+        "v",
+        "a",
+        "l",
+        "ue"
+      ],
+      "phonemes": [
+        "/'v",
+        "æ",
+        "l",
+        "ju/"
+      ],
+      "phonics": [
+        "/'v",
+        "ă",
+        "l",
+        "yū/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "重音在 val-；ue 發 /ju/。"
+    },
+    {
+      "number": "🧛 吸血鬼",
+      "word": "vampire",
+      "ipa": "/ˈvæmpaɪr/",
+      "graphemes": [
+        "v",
+        "a",
+        "m",
+        "p",
+        "i",
+        "r",
+        "e"
+      ],
+      "phonemes": [
+        "/'v",
+        "æ",
+        "m",
+        "p",
+        "aɪ",
+        "r",
+        "-/"
+      ],
+      "phonics": [
+        "/'v",
+        "ă",
+        "m",
+        "p",
+        "ī",
+        "r",
+        "-/"
+      ],
+      "tags": [
+        "closed",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 vam-；mp 子音群；i_e 發 /aɪ/。"
+    },
+    {
+      "number": "🚐 廂型車",
+      "word": "van",
+      "ipa": "/væn/",
+      "graphemes": [
+        "v",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/v",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/v",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "簡單閉音節，a 發短母音 /ă/（/æ/）。"
+    },
+    {
+      "number": "🛢️ 大桶",
+      "word": "vat",
+      "ipa": "/væt/",
+      "graphemes": [
+        "v",
+        "a",
+        "t"
+      ],
+      "phonemes": [
+        "/v",
+        "æ",
+        "t/"
+      ],
+      "phonics": [
+        "/v",
+        "ă",
+        "t/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "CVC；a 發短母音 /æ/（ă）。"
+    },
+    {
+      "number": "📚 字彙",
+      "word": "vocabulary",
+      "ipa": "/voʊˈkæbjəˌlɛri/",
+      "graphemes": [
+        "v",
+        "o",
+        "c",
+        "a",
+        "b",
+        "u",
+        "l",
+        "a",
+        "r",
+        "y"
+      ],
+      "phonemes": [
+        "/v",
+        "oʊ",
+        "'k",
+        "æ",
+        "b",
+        "jə",
+        "l",
+        "ɛ",
+        "r",
+        "i/"
+      ],
+      "phonics": [
+        "/v",
+        "ō",
+        "'k",
+        "ă",
+        "b",
+        "yə",
+        "l",
+        "ĕ",
+        "r",
+        "ē/"
+      ],
+      "tags": [
+        "closed"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -cab-；u 發 /jə/；y 字尾發 /i/。"
+    },
+    {
+      "number": "🎁 包裝",
+      "word": "wrap",
+      "ipa": "/ræp/",
+      "graphemes": [
+        "w",
+        "r",
+        "a",
+        "p"
+      ],
+      "phonemes": [
+        "/-",
+        "r",
+        "æ",
+        "p/"
+      ],
+      "phonics": [
+        "/-",
+        "r",
+        "ă",
+        "p/"
+      ],
+      "tags": [
+        "silent_consonant",
+        "cvc"
+      ],
+      "hearts": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "wr 的 w 不發音（像 write）。"
+    },
+    {
+      "number": "👦 札克（人名）",
+      "word": "Zack",
+      "ipa": "/zæk/",
+      "graphemes": [
+        "Z",
+        "a",
+        "ck"
+      ],
+      "phonemes": [
+        "/z",
+        "æ",
+        "k/"
+      ],
+      "phonics": [
+        "/z",
+        "ă",
+        "k/"
+      ],
+      "tags": [
+        "cvc",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ck 發 /k/。"
+    },
+    {
+      "number": "↩️ 急轉",
+      "word": "zag",
+      "ipa": "/zæɡ/",
+      "graphemes": [
+        "z",
+        "a",
+        "g"
+      ],
+      "phonemes": [
+        "/z",
+        "æ",
+        "ɡ/"
+      ],
+      "phonics": [
+        "/z",
+        "ă",
+        "ɡ/"
+      ],
+      "tags": [
+        "cvc"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "CVC；zigzag 的 zag。"
+    }
+  ]
+}

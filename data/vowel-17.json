@@ -1,0 +1,5355 @@
+{
+  "items": [
+    {
+      "number": "⏮ 以前",
+      "word": "ago",
+      "ipa": "/əˈɡoʊ/",
+      "graphemes": [
+        "a",
+        "g",
+        "o"
+      ],
+      "phonemes": [
+        "/ə",
+        "'ɡ",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/ə",
+        "'ɡ",
+        "ō/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "a 弱化；o 發長音 /ō/。"
+    },
+    {
+      "number": "🧍 單獨的",
+      "word": "alone",
+      "ipa": "/əˈloʊn/",
+      "graphemes": [
+        "a",
+        "l",
+        "o",
+        "n",
+        "e"
+      ],
+      "phonemes": [
+        "/ə",
+        "'l",
+        "oʊ",
+        "n",
+        "-/"
+      ],
+      "phonics": [
+        "/ə",
+        "'l",
+        "ō",
+        "n",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -lone；o_e 對應 /oʊ/。"
+    },
+    {
+      "number": "雖然",
+      "word": "although",
+      "ipa": "/ɔlˈðoʊ/",
+      "graphemes": [
+        "a",
+        "l",
+        "th",
+        "ough"
+      ],
+      "phonemes": [
+        "/ɔ",
+        "l",
+        "'ð",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/aw",
+        "l",
+        "'<u>th</u>",
+        "ō/"
+      ],
+      "tags": [
+        "digraph",
+        "vowel_team"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "hint": "ough 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "在…之下",
+      "word": "below",
+      "ipa": "/bɪˈloʊ/",
+      "graphemes": [
+        "b",
+        "e",
+        "l",
+        "ow"
+      ],
+      "phonemes": [
+        "/b",
+        "ɪ",
+        "'l",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/b",
+        "ĭ",
+        "'l",
+        "ō/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "ow 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "吹(原形)",
+      "word": "blow",
+      "ipa": "/bloʊ/",
+      "graphemes": [
+        "b",
+        "l",
+        "ow"
+      ],
+      "phonemes": [
+        "/b",
+        "l",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/b",
+        "l",
+        "ō/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "bl 是 cluster;ow 發長音 ō"
+    },
+    {
+      "number": "吹(過去分詞)",
+      "word": "blown",
+      "ipa": "/bloʊn/",
+      "graphemes": [
+        "b",
+        "l",
+        "ow",
+        "n"
+      ],
+      "phonemes": [
+        "/b",
+        "l",
+        "oʊ",
+        "n/"
+      ],
+      "phonics": [
+        "/b",
+        "l",
+        "ō",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "bl 是 cluster;ow 發長音 ō"
+    },
+    {
+      "number": "🚤 小船",
+      "word": "boat",
+      "ipa": "/boʊt/",
+      "graphemes": [
+        "b",
+        "oa",
+        "t"
+      ],
+      "phonemes": [
+        "/b",
+        "oʊ",
+        "t/"
+      ],
+      "phonics": [
+        "/b",
+        "ō",
+        "t/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oa 發長母音 /ō/（/oʊ/）。"
+    },
+    {
+      "number": "🦴 骨頭",
+      "word": "bone",
+      "ipa": "/boʊn/",
+      "graphemes": [
+        "b",
+        "o",
+        "n",
+        "e"
+      ],
+      "phonemes": [
+        "/b",
+        "oʊ",
+        "n",
+        "-/"
+      ],
+      "phonics": [
+        "/b",
+        "ō",
+        "n",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o_e 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "兩者；雙方",
+      "word": "both",
+      "ipa": "/boʊθ/",
+      "graphemes": [
+        "b",
+        "o",
+        "th"
+      ],
+      "phonemes": [
+        "/b",
+        "oʊ",
+        "θ/"
+      ],
+      "phonics": [
+        "/b",
+        "ō",
+        "th/"
+      ],
+      "tags": [
+        "irregular",
+        "digraph"
+      ],
+      "hearts": [
+        false,
+        true,
+        false
+      ],
+      "hint": "o 發長母音 o /oʊ/；th 發無聲吐舌音 /θ/。"
+    },
+    {
+      "number": "🥣 碗",
+      "word": "bowl",
+      "ipa": "/boʊl/",
+      "graphemes": [
+        "b",
+        "ow",
+        "l"
+      ],
+      "phonemes": [
+        "/b",
+        "oʊ",
+        "l/"
+      ],
+      "phonics": [
+        "/b",
+        "ō",
+        "l/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ow 發長音 /oʊ/。"
+    },
+    {
+      "number": "🎳 保齡球",
+      "word": "bowling",
+      "ipa": "/ˈboʊlɪŋ/",
+      "graphemes": [
+        "b",
+        "ow",
+        "l",
+        "i",
+        "ng"
+      ],
+      "phonemes": [
+        "/'b",
+        "oʊ",
+        "l",
+        "ɪ",
+        "ŋ/"
+      ],
+      "phonics": [
+        "/'b",
+        "ō",
+        "l",
+        "ĭ",
+        "ŋ/"
+      ],
+      "tags": [
+        "vowel_team",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ow 發長音 /ō/；ng 對應 /ŋ/。"
+    },
+    {
+      "number": "打破(過去式)",
+      "word": "broke",
+      "ipa": "/broʊk/",
+      "graphemes": [
+        "b",
+        "r",
+        "o",
+        "k",
+        "e"
+      ],
+      "phonemes": [
+        "/b",
+        "r",
+        "oʊ",
+        "k",
+        "-/"
+      ],
+      "phonics": [
+        "/b",
+        "r",
+        "ō",
+        "k",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "br 是 cluster;o-e 發長音 ō;e 不發音"
+    },
+    {
+      "number": "打破(過去分詞)",
+      "word": "broken",
+      "ipa": "/ˈbroʊkən/",
+      "graphemes": [
+        "b",
+        "r",
+        "o",
+        "k",
+        "e",
+        "n"
+      ],
+      "phonemes": [
+        "/'b",
+        "r",
+        "oʊ",
+        "k",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'b",
+        "r",
+        "ō",
+        "k",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "br 是 cluster;o 在開音節發長音 ō;e 不發音"
+    },
+    {
+      "number": "選擇(過去式)",
+      "word": "chose",
+      "ipa": "/tʃoʊz/",
+      "graphemes": [
+        "ch",
+        "o",
+        "s",
+        "e"
+      ],
+      "phonemes": [
+        "/tʃ",
+        "oʊ",
+        "z",
+        "-/"
+      ],
+      "phonics": [
+        "/ch",
+        "ō",
+        "z",
+        "-/"
+      ],
+      "tags": [
+        "digraph",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "ch 是 digraph;o-e 發長音 ō;e 不發音"
+    },
+    {
+      "number": "選擇(過去分詞)",
+      "word": "chosen",
+      "ipa": "/ˈtʃoʊzən/",
+      "graphemes": [
+        "ch",
+        "o",
+        "s",
+        "e",
+        "n"
+      ],
+      "phonemes": [
+        "/'tʃ",
+        "oʊ",
+        "z",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'ch",
+        "ō",
+        "z",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "digraph",
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "ch 是 digraph;o 在開音節發長音 ō;e 不發音"
+    },
+    {
+      "number": "🚪 關閉",
+      "word": "close",
+      "ipa": "/kloʊz/",
+      "graphemes": [
+        "c",
+        "l",
+        "o",
+        "s",
+        "e"
+      ],
+      "phonemes": [
+        "/k",
+        "l",
+        "oʊ",
+        "z",
+        "-/"
+      ],
+      "phonics": [
+        "/k",
+        "l",
+        "ō",
+        "z",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；cl 混合音；o_e 對應 /oʊ/；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "👚 衣服",
+      "word": "clothes",
+      "ipa": "/kloʊðz/",
+      "graphemes": [
+        "c",
+        "l",
+        "o",
+        "thes"
+      ],
+      "phonemes": [
+        "/k",
+        "l",
+        "oʊ",
+        "z/"
+      ],
+      "phonics": [
+        "/k",
+        "l",
+        "ō",
+        "z/"
+      ],
+      "tags": [
+        "cluster",
+        "magic_e",
+        "digraph"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "hint": "o 發長母音 o /oʊ/；美式發音 -thes 發 /z/。"
+    },
+    {
+      "number": "🧢 教練",
+      "word": "coach",
+      "ipa": "/koʊtʃ/",
+      "graphemes": [
+        "c",
+        "oa",
+        "ch"
+      ],
+      "phonemes": [
+        "/k",
+        "oʊ",
+        "tʃ/"
+      ],
+      "phonics": [
+        "/k",
+        "ō",
+        "ch/"
+      ],
+      "tags": [
+        "vowel_team",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oa 發 /oʊ/；ch 發 /tʃ/。"
+    },
+    {
+      "number": "🏖️ 海岸",
+      "word": "coast",
+      "ipa": "/koʊst/",
+      "graphemes": [
+        "c",
+        "oa",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/k",
+        "oʊ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/k",
+        "ō",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "vowel_team",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "oa 發 /oʊ/；st 子音群。"
+    },
+    {
+      "number": "🧥 外套",
+      "word": "coat",
+      "ipa": "/koʊt/",
+      "graphemes": [
+        "c",
+        "oa",
+        "t"
+      ],
+      "phonemes": [
+        "/k",
+        "oʊ",
+        "t/"
+      ],
+      "phonics": [
+        "/k",
+        "ō",
+        "t/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "oa 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "🍫 可可",
+      "word": "cocoa",
+      "ipa": "/ˈkoʊkoʊ/",
+      "graphemes": [
+        "c",
+        "o",
+        "c",
+        "oa"
+      ],
+      "phonemes": [
+        "/'k",
+        "oʊ",
+        "k",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/'k",
+        "ō",
+        "k",
+        "ō/"
+      ],
+      "tags": [
+        "open",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "兩個音節都發 /koʊ/；oa 發 /oʊ/。"
+    },
+    {
+      "number": "🥥 椰子",
+      "word": "coconut",
+      "ipa": "/ˈkoʊkənʌt/",
+      "graphemes": [
+        "c",
+        "o",
+        "c",
+        "o",
+        "n",
+        "u",
+        "t"
+      ],
+      "phonemes": [
+        "/'k",
+        "oʊ",
+        "k",
+        "ə",
+        "n",
+        "ʌ",
+        "t/"
+      ],
+      "phonics": [
+        "/'k",
+        "ō",
+        "k",
+        "ə",
+        "n",
+        "ŭ",
+        "t/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "第一 o 發長母音；第二 o 弱化。"
+    },
+    {
+      "number": "🔢 代碼；密碼",
+      "word": "code",
+      "ipa": "/koʊd/",
+      "graphemes": [
+        "c",
+        "o",
+        "d",
+        "e"
+      ],
+      "phonemes": [
+        "/k",
+        "oʊ",
+        "d",
+        "-/"
+      ],
+      "phonics": [
+        "/k",
+        "ō",
+        "d",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o_e 發長母音 /oʊ/。"
+    },
+    {
+      "number": "🥤 可樂",
+      "word": "cola",
+      "ipa": "/ˈkoʊlə/",
+      "graphemes": [
+        "c",
+        "o",
+        "l",
+        "a"
+      ],
+      "phonemes": [
+        "/'k",
+        "oʊ",
+        "l",
+        "ə/"
+      ],
+      "phonics": [
+        "/'k",
+        "ō",
+        "l",
+        "ə/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "字尾 a 弱化發 /ə/。"
+    },
+    {
+      "number": "❄️ 感冒；寒冷",
+      "word": "cold",
+      "ipa": "/koʊld/",
+      "graphemes": [
+        "c",
+        "o",
+        "l",
+        "d"
+      ],
+      "phonemes": [
+        "/k",
+        "oʊ",
+        "l",
+        "d/"
+      ],
+      "phonics": [
+        "/k",
+        "ō",
+        "l",
+        "d/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "-old 的 o 常發長母音 o /oʊ/。"
+    },
+    {
+      "number": "💇‍♂️ 梳子",
+      "word": "comb",
+      "ipa": "/koʊm/",
+      "graphemes": [
+        "c",
+        "o",
+        "mb"
+      ],
+      "phonemes": [
+        "/k",
+        "oʊ",
+        "m/"
+      ],
+      "phonics": [
+        "/k",
+        "ō",
+        "m/"
+      ],
+      "tags": [
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        true
+      ],
+      "hint": "o 發長母音 o /oʊ/；b 不發音。"
+    },
+    {
+      "number": "🎮 控制",
+      "word": "control",
+      "ipa": "/kənˈtroʊl/",
+      "graphemes": [
+        "c",
+        "o",
+        "n",
+        "t",
+        "r",
+        "o",
+        "l"
+      ],
+      "phonemes": [
+        "/k",
+        "ə",
+        "n",
+        "'t",
+        "r",
+        "oʊ",
+        "l/"
+      ],
+      "phonics": [
+        "/k",
+        "ə",
+        "n",
+        "'t",
+        "r",
+        "ō",
+        "l/"
+      ],
+      "tags": [
+        "cluster",
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -trol；tr 混合音；-trol 開音節；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "不要；別（do not）",
+      "word": "don't",
+      "ipa": "/doʊnt/",
+      "graphemes": [
+        "d",
+        "o",
+        "n",
+        "'",
+        "t"
+      ],
+      "phonemes": [
+        "/d",
+        "oʊ",
+        "n",
+        " ",
+        "t/"
+      ],
+      "phonics": [
+        "/d",
+        "ō",
+        "n",
+        " ",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "audio": "audio/auxi/dont.mp3",
+      "hint": "do + not；o 發長母音 o /oʊ/；' 不發音。"
+    },
+    {
+      "number": "🍩 甜甜圈",
+      "word": "doughnut",
+      "ipa": "/ˈdoʊnʌt/",
+      "graphemes": [
+        "d",
+        "ough",
+        "n",
+        "u",
+        "t"
+      ],
+      "phonemes": [
+        "/'d",
+        "oʊ",
+        "n",
+        "ə",
+        "t/"
+      ],
+      "phonics": [
+        "/'d",
+        "ō",
+        "n",
+        "ə",
+        "t/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "ough 發長母音 /oʊ/。"
+    },
+    {
+      "number": "⬇️ 下載",
+      "word": "download",
+      "ipa": "/daʊnˈloʊd/",
+      "graphemes": [
+        "d",
+        "ow",
+        "n",
+        "l",
+        "oa",
+        "d"
+      ],
+      "phonemes": [
+        "/d",
+        "aʊ",
+        "n",
+        "'l",
+        "oʊ",
+        "d/"
+      ],
+      "phonics": [
+        "/d",
+        "ow",
+        "n",
+        "'l",
+        "ō",
+        "d/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -load；ow、oa 都是 vowel team；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "開車(過去式)",
+      "word": "drove",
+      "ipa": "/droʊv/",
+      "graphemes": [
+        "d",
+        "r",
+        "o",
+        "v",
+        "e"
+      ],
+      "phonemes": [
+        "/d",
+        "r",
+        "oʊ",
+        "v",
+        "-/"
+      ],
+      "phonics": [
+        "/d",
+        "r",
+        "ō",
+        "v",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "dr 是 cluster;o-e 發長音 ō;e 不發音"
+    },
+    {
+      "number": "😊 情感",
+      "word": "emotion",
+      "ipa": "/ɪˈmoʊʃən/",
+      "graphemes": [
+        "e",
+        "m",
+        "o",
+        "tion"
+      ],
+      "phonemes": [
+        "/ɪ",
+        "'m",
+        "oʊ",
+        "ʃən/"
+      ],
+      "phonics": [
+        "/ĭ",
+        "'m",
+        "ō",
+        "shən/"
+      ],
+      "tags": [
+        "irregular",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "重音在 -mo-（開音節）；第一音節 e 發短音 /ĭ/；o 發長音 /ō/；tion 對應 /ʃən/（需記）。"
+    },
+    {
+      "number": "🎈 漂浮",
+      "word": "float",
+      "ipa": "/floʊt/",
+      "graphemes": [
+        "f",
+        "l",
+        "oa",
+        "t"
+      ],
+      "phonemes": [
+        "/f",
+        "l",
+        "oʊ",
+        "t/"
+      ],
+      "phonics": [
+        "/f",
+        "l",
+        "ō",
+        "t/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "fl 子音群；oa 發 /oʊ/。"
+    },
+    {
+      "number": "飛(過去分詞)",
+      "word": "flown",
+      "ipa": "/floʊn/",
+      "graphemes": [
+        "f",
+        "l",
+        "ow",
+        "n"
+      ],
+      "phonemes": [
+        "/f",
+        "l",
+        "oʊ",
+        "n/"
+      ],
+      "phonics": [
+        "/f",
+        "l",
+        "ō",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "fl 是 cluster;ow 發長音 ō"
+    },
+    {
+      "number": "🎯 專注",
+      "word": "focus",
+      "ipa": "/ˈfoʊkəs/",
+      "graphemes": [
+        "f",
+        "o",
+        "c",
+        "u",
+        "s"
+      ],
+      "phonemes": [
+        "/'f",
+        "oʊ",
+        "k",
+        "ə",
+        "s/"
+      ],
+      "phonics": [
+        "/'f",
+        "ō",
+        "k",
+        "ə",
+        "s/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 fo-（開音節）；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "結冰(過去式)",
+      "word": "froze",
+      "ipa": "/froʊz/",
+      "graphemes": [
+        "f",
+        "r",
+        "o",
+        "z",
+        "e"
+      ],
+      "phonemes": [
+        "/f",
+        "r",
+        "oʊ",
+        "z",
+        "-/"
+      ],
+      "phonics": [
+        "/f",
+        "r",
+        "ō",
+        "z",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "fr 是 cluster;o-e 發長音 ō;e 不發音"
+    },
+    {
+      "number": "結冰(過去分詞)",
+      "word": "frozen",
+      "ipa": "/ˈfroʊzən/",
+      "graphemes": [
+        "f",
+        "r",
+        "o",
+        "z",
+        "e",
+        "n"
+      ],
+      "phonemes": [
+        "/'f",
+        "r",
+        "oʊ",
+        "z",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'f",
+        "r",
+        "ō",
+        "z",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "fr 是 cluster;o 在開音節發長音 ō;e 不發音"
+    },
+    {
+      "number": "👻 鬼",
+      "word": "ghost",
+      "ipa": "/ɡoʊst/",
+      "graphemes": [
+        "gh",
+        "o",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "oʊ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "ō",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "silent_consonant",
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "hint": "gh 發 /ɡ/（h 不發音）；o 在 st 前發長音 /oʊ/。"
+    },
+    {
+      "number": "去(原形)",
+      "word": "go",
+      "ipa": "/ɡoʊ/",
+      "graphemes": [
+        "g",
+        "o"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "ō/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "o 發長音 ō(開音節)"
+    },
+    {
+      "number": "🥅 球門；目標",
+      "word": "goal",
+      "ipa": "/ɡoʊl/",
+      "graphemes": [
+        "g",
+        "oa",
+        "l"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "oʊ",
+        "l/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "ō",
+        "l/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oa 發 /oʊ/。"
+    },
+    {
+      "number": "🐐 山羊",
+      "word": "goat",
+      "ipa": "/ɡoʊt/",
+      "graphemes": [
+        "g",
+        "oa",
+        "t"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "oʊ",
+        "t/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "ō",
+        "t/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "oa 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "🏅 黃金；金色",
+      "word": "gold",
+      "ipa": "/ɡoʊld/",
+      "graphemes": [
+        "g",
+        "o",
+        "l",
+        "d"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "oʊ",
+        "l",
+        "d/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "ō",
+        "l",
+        "d/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "-old 中 o 常發長母音 o /oʊ/。"
+    },
+    {
+      "number": "🏅 金色的",
+      "word": "golden",
+      "ipa": "/ɡoʊldən/",
+      "graphemes": [
+        "g",
+        "o",
+        "l",
+        "d",
+        "e",
+        "n"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "oʊ",
+        "l",
+        "d",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "ō",
+        "l",
+        "d",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        false,
+        0,
+        0
+      ],
+      "hint": "-old 中 o 常發長母音 o /oʊ/。"
+    },
+    {
+      "number": "成長(原形)",
+      "word": "grow",
+      "ipa": "/ɡroʊ/",
+      "graphemes": [
+        "g",
+        "r",
+        "ow"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "r",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "r",
+        "ō/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "gr 是 cluster;ow 發長音 ō"
+    },
+    {
+      "number": "成長(過去分詞)",
+      "word": "grown",
+      "ipa": "/ɡroʊn/",
+      "graphemes": [
+        "g",
+        "r",
+        "ow",
+        "n"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "r",
+        "oʊ",
+        "n/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "r",
+        "ō",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "gr 是 cluster;ow 發長音 ō"
+    },
+    {
+      "number": "👨🏻👩🏻大人；成年人",
+      "word": "grown-up",
+      "ipa": "/ˈɡroʊnʌp/",
+      "graphemes": [
+        "g",
+        "r",
+        "ow",
+        "n",
+        "-",
+        "u",
+        "p"
+      ],
+      "phonemes": [
+        "/'ɡ",
+        "r",
+        "oʊ",
+        "n",
+        "-",
+        "ʌ",
+        "p/"
+      ],
+      "phonics": [
+        "/'ɡ",
+        "r",
+        "ō",
+        "n",
+        "-",
+        "ŭ",
+        "p/"
+      ],
+      "tags": [
+        "vowel_team",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "可作名詞或形容詞；ow 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "哈囉；你好",
+      "word": "hello",
+      "ipa": "/həˈloʊ/",
+      "graphemes": [
+        "h",
+        "e",
+        "ll",
+        "o"
+      ],
+      "phonemes": [
+        "/h",
+        "ə",
+        "'l",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/h",
+        "ə",
+        "'l",
+        "ō/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "ll 重複字母；o 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "握住（原形）",
+      "word": "hold",
+      "ipa": "/hoʊld/",
+      "graphemes": [
+        "h",
+        "o",
+        "l",
+        "d"
+      ],
+      "phonemes": [
+        "/h",
+        "oʊ",
+        "l",
+        "d/"
+      ],
+      "phonics": [
+        "/h",
+        "ō",
+        "l",
+        "d/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "o 在 ld 前發長音 /ō/（wild old words 規則）。"
+    },
+    {
+      "number": "🕳️ 洞；孔",
+      "word": "hole",
+      "ipa": "/hoʊl/",
+      "graphemes": [
+        "h",
+        "o",
+        "l",
+        "e"
+      ],
+      "phonemes": [
+        "/h",
+        "oʊ",
+        "l",
+        "-/"
+      ],
+      "phonics": [
+        "/h",
+        "ō",
+        "l",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "o_e：o 發長母音 o /oʊ/，字尾 e 不發音。"
+    },
+    {
+      "number": "🏠 家",
+      "word": "home",
+      "ipa": "/hoʊm/",
+      "graphemes": [
+        "h",
+        "o",
+        "m",
+        "e"
+      ],
+      "phonemes": [
+        "/h",
+        "oʊ",
+        "m",
+        "-/"
+      ],
+      "phonics": [
+        "/h",
+        "ō",
+        "m",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o_e 發 /ō/。"
+    },
+    {
+      "number": "🏠 想家的",
+      "word": "homesick",
+      "ipa": "/ˈhoʊmsɪk/",
+      "graphemes": [
+        "h",
+        "o",
+        "m",
+        "e",
+        "s",
+        "i",
+        "ck"
+      ],
+      "phonemes": [
+        "/'h",
+        "oʊ",
+        "m",
+        "-",
+        "s",
+        "ɪ",
+        "k/"
+      ],
+      "phonics": [
+        "/'h",
+        "ō",
+        "m",
+        "-",
+        "s",
+        "ĭ",
+        "k/"
+      ],
+      "tags": [
+        "open",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 home-；o_e 對應 /oʊ/；第二音節閉音節；ck 為 digraph。"
+    },
+    {
+      "number": "🏠📝 作業",
+      "word": "homework",
+      "ipa": "/ˈhoʊmwɝk/",
+      "graphemes": [
+        "h",
+        "o",
+        "m",
+        "e",
+        "w",
+        "or",
+        "k"
+      ],
+      "phonemes": [
+        "/'h",
+        "oʊ",
+        "m",
+        "-",
+        "w",
+        "ɝ",
+        "k/"
+      ],
+      "phonics": [
+        "/'h",
+        "ō",
+        "m",
+        "-",
+        "w",
+        "er",
+        "k/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "o_e 發 /oʊ/；or 發 /ɝ/。"
+    },
+    {
+      "number": "🙏 希望",
+      "word": "hope",
+      "ipa": "/hoʊp/",
+      "graphemes": [
+        "h",
+        "o",
+        "p",
+        "e"
+      ],
+      "phonemes": [
+        "/h",
+        "oʊ",
+        "p",
+        "-/"
+      ],
+      "phonics": [
+        "/h",
+        "ō",
+        "p",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；o_e 對應 /oʊ/；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "🎤 主持人",
+      "word": "host",
+      "ipa": "/hoʊst/",
+      "graphemes": [
+        "h",
+        "o",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/h",
+        "oʊ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/h",
+        "ō",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "o 在 st 前發長母音 /oʊ/ (例外規則)。"
+    },
+    {
+      "number": "😂 笑話",
+      "word": "joke",
+      "ipa": "/dʒoʊk/",
+      "graphemes": [
+        "j",
+        "o",
+        "k",
+        "e"
+      ],
+      "phonemes": [
+        "/dʒ",
+        "oʊ",
+        "k",
+        "-/"
+      ],
+      "phonics": [
+        "/-j",
+        "ō",
+        "k",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "j 發 /dʒ/；o_e 發 /oʊ/。"
+    },
+    {
+      "number": "知道(原形)",
+      "word": "know",
+      "ipa": "/noʊ/",
+      "graphemes": [
+        "k",
+        "n",
+        "ow"
+      ],
+      "phonemes": [
+        "/-",
+        "n",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/-",
+        "n",
+        "ō/"
+      ],
+      "tags": [
+        "silent_consonant",
+        "vowel_team"
+      ],
+      "hearts": [
+        1,
+        0,
+        0
+      ],
+      "hint": "k 不發音;ow 發長音 ō"
+    },
+    {
+      "number": "知道(過去分詞)",
+      "word": "known",
+      "ipa": "/noʊn/",
+      "graphemes": [
+        "k",
+        "n",
+        "ow",
+        "n"
+      ],
+      "phonemes": [
+        "/-",
+        "n",
+        "oʊ",
+        "n/"
+      ],
+      "phonics": [
+        "/-",
+        "n",
+        "ō",
+        "n/"
+      ],
+      "tags": [
+        "silent_consonant",
+        "vowel_team"
+      ],
+      "hearts": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "k 不發音;ow 發長音 ō"
+    },
+    {
+      "number": "🍞 一條(麵包)",
+      "word": "loaf",
+      "ipa": "/loʊf/",
+      "graphemes": [
+        "l",
+        "oa",
+        "f"
+      ],
+      "phonemes": [
+        "/l",
+        "oʊ",
+        "f/"
+      ],
+      "phonics": [
+        "/l",
+        "ō",
+        "f/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oa 發長母音 /ō/。"
+    },
+    {
+      "number": "📍 本地的",
+      "word": "local",
+      "ipa": "/ˈloʊkəl/",
+      "graphemes": [
+        "l",
+        "o",
+        "c",
+        "a",
+        "l"
+      ],
+      "phonemes": [
+        "/'l",
+        "oʊ",
+        "k",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'l",
+        "ō",
+        "k",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 lo-（開音節）；o 發長音 /ō/。"
+    },
+    {
+      "number": "🍂 寂寞的",
+      "word": "lonely",
+      "ipa": "/ˈloʊnli/",
+      "graphemes": [
+        "l",
+        "o",
+        "n",
+        "e",
+        "l",
+        "y"
+      ],
+      "phonemes": [
+        "/'l",
+        "oʊ",
+        "n",
+        "-",
+        "l",
+        "i/"
+      ],
+      "phonics": [
+        "/'l",
+        "ō",
+        "n",
+        "-",
+        "l",
+        "ē/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o_e 發長音 /oʊ/。"
+    },
+    {
+      "number": "⬇️ 低的",
+      "word": "low",
+      "ipa": "/loʊ/",
+      "graphemes": [
+        "l",
+        "ow"
+      ],
+      "phonemes": [
+        "/l",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/l",
+        "ō/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "ow 發長母音 /ō/。"
+    },
+    {
+      "number": "🐭 鼴鼠",
+      "word": "mole",
+      "ipa": "/moʊl/",
+      "graphemes": [
+        "m",
+        "o",
+        "l",
+        "e"
+      ],
+      "phonemes": [
+        "/m",
+        "oʊ",
+        "l",
+        "-/"
+      ],
+      "phonics": [
+        "/m",
+        "ō",
+        "l",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o_e 發長母音 /oʊ/。"
+    },
+    {
+      "number": "⚡ 時刻",
+      "word": "moment",
+      "ipa": "/ˈmoʊmənt/",
+      "graphemes": [
+        "m",
+        "o",
+        "m",
+        "e",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/'m",
+        "oʊ",
+        "m",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/'m",
+        "ō",
+        "m",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "open",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o 發長音 /ō/；e 弱化。"
+    },
+    {
+      "number": "大多數；多半",
+      "word": "most",
+      "ipa": "/moʊst/",
+      "graphemes": [
+        "m",
+        "o",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/m",
+        "oʊ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/m",
+        "ō",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "o 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "🌊 動作",
+      "word": "motion",
+      "ipa": "/ˈmoʊʃən/",
+      "graphemes": [
+        "m",
+        "o",
+        "tion"
+      ],
+      "phonemes": [
+        "/'m",
+        "oʊ",
+        "ʃən/"
+      ],
+      "phonics": [
+        "/'m",
+        "ō",
+        "shən/"
+      ],
+      "tags": [
+        "irregular",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        1
+      ],
+      "hint": "重音在 mo-（開音節）；o 發長音 /ō/；tion 對應 /ʃən/（需記）。"
+    },
+    {
+      "number": "🏍️ 摩托車",
+      "word": "motorcycle",
+      "ipa": "/ˈmoʊtɚˌsaɪkəl/",
+      "graphemes": [
+        "m",
+        "o",
+        "t",
+        "or",
+        "c",
+        "y",
+        "c",
+        "le"
+      ],
+      "phonemes": [
+        "/'m",
+        "oʊ",
+        "t",
+        "ɚ",
+        "s",
+        "aɪ",
+        "k",
+        "əl/"
+      ],
+      "phonics": [
+        "/'m",
+        "ō",
+        "t",
+        "er",
+        "s",
+        "ī",
+        "k",
+        "əl/"
+      ],
+      "tags": [
+        "open",
+        "cle"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "or 在此對應 /ɚ/（弱化 r 音）；y 在此對應 /ī/（/aɪ/）；字尾 le → /əl/。"
+    },
+    {
+      "number": "❌ 不",
+      "word": "no",
+      "ipa": "/noʊ/",
+      "graphemes": [
+        "n",
+        "o"
+      ],
+      "phonemes": [
+        "/n",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/n",
+        "ō/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "單音節；o 發長音 /ō/（開音節）。"
+    },
+    {
+      "number": "沒有人",
+      "word": "nobody",
+      "ipa": "/ˈnoʊˌbɑdi/",
+      "graphemes": [
+        "n",
+        "o",
+        "b",
+        "o",
+        "d",
+        "y"
+      ],
+      "phonemes": [
+        "/'n",
+        "oʊ",
+        "b",
+        "ɑ",
+        "d",
+        "i/"
+      ],
+      "phonics": [
+        "/'n",
+        "ō",
+        "b",
+        "ŏ",
+        "d",
+        "ē/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "no + body；第一個 o 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "👃 鼻子",
+      "word": "nose",
+      "ipa": "/noʊz/",
+      "graphemes": [
+        "n",
+        "o",
+        "s",
+        "e"
+      ],
+      "phonemes": [
+        "/n",
+        "oʊ",
+        "z",
+        "-/"
+      ],
+      "phonics": [
+        "/n",
+        "ō",
+        "z",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "hint": "o_e：o 發長母音 o /oʊ/，e 不發音；s 發 /z/。"
+    },
+    {
+      "number": "📝 筆記",
+      "word": "note",
+      "ipa": "/noʊt/",
+      "graphemes": [
+        "n",
+        "o",
+        "t",
+        "e"
+      ],
+      "phonemes": [
+        "/n",
+        "oʊ",
+        "t",
+        "-/"
+      ],
+      "phonics": [
+        "/n",
+        "ō",
+        "t",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o_e 發長母音 /oʊ/。"
+    },
+    {
+      "number": "📓 筆記本",
+      "word": "notebook",
+      "ipa": "/ˈnoʊtbʊk/",
+      "graphemes": [
+        "n",
+        "o",
+        "t",
+        "e",
+        "b",
+        "oo",
+        "k"
+      ],
+      "phonemes": [
+        "/'n",
+        "oʊ",
+        "t",
+        "-",
+        "b",
+        "ʊ",
+        "k/"
+      ],
+      "phonics": [
+        "/'n",
+        "ō",
+        "t",
+        "-",
+        "b",
+        "oo",
+        "k/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o_e 發 /ō/；oo 發 /ʊ/。"
+    },
+    {
+      "number": "👀 注意",
+      "word": "notice",
+      "ipa": "/ˈnoʊtɪs/",
+      "graphemes": [
+        "n",
+        "o",
+        "t",
+        "i",
+        "ce"
+      ],
+      "phonemes": [
+        "/'n",
+        "oʊ",
+        "t",
+        "ɪ",
+        "s/"
+      ],
+      "phonics": [
+        "/'n",
+        "ō",
+        "t",
+        "ĭ",
+        "s/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 no-（開音節）；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "🌊 海洋",
+      "word": "ocean",
+      "ipa": "/ˈoʊʃən/",
+      "graphemes": [
+        "o",
+        "c",
+        "ea",
+        "n"
+      ],
+      "phonemes": [
+        "/'oʊ",
+        "ʃ",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'ō",
+        "sh",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "open",
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "hint": "重音在 o-；c 發 /ʃ/；ea 弱化發 /ə/。"
+    },
+    {
+      "number": "🔟 十月",
+      "word": "October",
+      "ipa": "/ɑkˈtoʊbɚ/",
+      "graphemes": [
+        "O",
+        "c",
+        "t",
+        "o",
+        "b",
+        "er"
+      ],
+      "phonemes": [
+        "/ɑ",
+        "k",
+        "'t",
+        "oʊ",
+        "b",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/ŏ",
+        "k",
+        "'t",
+        "ō",
+        "b",
+        "er/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 to (開音節)；O 發 /ŏ/。"
+    },
+    {
+      "number": "噢；哦（表示驚訝／理解）",
+      "word": "oh",
+      "ipa": "/oʊ/",
+      "graphemes": [
+        "o",
+        "h"
+      ],
+      "phonemes": [
+        "/oʊ",
+        "-/"
+      ],
+      "phonics": [
+        "/ō",
+        "-/"
+      ],
+      "tags": [
+        "irregular",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        true
+      ],
+      "hint": "o 發長母音 o /oʊ/；h 不發音。"
+    },
+    {
+      "number": "👴 老的",
+      "word": "old",
+      "ipa": "/oʊld/",
+      "graphemes": [
+        "o",
+        "l",
+        "d"
+      ],
+      "phonemes": [
+        "/oʊ",
+        "l",
+        "d/"
+      ],
+      "phonics": [
+        "/ō",
+        "l",
+        "d/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        1,
+        0,
+        0
+      ],
+      "hint": "o 在 ld 前發長音 /oʊ/。"
+    },
+    {
+      "number": "只有",
+      "word": "only",
+      "ipa": "/ˈoʊnli/",
+      "graphemes": [
+        "o",
+        "n",
+        "l",
+        "y"
+      ],
+      "phonemes": [
+        "/'oʊ",
+        "n",
+        "l",
+        "i/"
+      ],
+      "phonics": [
+        "/'ō",
+        "n",
+        "l",
+        "ē/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 o-（開音節）；o 發長音 /ō/；y 發 /ē/。"
+    },
+    {
+      "number": "🚪 打開",
+      "word": "open",
+      "ipa": "/ˈoʊpən/",
+      "graphemes": [
+        "o",
+        "p",
+        "e",
+        "n"
+      ],
+      "phonemes": [
+        "/'oʊ",
+        "p",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'ō",
+        "p",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 o-（開音節）；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "在…上方；超過",
+      "word": "over",
+      "ipa": "/ˈoʊvɚ/",
+      "graphemes": [
+        "o",
+        "v",
+        "er"
+      ],
+      "phonemes": [
+        "/'oʊ",
+        "v",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'ō",
+        "v",
+        "er/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "o 發長母音 o /oʊ/；er 發 /ɚ/。"
+    },
+    {
+      "number": "🛣️ 天橋/高架",
+      "word": "overpass",
+      "ipa": "/ˈoʊvɚˌpæs/",
+      "graphemes": [
+        "o",
+        "v",
+        "er",
+        "p",
+        "a",
+        "ss"
+      ],
+      "phonemes": [
+        "/'oʊ",
+        "v",
+        "ɚ",
+        "p",
+        "æ",
+        "s/"
+      ],
+      "phonics": [
+        "/'ō",
+        "v",
+        "er",
+        "p",
+        "ă",
+        "s/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o 為長音；er 為 r-controlled；ss 發 /s/。"
+    },
+    {
+      "number": "✈️ 海外的",
+      "word": "overseas",
+      "ipa": "/ˈoʊvɚsiz/",
+      "graphemes": [
+        "o",
+        "v",
+        "er",
+        "s",
+        "ea",
+        "s"
+      ],
+      "phonemes": [
+        "/'oʊ",
+        "v",
+        "ɚ",
+        "s",
+        "i",
+        "z/"
+      ],
+      "phonics": [
+        "/'ō",
+        "v",
+        "er",
+        "s",
+        "ē",
+        "z/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 o-；開音節長母音；ea 對應 /i/。"
+    },
+    {
+      "number": "🏠 擁有",
+      "word": "own",
+      "ipa": "/oʊn/",
+      "graphemes": [
+        "ow",
+        "n"
+      ],
+      "phonemes": [
+        "/oʊ",
+        "n/"
+      ],
+      "phonics": [
+        "/ō",
+        "n/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "單音節；ow 對應 /oʊ/；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "👑 老闆/主人",
+      "word": "owner",
+      "ipa": "/ˈoʊnɚ/",
+      "graphemes": [
+        "ow",
+        "n",
+        "er"
+      ],
+      "phonemes": [
+        "/'oʊ",
+        "n",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'ō",
+        "n",
+        "er/"
+      ],
+      "tags": [
+        "vowel_team",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 own-；ow 對應 /oʊ/；-er 字尾。"
+    },
+    {
+      "number": "☎️ 電話",
+      "word": "phone",
+      "ipa": "/foʊn/",
+      "graphemes": [
+        "ph",
+        "o",
+        "n",
+        "e"
+      ],
+      "phonemes": [
+        "/f",
+        "oʊ",
+        "n",
+        "-/"
+      ],
+      "phonics": [
+        "/f",
+        "ō",
+        "n",
+        "-/"
+      ],
+      "tags": [
+        "digraph",
+        "magic_e"
+      ],
+      "hearts": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "ph 發 /f/；o_e 發 /oʊ/。"
+    },
+    {
+      "number": "📷 相片",
+      "word": "photo",
+      "ipa": "/ˈfoʊtoʊ/",
+      "graphemes": [
+        "ph",
+        "o",
+        "t",
+        "o"
+      ],
+      "phonemes": [
+        "/'f",
+        "oʊ",
+        "t",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/'f",
+        "ō",
+        "t",
+        "ō/"
+      ],
+      "tags": [
+        "digraph",
+        "open"
+      ],
+      "hearts": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "ph 發 /f/；兩個 o 都發 /oʊ/。"
+    },
+    {
+      "number": "📜 詩",
+      "word": "poem",
+      "ipa": "/ˈpoʊəm/",
+      "graphemes": [
+        "p",
+        "o",
+        "e",
+        "m"
+      ],
+      "phonemes": [
+        "/'p",
+        "oʊ",
+        "ə",
+        "m/"
+      ],
+      "phonics": [
+        "/'p",
+        "ō",
+        "ə",
+        "m/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "o 發 /oʊ/。"
+    },
+    {
+      "number": "🐻‍❄️ 北極熊",
+      "word": "polar bear",
+      "ipa": "/ˈpoʊlər bɛr/",
+      "graphemes": [
+        "p",
+        "o",
+        "l",
+        "ar",
+        " ",
+        "b",
+        "ea",
+        "r"
+      ],
+      "phonemes": [
+        "/'p",
+        "oʊ",
+        "l",
+        "ɚ",
+        " ",
+        "b",
+        "ɛ",
+        "r/"
+      ],
+      "phonics": [
+        "/'p",
+        "ō",
+        "l",
+        "er",
+        " ",
+        "b",
+        "ĕ",
+        "r/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "hint": "polar + bear。"
+    },
+    {
+      "number": "📮 郵件；郵寄",
+      "word": "post",
+      "ipa": "/poʊst/",
+      "graphemes": [
+        "p",
+        "o",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/p",
+        "oʊ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/p",
+        "ō",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "o 在 st 前發長音 /oʊ/（閉音節例外）。"
+    },
+    {
+      "number": "✉️ 明信片",
+      "word": "postcard",
+      "ipa": "/ˈpoʊstkɑrd/",
+      "graphemes": [
+        "p",
+        "o",
+        "s",
+        "t",
+        "c",
+        "ar",
+        "d"
+      ],
+      "phonemes": [
+        "/'p",
+        "oʊ",
+        "s",
+        "t",
+        "k",
+        "ɑr",
+        "d/"
+      ],
+      "phonics": [
+        "/'p",
+        "ō",
+        "s",
+        "t",
+        "k",
+        "ɑr",
+        "d/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o 在 st 前發長母音 /ō/；ar 發 /ar/。"
+    },
+    {
+      "number": "📺 節目；程式",
+      "word": "program",
+      "ipa": "/ˈproʊɡræm/",
+      "graphemes": [
+        "p",
+        "r",
+        "o",
+        "g",
+        "r",
+        "a",
+        "m"
+      ],
+      "phonemes": [
+        "/'p",
+        "r",
+        "oʊ",
+        "ɡ",
+        "r",
+        "æ",
+        "m/"
+      ],
+      "phonics": [
+        "/'p",
+        "r",
+        "ō",
+        "ɡ",
+        "r",
+        "ă",
+        "m/"
+      ],
+      "tags": [
+        "cluster",
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 pro-；o 開音節發 /oʊ/；pr、gr 子音群。"
+    },
+    {
+      "number": "🛣 路",
+      "word": "road",
+      "ipa": "/roʊd/",
+      "graphemes": [
+        "r",
+        "oa",
+        "d"
+      ],
+      "phonemes": [
+        "/r",
+        "oʊ",
+        "d/"
+      ],
+      "phonics": [
+        "/r",
+        "ō",
+        "d/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oa 發長音 /ō/。"
+    },
+    {
+      "number": "🥋 長袍",
+      "word": "robe",
+      "ipa": "/roʊb/",
+      "graphemes": [
+        "r",
+        "o",
+        "b",
+        "e"
+      ],
+      "phonemes": [
+        "/r",
+        "oʊ",
+        "b",
+        "-/"
+      ],
+      "phonics": [
+        "/r",
+        "ō",
+        "b",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o_e 發長母音 /oʊ/。"
+    },
+    {
+      "number": "🤖 機器人",
+      "word": "robot",
+      "ipa": "/ˈroʊbɑt/",
+      "graphemes": [
+        "r",
+        "o",
+        "b",
+        "o",
+        "t"
+      ],
+      "phonemes": [
+        "/'r",
+        "oʊ",
+        "b",
+        "ɑ",
+        "t/"
+      ],
+      "phonics": [
+        "/'r",
+        "ō",
+        "b",
+        "ŏ",
+        "t/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "ro- 是開音節 o→/ō/；-bot 是閉音節 o→/ŏ/（不規則需記）。"
+    },
+    {
+      "number": "騎(過去式)",
+      "word": "rode",
+      "ipa": "/roʊd/",
+      "graphemes": [
+        "r",
+        "o",
+        "d",
+        "e"
+      ],
+      "phonemes": [
+        "/r",
+        "oʊ",
+        "d",
+        "-/"
+      ],
+      "phonics": [
+        "/r",
+        "ō",
+        "d",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o-e 發長音 ō;e 不發音"
+    },
+    {
+      "number": "🎭 角色",
+      "word": "role",
+      "ipa": "/roʊl/",
+      "graphemes": [
+        "r",
+        "o",
+        "l",
+        "e"
+      ],
+      "phonemes": [
+        "/r",
+        "oʊ",
+        "l",
+        "-/"
+      ],
+      "phonics": [
+        "/r",
+        "ō",
+        "l",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；o_e 對應 /ō/。"
+    },
+    {
+      "number": "🎲 滾動",
+      "word": "roll",
+      "ipa": "/roʊl/",
+      "graphemes": [
+        "r",
+        "o",
+        "ll"
+      ],
+      "phonemes": [
+        "/r",
+        "oʊ",
+        "l/"
+      ],
+      "phonics": [
+        "/r",
+        "ō",
+        "l/"
+      ],
+      "tags": [
+        "open",
+        "floss"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；開音節；o 發 /oʊ/；ll 為 floss；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "⛸️ 直排輪",
+      "word": "roller blade",
+      "ipa": "/ˈroʊlɚ bleɪd/",
+      "graphemes": [
+        "r",
+        "o",
+        "ll",
+        "er",
+        " ",
+        "b",
+        "l",
+        "a",
+        "d",
+        "e"
+      ],
+      "phonemes": [
+        "/'r",
+        "oʊ",
+        "l",
+        "ɚ",
+        " ",
+        "b",
+        "l",
+        "eɪ",
+        "d",
+        "-/"
+      ],
+      "phonics": [
+        "/'r",
+        "ō",
+        "l",
+        "er",
+        " ",
+        "b",
+        "l",
+        "ā",
+        "d",
+        "-/"
+      ],
+      "tags": [
+        "open",
+        "cluster",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "roller 的 o 發 /oʊ/；bl 子音群；blade 為 magic e。"
+    },
+    {
+      "number": "🛼 四輪溜冰鞋",
+      "word": "roller skate",
+      "ipa": "/ˈroʊlɚ skeɪt/",
+      "graphemes": [
+        "r",
+        "o",
+        "ll",
+        "er",
+        " ",
+        "s",
+        "k",
+        "a",
+        "t",
+        "e"
+      ],
+      "phonemes": [
+        "/'r",
+        "oʊ",
+        "l",
+        "ɚ",
+        " ",
+        "s",
+        "k",
+        "eɪ",
+        "t",
+        "-/"
+      ],
+      "phonics": [
+        "/'r",
+        "ō",
+        "l",
+        "er",
+        " ",
+        "s",
+        "k",
+        "ā",
+        "t",
+        "-/"
+      ],
+      "tags": [
+        "open",
+        "cluster",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "roller 的 o 開音節發 /oʊ/；ll 重複字母；skate 為 magic e。"
+    },
+    {
+      "number": "🛼 直排輪",
+      "word": "rollerblade",
+      "ipa": "/ˈroʊlɚbleɪd/",
+      "graphemes": [
+        "r",
+        "o",
+        "ll",
+        "er",
+        "b",
+        "l",
+        "a",
+        "d",
+        "e"
+      ],
+      "phonemes": [
+        "/'r",
+        "oʊ",
+        "l",
+        "ɚ",
+        "b",
+        "l",
+        "eɪ",
+        "d",
+        "-/"
+      ],
+      "phonics": [
+        "/'r",
+        "ō",
+        "l",
+        "er",
+        "b",
+        "l",
+        "ā",
+        "d",
+        "-/"
+      ],
+      "tags": [
+        "open",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 ro（開音節 o 對應 /ō/）；移除次重音，不對 blade 另外加母音規則標籤。"
+    },
+    {
+      "number": "🪢 繩子",
+      "word": "rope",
+      "ipa": "/roʊp/",
+      "graphemes": [
+        "r",
+        "o",
+        "p",
+        "e"
+      ],
+      "phonemes": [
+        "/r",
+        "oʊ",
+        "p",
+        "-/"
+      ],
+      "phonics": [
+        "/r",
+        "ō",
+        "p",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o_e 發 /oʊ/。"
+    },
+    {
+      "number": "升起(過去式)",
+      "word": "rose",
+      "ipa": "/roʊz/",
+      "graphemes": [
+        "r",
+        "o",
+        "s",
+        "e"
+      ],
+      "phonemes": [
+        "/r",
+        "oʊ",
+        "z",
+        "-/"
+      ],
+      "phonics": [
+        "/r",
+        "ō",
+        "z",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "o-e 發長音 ō;e 不發音"
+    },
+    {
+      "number": "🚣 列/排",
+      "word": "row",
+      "ipa": "/roʊ/",
+      "graphemes": [
+        "r",
+        "ow"
+      ],
+      "phonemes": [
+        "/r",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/r",
+        "ō/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "ow 發長母音 /ō/。"
+    },
+    {
+      "number": "肩膀",
+      "word": "shoulder",
+      "ipa": "/ˈʃoʊldɚ/",
+      "graphemes": [
+        "sh",
+        "ou",
+        "l",
+        "d",
+        "er"
+      ],
+      "phonemes": [
+        "/'ʃ",
+        "oʊ",
+        "l",
+        "d",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'sh",
+        "ō",
+        "l",
+        "d",
+        "er/"
+      ],
+      "tags": [
+        "digraph",
+        "irregular"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "hint": "sh 發 /ʃ/；ou 發長母音 o /oʊ/；er 發 /ɚ/。"
+    },
+    {
+      "number": "展示(原形)",
+      "word": "show",
+      "ipa": "/ʃoʊ/",
+      "graphemes": [
+        "sh",
+        "ow"
+      ],
+      "phonemes": [
+        "/ʃ",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/sh",
+        "ō/"
+      ],
+      "tags": [
+        "digraph",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "sh 是 digraph;ow 發長音 ō"
+    },
+    {
+      "number": "展示(過去式)",
+      "word": "showed",
+      "ipa": "/ʃoʊd/",
+      "graphemes": [
+        "sh",
+        "ow",
+        "ed"
+      ],
+      "phonemes": [
+        "/ʃ",
+        "oʊ",
+        "d/"
+      ],
+      "phonics": [
+        "/sh",
+        "ō",
+        "d/"
+      ],
+      "tags": [
+        "digraph",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "sh 是 digraph;ow 發長音 ō;e 不發音"
+    },
+    {
+      "number": "展示(過去分詞)",
+      "word": "shown",
+      "ipa": "/ʃoʊn/",
+      "graphemes": [
+        "sh",
+        "ow",
+        "n"
+      ],
+      "phonemes": [
+        "/ʃ",
+        "oʊ",
+        "n/"
+      ],
+      "phonics": [
+        "/sh",
+        "ō",
+        "n/"
+      ],
+      "tags": [
+        "digraph",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "sh 是 digraph;ow 發長音 ō"
+    },
+    {
+      "number": "🐢 慢的",
+      "word": "slow",
+      "ipa": "/sloʊ/",
+      "graphemes": [
+        "s",
+        "l",
+        "ow"
+      ],
+      "phonemes": [
+        "/s",
+        "l",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/s",
+        "l",
+        "ō/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ow 在此發長母音 /ō/（/oʊ/）。"
+    },
+    {
+      "number": "🚬 抽煙",
+      "word": "smoke",
+      "ipa": "/smoʊk/",
+      "graphemes": [
+        "s",
+        "m",
+        "o",
+        "k",
+        "e"
+      ],
+      "phonemes": [
+        "/s",
+        "m",
+        "oʊ",
+        "k",
+        "-/"
+      ],
+      "phonics": [
+        "/s",
+        "m",
+        "ō",
+        "k",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；sm 混合音；o_e 對應 /oʊ/；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "❄️ 雪",
+      "word": "snow",
+      "ipa": "/snoʊ/",
+      "graphemes": [
+        "s",
+        "n",
+        "ow"
+      ],
+      "phonemes": [
+        "/s",
+        "n",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/s",
+        "n",
+        "ō/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ow 在此發 /oʊ/（ō）。"
+    },
+    {
+      "number": "🏂 滑雪板",
+      "word": "snowboard",
+      "ipa": "/ˈsnoʊˌbɔrd/",
+      "graphemes": [
+        "s",
+        "n",
+        "ow",
+        "b",
+        "oar",
+        "d"
+      ],
+      "phonemes": [
+        "/s",
+        "n",
+        "oʊ",
+        "b",
+        "ɔr",
+        "d/"
+      ],
+      "phonics": [
+        "/s",
+        "n",
+        "ō",
+        "b",
+        "or",
+        "d/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "snow + board；ow 發 /oʊ/；oar 發 /ɔr/。"
+    },
+    {
+      "number": "⛄ 雪人",
+      "word": "snowman",
+      "ipa": "/ˈsnoʊmæn/",
+      "graphemes": [
+        "s",
+        "n",
+        "ow",
+        "m",
+        "a",
+        "n"
+      ],
+      "phonemes": [
+        "/'s",
+        "n",
+        "oʊ",
+        "m",
+        "æ",
+        "n/"
+      ],
+      "phonics": [
+        "/'s",
+        "n",
+        "ō",
+        "m",
+        "ă",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "snow 的 ow 發 /oʊ/；man 的 a 發 /æ/。"
+    },
+    {
+      "number": "❄️ 下雪的",
+      "word": "snowy",
+      "ipa": "/ˈsnoʊi/",
+      "graphemes": [
+        "s",
+        "n",
+        "ow",
+        "y"
+      ],
+      "phonemes": [
+        "/'s",
+        "n",
+        "oʊ",
+        "i/"
+      ],
+      "phonics": [
+        "/'s",
+        "n",
+        "ō",
+        "ē/"
+      ],
+      "tags": [
+        "cluster",
+        "vowel_team",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ow 在此發 /oʊ/（ō）。"
+    },
+    {
+      "number": "➡️ 所以",
+      "word": "so",
+      "ipa": "/soʊ/",
+      "graphemes": [
+        "s",
+        "o"
+      ],
+      "phonemes": [
+        "/s",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/s",
+        "ō/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "單音節；o 發長音 /ō/（開音節）。"
+    },
+    {
+      "number": "🧼 肥皂",
+      "word": "soap",
+      "ipa": "/soʊp/",
+      "graphemes": [
+        "s",
+        "oa",
+        "p"
+      ],
+      "phonemes": [
+        "/s",
+        "oʊ",
+        "p/"
+      ],
+      "phonics": [
+        "/s",
+        "ō",
+        "p/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oa 發 /ō/。"
+    },
+    {
+      "number": "👥 社交的",
+      "word": "social",
+      "ipa": "/ˈsoʊʃəl/",
+      "graphemes": [
+        "s",
+        "o",
+        "ci",
+        "a",
+        "l"
+      ],
+      "phonemes": [
+        "/'s",
+        "oʊ",
+        "ʃ",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'s",
+        "ō",
+        "sh",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "重音在 so-；開音節長母音；ci 對應 /ʃ/（需記）。"
+    },
+    {
+      "number": "🥤 汽水",
+      "word": "soda",
+      "ipa": "/ˈsoʊdə/",
+      "graphemes": [
+        "s",
+        "o",
+        "d",
+        "a"
+      ],
+      "phonemes": [
+        "/'s",
+        "oʊ",
+        "d",
+        "ə/"
+      ],
+      "phonics": [
+        "/'s",
+        "ō",
+        "d",
+        "ə/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o 發長音 /oʊ/。"
+    },
+    {
+      "number": "🛋 沙發",
+      "word": "sofa",
+      "ipa": "/ˈsoʊfə/",
+      "graphemes": [
+        "s",
+        "o",
+        "f",
+        "a"
+      ],
+      "phonemes": [
+        "/'s",
+        "oʊ",
+        "f",
+        "ə/"
+      ],
+      "phonics": [
+        "/'s",
+        "ō",
+        "f",
+        "ə/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o 在重音節發 /ō/。"
+    },
+    {
+      "number": "賣（過去式/過去分詞）",
+      "word": "sold",
+      "ipa": "/soʊld/",
+      "graphemes": [
+        "s",
+        "o",
+        "l",
+        "d"
+      ],
+      "phonemes": [
+        "/s",
+        "oʊ",
+        "l",
+        "d/"
+      ],
+      "phonics": [
+        "/s",
+        "ō",
+        "l",
+        "d/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "o 在 ld 前發長音 /ō/（wild old words 規則）。"
+    },
+    {
+      "number": "🪖 士兵",
+      "word": "soldier",
+      "ipa": "/ˈsoʊldʒɚ/",
+      "graphemes": [
+        "s",
+        "o",
+        "l",
+        "di",
+        "er"
+      ],
+      "phonemes": [
+        "/'s",
+        "oʊ",
+        "l",
+        "dʒ",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'s",
+        "ō",
+        "l",
+        "-j",
+        "er/"
+      ],
+      "tags": [
+        "irregular",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "重音在 sol-（開音節）；di 對應 /dʒ/（需記）；-er 字尾。"
+    },
+    {
+      "number": "🗣️ 喉嚨痛",
+      "word": "sore throat",
+      "ipa": "/ˌsɔr ˈθroʊt/",
+      "graphemes": [
+        "s",
+        "or",
+        "e",
+        " ",
+        "th",
+        "r",
+        "oa",
+        "t"
+      ],
+      "phonemes": [
+        "/s",
+        "ɔr",
+        "-",
+        " ",
+        "θ",
+        "r",
+        "oʊ",
+        "t/"
+      ],
+      "phonics": [
+        "/s",
+        "or",
+        "-",
+        " ",
+        "th",
+        "r",
+        "ō",
+        "t/"
+      ],
+      "tags": [
+        "digraph",
+        "vowel_team"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "sore（or → /ɔr/）+ throat（th → /θ/，oa → /oʊ/）。"
+    },
+    {
+      "number": "💫 靈魂",
+      "word": "soul",
+      "ipa": "/soʊl/",
+      "graphemes": [
+        "s",
+        "ou",
+        "l"
+      ],
+      "phonemes": [
+        "/s",
+        "oʊ",
+        "l/"
+      ],
+      "phonics": [
+        "/s",
+        "ō",
+        "l/"
+      ],
+      "tags": [
+        "vowel_team",
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "ou 在此發 /oʊ/。"
+    },
+    {
+      "number": "說話(過去式)",
+      "word": "spoke",
+      "ipa": "/spoʊk/",
+      "graphemes": [
+        "s",
+        "p",
+        "o",
+        "k",
+        "e"
+      ],
+      "phonemes": [
+        "/s",
+        "p",
+        "oʊ",
+        "k",
+        "-/"
+      ],
+      "phonics": [
+        "/s",
+        "p",
+        "ō",
+        "k",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "sp 是 cluster;o-e 發長音 ō;e 不發音"
+    },
+    {
+      "number": "說話(過去分詞)",
+      "word": "spoken",
+      "ipa": "/ˈspoʊkən/",
+      "graphemes": [
+        "s",
+        "p",
+        "o",
+        "k",
+        "e",
+        "n"
+      ],
+      "phonemes": [
+        "/'s",
+        "p",
+        "oʊ",
+        "k",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'s",
+        "p",
+        "ō",
+        "k",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "sp 是 cluster;o 在開音節發長音 ō;e 發 schwa"
+    },
+    {
+      "number": "偷(過去式)",
+      "word": "stole",
+      "ipa": "/stoʊl/",
+      "graphemes": [
+        "s",
+        "t",
+        "o",
+        "l",
+        "e"
+      ],
+      "phonemes": [
+        "/s",
+        "t",
+        "oʊ",
+        "l",
+        "-/"
+      ],
+      "phonics": [
+        "/s",
+        "t",
+        "ō",
+        "l",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "st 是 cluster;o-e 發長音 ō;e 不發音"
+    },
+    {
+      "number": "偷(過去分詞)",
+      "word": "stolen",
+      "ipa": "/ˈstoʊlən/",
+      "graphemes": [
+        "s",
+        "t",
+        "o",
+        "l",
+        "e",
+        "n"
+      ],
+      "phonemes": [
+        "/'s",
+        "t",
+        "oʊ",
+        "l",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'s",
+        "t",
+        "ō",
+        "l",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "st 是 cluster;o 在開音節發長音 ō;e 發 schwa"
+    },
+    {
+      "number": "🪨 石頭",
+      "word": "stone",
+      "ipa": "/stoʊn/",
+      "graphemes": [
+        "s",
+        "t",
+        "o",
+        "n",
+        "e"
+      ],
+      "phonemes": [
+        "/s",
+        "t",
+        "oʊ",
+        "n",
+        "-/"
+      ],
+      "phonics": [
+        "/s",
+        "t",
+        "ō",
+        "n",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "st 子音群；o_e 發 /oʊ/。"
+    },
+    {
+      "number": "🔥 爐子",
+      "word": "stove",
+      "ipa": "/stoʊv/",
+      "graphemes": [
+        "s",
+        "t",
+        "o",
+        "v",
+        "e"
+      ],
+      "phonemes": [
+        "/s",
+        "t",
+        "oʊ",
+        "v",
+        "-/"
+      ],
+      "phonics": [
+        "/s",
+        "t",
+        "ō",
+        "v",
+        "-/"
+      ],
+      "tags": [
+        "cluster",
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "st 混合音；o_e 發 /ō/。"
+    },
+    {
+      "number": "🤷 假設",
+      "word": "suppose",
+      "ipa": "/səˈpoʊz/",
+      "graphemes": [
+        "s",
+        "u",
+        "pp",
+        "o",
+        "s",
+        "e"
+      ],
+      "phonemes": [
+        "/s",
+        "ə",
+        "'p",
+        "oʊ",
+        "z",
+        "-/"
+      ],
+      "phonics": [
+        "/s",
+        "ə",
+        "'p",
+        "ō",
+        "z",
+        "-/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -pose（開音節）。"
+    },
+    {
+      "number": "那些",
+      "word": "those",
+      "ipa": "/ðoʊz/",
+      "graphemes": [
+        "th",
+        "o",
+        "s",
+        "e"
+      ],
+      "phonemes": [
+        "/ð",
+        "oʊ",
+        "z",
+        "-/"
+      ],
+      "phonics": [
+        "/<u>th</u>",
+        "ō",
+        "z",
+        "-/"
+      ],
+      "tags": [
+        "digraph",
+        "magic_e"
+      ],
+      "hearts": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "hint": "o_e：o 發長母音 o /oʊ/；s 發 /z/；字尾 e 靜音。"
+    },
+    {
+      "number": "雖然",
+      "word": "though",
+      "ipa": "/ðoʊ/",
+      "graphemes": [
+        "th",
+        "ough"
+      ],
+      "phonemes": [
+        "/ð",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/<u>th</u>",
+        "ō/"
+      ],
+      "tags": [
+        "digraph",
+        "vowel_team"
+      ],
+      "hearts": [
+        false,
+        true
+      ],
+      "hint": "ough 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "🗣 喉嚨",
+      "word": "throat",
+      "ipa": "/θroʊt/",
+      "graphemes": [
+        "th",
+        "r",
+        "oa",
+        "t"
+      ],
+      "phonemes": [
+        "/θ",
+        "r",
+        "oʊ",
+        "t/"
+      ],
+      "phonics": [
+        "/th",
+        "r",
+        "ō",
+        "t/"
+      ],
+      "tags": [
+        "digraph",
+        "cluster",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "th 發 /θ/；oa 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "丟(原形)",
+      "word": "throw",
+      "ipa": "/θroʊ/",
+      "graphemes": [
+        "th",
+        "r",
+        "ow"
+      ],
+      "phonemes": [
+        "/θ",
+        "r",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/th",
+        "r",
+        "ō/"
+      ],
+      "tags": [
+        "cluster",
+        "digraph",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "thr 是 cluster(th+r);ow 發長音 ō"
+    },
+    {
+      "number": "丟(過去分詞)",
+      "word": "thrown",
+      "ipa": "/θroʊn/",
+      "graphemes": [
+        "th",
+        "r",
+        "ow",
+        "n"
+      ],
+      "phonemes": [
+        "/θ",
+        "r",
+        "oʊ",
+        "n/"
+      ],
+      "phonics": [
+        "/th",
+        "r",
+        "ō",
+        "n/"
+      ],
+      "tags": [
+        "cluster",
+        "digraph",
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "thr 是 cluster(th+r);ow 發長音 ō"
+    },
+    {
+      "number": "🍞 吐司",
+      "word": "toast",
+      "ipa": "/toʊst/",
+      "graphemes": [
+        "t",
+        "oa",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/t",
+        "oʊ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/t",
+        "ō",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "vowel_team",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "oa 發長母音 /oʊ/。"
+    },
+    {
+      "number": "🦶 腳趾",
+      "word": "toe",
+      "ipa": "/toʊ/",
+      "graphemes": [
+        "t",
+        "oe"
+      ],
+      "phonemes": [
+        "/t",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/t",
+        "ō/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        false,
+        false
+      ],
+      "hint": "oe 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "豆腐",
+      "word": "tofu",
+      "ipa": "/ˈtoʊfu/",
+      "graphemes": [
+        "t",
+        "o",
+        "f",
+        "u"
+      ],
+      "phonemes": [
+        "/'t",
+        "oʊ",
+        "f",
+        "u/"
+      ],
+      "phonics": [
+        "/'t",
+        "ō",
+        "f",
+        "ū/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": ""
+    },
+    {
+      "number": "告訴(過去式/過去分詞)",
+      "word": "told",
+      "ipa": "/toʊld/",
+      "graphemes": [
+        "t",
+        "o",
+        "l",
+        "d"
+      ],
+      "phonemes": [
+        "/t",
+        "oʊ",
+        "l",
+        "d/"
+      ],
+      "phonics": [
+        "/t",
+        "ō",
+        "l",
+        "d/"
+      ],
+      "tags": [
+        "open",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o 發長音 ō"
+    },
+    {
+      "number": "總數；合計",
+      "word": "total",
+      "ipa": "/ˈtoʊtəl/",
+      "graphemes": [
+        "t",
+        "o",
+        "t",
+        "a",
+        "l"
+      ],
+      "phonemes": [
+        "/'t",
+        "oʊ",
+        "t",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'t",
+        "ō",
+        "t",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        0
+      ],
+      "hint": "o 發長母音 o /oʊ/；t 美式發音近 /d/；a 弱讀 /ə/。"
+    },
+    {
+      "number": "💯 完全",
+      "word": "totally",
+      "ipa": "/ˈtoʊtəli/",
+      "graphemes": [
+        "t",
+        "o",
+        "t",
+        "a",
+        "ll",
+        "y"
+      ],
+      "phonemes": [
+        "/'t",
+        "oʊ",
+        "t",
+        "ə",
+        "l",
+        "i/"
+      ],
+      "phonics": [
+        "/'t",
+        "ō",
+        "t",
+        "ə",
+        "l",
+        "ē/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "total + ly；o 開音節發 /oʊ/；a 弱化。"
+    },
+    {
+      "number": "⬆️ 上傳",
+      "word": "upload",
+      "ipa": "/ʌpˈloʊd/",
+      "graphemes": [
+        "u",
+        "p",
+        "l",
+        "oa",
+        "d"
+      ],
+      "phonemes": [
+        "/ʌ",
+        "p",
+        "'l",
+        "oʊ",
+        "d/"
+      ],
+      "phonics": [
+        "/ŭ",
+        "p",
+        "'l",
+        "ō",
+        "d/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -load；oa 對應 /oʊ/；字尾 d 加 -ed 發 /ɪd/。"
+    },
+    {
+      "number": "🗳 投票",
+      "word": "vote",
+      "ipa": "/voʊt/",
+      "graphemes": [
+        "v",
+        "o",
+        "t",
+        "e"
+      ],
+      "phonemes": [
+        "/v",
+        "oʊ",
+        "t",
+        "-/"
+      ],
+      "phonics": [
+        "/v",
+        "ō",
+        "t",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；o_e 對應 /oʊ/；字尾 t 加 -ed 發 /ɪd/。"
+    },
+    {
+      "number": "🔵 完整的",
+      "word": "whole",
+      "ipa": "/hoʊl/",
+      "graphemes": [
+        "wh",
+        "o",
+        "l",
+        "e"
+      ],
+      "phonemes": [
+        "/h",
+        "oʊ",
+        "l",
+        "-/"
+      ],
+      "phonics": [
+        "/h",
+        "ō",
+        "l",
+        "-/"
+      ],
+      "tags": [
+        "digraph",
+        "magic_e"
+      ],
+      "hearts": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；wh 對應 /h/（w 不發音，irregular）；o_e 對應 /oʊ/。"
+    },
+    {
+      "number": "醒來(過去式)",
+      "word": "woke",
+      "ipa": "/woʊk/",
+      "graphemes": [
+        "w",
+        "o",
+        "k",
+        "e"
+      ],
+      "phonemes": [
+        "/w",
+        "oʊ",
+        "k",
+        "-/"
+      ],
+      "phonics": [
+        "/w",
+        "ō",
+        "k",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o-e 發長音 ō;e 不發音"
+    },
+    {
+      "number": "醒來(過去分詞)",
+      "word": "woken",
+      "ipa": "/ˈwoʊkən/",
+      "graphemes": [
+        "w",
+        "o",
+        "k",
+        "e",
+        "n"
+      ],
+      "phonemes": [
+        "/'w",
+        "oʊ",
+        "k",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'w",
+        "ō",
+        "k",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o 在開音節發長音 ō;e 發 schwa"
+    },
+    {
+      "number": "不會；不願意（will not）",
+      "word": "won't",
+      "ipa": "/woʊnt/",
+      "graphemes": [
+        "w",
+        "o",
+        "n",
+        "'",
+        "t"
+      ],
+      "phonemes": [
+        "/w",
+        "oʊ",
+        "n",
+        " ",
+        "t/"
+      ],
+      "phonics": [
+        "/w",
+        "ō",
+        "n",
+        " ",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "audio": "audio/auxi/wont.mp3",
+      "hint": "will not 的不規則縮寫；o 發長母音 o /oʊ/。"
+    },
+    {
+      "number": "編織(過去式)",
+      "word": "wove",
+      "ipa": "/woʊv/",
+      "graphemes": [
+        "w",
+        "o",
+        "v",
+        "e"
+      ],
+      "phonemes": [
+        "/w",
+        "oʊ",
+        "v",
+        "-/"
+      ],
+      "phonics": [
+        "/w",
+        "ō",
+        "v",
+        "-/"
+      ],
+      "tags": [
+        "magic_e"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o-e 發長音 ō;e 不發音"
+    },
+    {
+      "number": "編織(過去分詞)",
+      "word": "woven",
+      "ipa": "/ˈwoʊvən/",
+      "graphemes": [
+        "w",
+        "o",
+        "v",
+        "e",
+        "n"
+      ],
+      "phonemes": [
+        "/'w",
+        "oʊ",
+        "v",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'w",
+        "ō",
+        "v",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o 在開音節發長音 ō;e 發 schwa"
+    },
+    {
+      "number": "寫(過去式)",
+      "word": "wrote",
+      "ipa": "/roʊt/",
+      "graphemes": [
+        "w",
+        "r",
+        "o",
+        "t",
+        "e"
+      ],
+      "phonemes": [
+        "/-",
+        "r",
+        "oʊ",
+        "t",
+        "-/"
+      ],
+      "phonics": [
+        "/-",
+        "r",
+        "ō",
+        "t",
+        "-/"
+      ],
+      "tags": [
+        "magic_e",
+        "silent_consonant"
+      ],
+      "hearts": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "w 不發音;o-e 發長音 ō;e 不發音"
+    },
+    {
+      "number": "🪀 溜溜球",
+      "word": "yo-yo",
+      "ipa": "/ˈjoʊˌjoʊ/",
+      "graphemes": [
+        "y",
+        "o",
+        "-",
+        "y",
+        "o"
+      ],
+      "phonemes": [
+        "/'j",
+        "oʊ",
+        "-",
+        "j",
+        "oʊ/"
+      ],
+      "phonics": [
+        "/'y",
+        "ō",
+        "-",
+        "y",
+        "ō/"
+      ],
+      "tags": [
+        "open",
+        "silent_consonant"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "y 在字首為子音 /y/；o 為開音節長音 /ō/；連字號用 '-'。"
+    },
+    {
+      "number": "🥣 優格",
+      "word": "yogurt",
+      "ipa": "/ˈjoʊɡɚt/",
+      "graphemes": [
+        "y",
+        "o",
+        "g",
+        "ur",
+        "t"
+      ],
+      "phonemes": [
+        "/'j",
+        "oʊ",
+        "ɡ",
+        "ɚ",
+        "t/"
+      ],
+      "phonics": [
+        "/'y",
+        "ō",
+        "ɡ",
+        "er",
+        "t/"
+      ],
+      "tags": [
+        "open"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "o 發 /oʊ/；ur 發 /ɚ/。"
+    },
+    {
+      "number": "🍳 蛋黃",
+      "word": "yolk",
+      "ipa": "/joʊk/",
+      "graphemes": [
+        "y",
+        "o",
+        "l",
+        "k"
+      ],
+      "phonemes": [
+        "/j",
+        "oʊ",
+        "-",
+        "k/"
+      ],
+      "phonics": [
+        "/y",
+        "ō",
+        "-",
+        "k/"
+      ],
+      "tags": [
+        "silent_consonant",
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "hint": "l 不發音（像 folk）；o 發 /oʊ/。"
+    }
+  ]
+}

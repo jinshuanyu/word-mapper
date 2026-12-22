@@ -1,0 +1,2947 @@
+{
+  "items": [
+    {
+      "number": "🐦 鳥",
+      "word": "bird",
+      "ipa": "/bɝd/",
+      "graphemes": [
+        "b",
+        "ir",
+        "d"
+      ],
+      "phonemes": [
+        "/b",
+        "ɝ",
+        "d/"
+      ],
+      "phonics": [
+        "/b",
+        "er",
+        "d/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "ir 發 er /ɝ/。"
+    },
+    {
+      "number": "🎂 生日",
+      "word": "birthday",
+      "ipa": "/ˈbɝθˌdeɪ/",
+      "graphemes": [
+        "b",
+        "ir",
+        "th",
+        "d",
+        "ay"
+      ],
+      "phonemes": [
+        "/'b",
+        "ɝ",
+        "θ",
+        "d",
+        "eɪ/"
+      ],
+      "phonics": [
+        "/'b",
+        "er",
+        "th",
+        "d",
+        "ā/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "birth + day；ir 發 /ɝ/；th 發 /θ/；ay 發 /eɪ/。"
+    },
+    {
+      "number": "🍔 漢堡",
+      "word": "burger",
+      "ipa": "/ˈbɝɡɚ/",
+      "graphemes": [
+        "b",
+        "ur",
+        "g",
+        "er"
+      ],
+      "phonemes": [
+        "/'b",
+        "ɝ",
+        "ɡ",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'b",
+        "er",
+        "ɡ",
+        "er/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ur 與 er 皆發 /ɝ/。"
+    },
+    {
+      "number": "燃燒(原形)",
+      "word": "burn",
+      "ipa": "/bɝn/",
+      "graphemes": [
+        "b",
+        "ur",
+        "n"
+      ],
+      "phonemes": [
+        "/b",
+        "ɝ",
+        "n/"
+      ],
+      "phonics": [
+        "/b",
+        "er",
+        "n/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ur 發 er"
+    },
+    {
+      "number": "燃燒(過去式/過去分詞)",
+      "word": "burnt",
+      "ipa": "/bɝnt/",
+      "graphemes": [
+        "b",
+        "ur",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/b",
+        "ɝ",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/b",
+        "er",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ur 發 er"
+    },
+    {
+      "number": "爆裂(三態相同)",
+      "word": "burst",
+      "ipa": "/bɝst/",
+      "graphemes": [
+        "b",
+        "ur",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/b",
+        "ɝ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/b",
+        "er",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ur 發 er"
+    },
+    {
+      "number": "✅ 確定的",
+      "word": "certain",
+      "ipa": "/ˈsɝtən/",
+      "graphemes": [
+        "c",
+        "er",
+        "t",
+        "ai",
+        "n"
+      ],
+      "phonemes": [
+        "/'s",
+        "ɝ",
+        "t",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'s",
+        "er",
+        "t",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "重音在 cer-；c 發軟音 /s/；ai 弱化發 /ə/。"
+    },
+    {
+      "number": "⛪ 教堂",
+      "word": "church",
+      "ipa": "/tʃɝtʃ/",
+      "graphemes": [
+        "ch",
+        "ur",
+        "ch"
+      ],
+      "phonemes": [
+        "/tʃ",
+        "ɝ",
+        "tʃ/"
+      ],
+      "phonics": [
+        "/ch",
+        "er",
+        "ch/"
+      ],
+      "tags": [
+        "digraph",
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ur 發捲舌音 /er/。"
+    },
+    {
+      "number": "⭕ 圓形",
+      "word": "circle",
+      "ipa": "/ˈsɝkl/",
+      "graphemes": [
+        "c",
+        "ir",
+        "c",
+        "le"
+      ],
+      "phonemes": [
+        "/'s",
+        "ɝ",
+        "k",
+        "əl/"
+      ],
+      "phonics": [
+        "/'s",
+        "er",
+        "k",
+        "əl/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "cle"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "c 接 i 發軟音 /s/，ir 發 /er/，le 發 /l/。"
+    },
+    {
+      "number": "🎪 小丑",
+      "word": "circus clown",
+      "ipa": "/ˈsɝkəs klaʊn/",
+      "graphemes": [
+        "c",
+        "ir",
+        "c",
+        "u",
+        "s",
+        " ",
+        "c",
+        "l",
+        "ow",
+        "n"
+      ],
+      "phonemes": [
+        "/'s",
+        "ɝ",
+        "k",
+        "ə",
+        "s",
+        " ",
+        "k",
+        "l",
+        "aʊ",
+        "n/"
+      ],
+      "phonics": [
+        "/'s",
+        "er",
+        "k",
+        "ə",
+        "s",
+        " ",
+        "k",
+        "l",
+        "ow",
+        "n/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ir 對應 /ɝ/；ow 對應 /aʊ/。"
+    },
+    {
+      "number": "🧾 店員",
+      "word": "clerk",
+      "ipa": "/klɝk/",
+      "graphemes": [
+        "c",
+        "l",
+        "er",
+        "k"
+      ],
+      "phonemes": [
+        "/k",
+        "l",
+        "ɝ",
+        "k/"
+      ],
+      "phonics": [
+        "/k",
+        "l",
+        "er",
+        "k/"
+      ],
+      "tags": [
+        "cluster",
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；cl 為混合音；er 對應 /ɝ/。"
+    },
+    {
+      "number": "💭 關心",
+      "word": "concern",
+      "ipa": "/kənˈsɝn/",
+      "graphemes": [
+        "c",
+        "o",
+        "n",
+        "c",
+        "er",
+        "n"
+      ],
+      "phonemes": [
+        "/k",
+        "ə",
+        "n",
+        "'s",
+        "ɝ",
+        "n/"
+      ],
+      "phonics": [
+        "/k",
+        "ə",
+        "n",
+        "'s",
+        "er",
+        "n/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -cern；er 為 r-controlled；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "💪 勇氣",
+      "word": "courage",
+      "ipa": "/ˈkɝɪdʒ/",
+      "graphemes": [
+        "c",
+        "our",
+        "a",
+        "ge"
+      ],
+      "phonemes": [
+        "/'k",
+        "ɝ",
+        "ɪ",
+        "dʒ/"
+      ],
+      "phonics": [
+        "/'k",
+        "er",
+        "ĭ",
+        "j/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "重音在 cour-；our 對應 /ɝ/（需記）；第二音節 a 發短音 /ĭ/；g 對應 /dʒ/。"
+    },
+    {
+      "number": "🦱 捲曲的（頭髮）",
+      "word": "curly",
+      "ipa": "/ˈkɝli/",
+      "graphemes": [
+        "c",
+        "ur",
+        "l",
+        "y"
+      ],
+      "phonemes": [
+        "/'k",
+        "ɝ",
+        "l",
+        "i/"
+      ],
+      "phonics": [
+        "/'k",
+        "er",
+        "l",
+        "ē/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "ur 發 er /ɝ/；字尾 y 發 /i/。"
+    },
+    {
+      "number": "⌛ 目前",
+      "word": "current",
+      "ipa": "/ˈkɝənt/",
+      "graphemes": [
+        "c",
+        "urr",
+        "e",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/'k",
+        "ɝ",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/'k",
+        "er",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "hint": "urr 發捲舌音 /er/。"
+    },
+    {
+      "number": "🍛 咖哩",
+      "word": "curry",
+      "ipa": "/ˈkɝi/",
+      "graphemes": [
+        "c",
+        "urr",
+        "y"
+      ],
+      "phonemes": [
+        "/'k",
+        "ɝ",
+        "i/"
+      ],
+      "phonics": [
+        "/'k",
+        "er",
+        "ē/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "urr 發 /ɝ/；y 字尾發 /i/。"
+    },
+    {
+      "number": "窗簾",
+      "word": "curtain",
+      "ipa": "/ˈkɝtn/",
+      "graphemes": [
+        "c",
+        "ur",
+        "t",
+        "ai",
+        "n"
+      ],
+      "phonemes": [
+        "/'k",
+        "ɝ",
+        "t",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'k",
+        "er",
+        "t",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "ur 發 /er/；ai 弱化。"
+    },
+    {
+      "number": "🌀 曲線",
+      "word": "curve",
+      "ipa": "/kɝv/",
+      "graphemes": [
+        "c",
+        "ur",
+        "v",
+        "e"
+      ],
+      "phonemes": [
+        "/k",
+        "ɝ",
+        "v",
+        "-/"
+      ],
+      "phonics": [
+        "/k",
+        "er",
+        "v",
+        "-/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；ur 為 r-controlled。"
+    },
+    {
+      "number": "🍮 甜點",
+      "word": "dessert",
+      "ipa": "/dɪˈzɝt/",
+      "graphemes": [
+        "d",
+        "e",
+        "ss",
+        "er",
+        "t"
+      ],
+      "phonemes": [
+        "/d",
+        "ɪ",
+        "'z",
+        "ɝ",
+        "t/"
+      ],
+      "phonics": [
+        "/d",
+        "ĭ",
+        "'z",
+        "er",
+        "t/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "ss 發 /z/；er 發捲舌音 /ɝ/。"
+    },
+    {
+      "number": "🧹 髒的",
+      "word": "dirty",
+      "ipa": "/ˈdɝti/",
+      "graphemes": [
+        "d",
+        "ir",
+        "t",
+        "y"
+      ],
+      "phonemes": [
+        "/'d",
+        "ɝ",
+        "t",
+        "i/"
+      ],
+      "phonics": [
+        "/'d",
+        "er",
+        "t",
+        "ē/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 dir-；ir 為 r-controlled；y 發 /ē/。"
+    },
+    {
+      "number": "🌅 早的",
+      "word": "early",
+      "ipa": "/ˈɝli/",
+      "graphemes": [
+        "ear",
+        "l",
+        "y"
+      ],
+      "phonemes": [
+        "/'ɝ",
+        "l",
+        "i/"
+      ],
+      "phonics": [
+        "/'er",
+        "l",
+        "ē/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        1,
+        0,
+        0
+      ],
+      "hint": "ear 發捲舌音 /er/。"
+    },
+    {
+      "number": "💰➕ 賺取",
+      "word": "earn",
+      "ipa": "/ɝn/",
+      "graphemes": [
+        "ear",
+        "n"
+      ],
+      "phonemes": [
+        "/ɝ",
+        "n/"
+      ],
+      "phonics": [
+        "/er",
+        "n/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        1,
+        0
+      ],
+      "hint": "ear 發捲舌音 /er/。"
+    },
+    {
+      "number": "🜨 地球",
+      "word": "Earth",
+      "ipa": "/ɝθ/",
+      "graphemes": [
+        "Ear",
+        "th"
+      ],
+      "phonemes": [
+        "/ɝ",
+        "θ/"
+      ],
+      "phonics": [
+        "/er",
+        "th/"
+      ],
+      "tags": [
+        "irregular",
+        "digraph"
+      ],
+      "hearts": [
+        1,
+        0
+      ],
+      "hint": "Ear 不規則發捲舌音 /er/。"
+    },
+    {
+      "number": "🌋 地震",
+      "word": "earthquake",
+      "ipa": "/ˈɝθkweɪk/",
+      "graphemes": [
+        "ear",
+        "th",
+        "qu",
+        "a",
+        "k",
+        "e"
+      ],
+      "phonemes": [
+        "/'ɝ",
+        "θ",
+        "kw",
+        "eɪ",
+        "k",
+        "-/"
+      ],
+      "phonics": [
+        "/'er",
+        "th",
+        "kw",
+        "ā",
+        "k",
+        "-/"
+      ],
+      "tags": [
+        "irregular",
+        "digraph"
+      ],
+      "hearts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "qu 對應 /kw/；a_e 對應 /eɪ/（ā）；e 不發音。"
+    },
+    {
+      "number": "1st 第一",
+      "word": "first",
+      "ipa": "/fɝst/",
+      "graphemes": [
+        "f",
+        "ir",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/f",
+        "ɝ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/f",
+        "er",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "cluster"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "重音在 /ɝ/；ir 發 er /ɝ/。"
+    },
+    {
+      "number": "毛皮",
+      "word": "fur",
+      "ipa": "/fɝ/",
+      "graphemes": [
+        "f",
+        "ur"
+      ],
+      "phonemes": [
+        "/f",
+        "ɝ/"
+      ],
+      "phonics": [
+        "/f",
+        "er/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false
+      ],
+      "hint": "ur 發 er /ɝ/。"
+    },
+    {
+      "number": "🪑 家具",
+      "word": "furniture",
+      "ipa": "/ˈfɝnɪtʃɚ/",
+      "graphemes": [
+        "f",
+        "ur",
+        "n",
+        "i",
+        "t",
+        "ure"
+      ],
+      "phonemes": [
+        "/'f",
+        "ɝ",
+        "n",
+        "ɪ",
+        "tʃ",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'f",
+        "er",
+        "n",
+        "ĭ",
+        "ch",
+        "er/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "hint": "ur 在重音節發 /er/。"
+    },
+    {
+      "number": "德國",
+      "word": "Germany",
+      "ipa": "/ˈdʒɝməni/",
+      "graphemes": [
+        "G",
+        "er",
+        "m",
+        "a",
+        "n",
+        "y"
+      ],
+      "phonemes": [
+        "/'dʒ",
+        "ɝ",
+        "m",
+        "ə",
+        "n",
+        "i/"
+      ],
+      "phonics": [
+        "/'-j",
+        "er",
+        "m",
+        "ə",
+        "n",
+        "ē/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 Ger-；g 在 e 前為軟音（對應 /-j/）；er 為捲舌音 /er/；a 弱化為 /ə/；字尾 y 發 /ē/。"
+    },
+    {
+      "number": "👧🏻女孩",
+      "word": "girl",
+      "ipa": "/ɡɝl/",
+      "graphemes": [
+        "g",
+        "ir",
+        "l"
+      ],
+      "phonemes": [
+        "/ɡ",
+        "ɝ",
+        "l/"
+      ],
+      "phonics": [
+        "/ɡ",
+        "er",
+        "l/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "ir 發 er /ɝ/。"
+    },
+    {
+      "number": "聽到(過去式/過去分詞)",
+      "word": "heard",
+      "ipa": "/hɝd/",
+      "graphemes": [
+        "h",
+        "ear",
+        "d"
+      ],
+      "phonemes": [
+        "/h",
+        "ɝ",
+        "d/"
+      ],
+      "phonics": [
+        "/h",
+        "er",
+        "d/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "ear 發 er(不規則)"
+    },
+    {
+      "number": "她（受格）/ 她的（所有格）",
+      "word": "her",
+      "ipa": "/hɝ/",
+      "graphemes": [
+        "h",
+        "er"
+      ],
+      "phonemes": [
+        "/h",
+        "ɝ/"
+      ],
+      "phonics": [
+        "/h",
+        "er/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false
+      ],
+      "hint": "er 發 /ɝ/。"
+    },
+    {
+      "number": "🐄 獸群",
+      "word": "herd",
+      "ipa": "/hɝd/",
+      "graphemes": [
+        "h",
+        "er",
+        "d"
+      ],
+      "phonemes": [
+        "/h",
+        "ɝ",
+        "d/"
+      ],
+      "phonics": [
+        "/h",
+        "er",
+        "d/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "er 發 /ɝ/。"
+    },
+    {
+      "number": "她的（所有格代名詞）",
+      "word": "hers",
+      "ipa": "/hɝz/",
+      "graphemes": [
+        "h",
+        "er",
+        "s"
+      ],
+      "phonemes": [
+        "/h",
+        "ɝ",
+        "z/"
+      ],
+      "phonics": [
+        "/h",
+        "er",
+        "z/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        true
+      ],
+      "hint": "er 發 /ɝ/；字尾 s 發 /z/。"
+    },
+    {
+      "number": "⏰ 趕快",
+      "word": "hurry",
+      "ipa": "/ˈhɝi/",
+      "graphemes": [
+        "h",
+        "u",
+        "rr",
+        "y"
+      ],
+      "phonemes": [
+        "/'h",
+        "ɝ",
+        "r",
+        "i/"
+      ],
+      "phonics": [
+        "/'h",
+        "er",
+        "r",
+        "ē/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 hur-；ur 為 r-controlled；y 字尾發 /i/。"
+    },
+    {
+      "number": "傷害(三態相同)",
+      "word": "hurt",
+      "ipa": "/hɝt/",
+      "graphemes": [
+        "h",
+        "ur",
+        "t"
+      ],
+      "phonemes": [
+        "/h",
+        "ɝ",
+        "t/"
+      ],
+      "phonics": [
+        "/h",
+        "er",
+        "t/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ur 發 er"
+    },
+    {
+      "number": "📰 記者",
+      "word": "journalist",
+      "ipa": "/ˈdʒɝnəlɪst/",
+      "graphemes": [
+        "j",
+        "our",
+        "n",
+        "a",
+        "l",
+        "i",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/'dʒ",
+        "ɝ",
+        "n",
+        "ə",
+        "l",
+        "ɪ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/'-j",
+        "er",
+        "n",
+        "ə",
+        "l",
+        "ĭ",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "our 在此對應 /ɝ/（需記）；a 弱化 /ə/。"
+    },
+    {
+      "number": "📚 學習",
+      "word": "learn",
+      "ipa": "/lɝn/",
+      "graphemes": [
+        "l",
+        "ear",
+        "n"
+      ],
+      "phonemes": [
+        "/l",
+        "ɝ",
+        "n/"
+      ],
+      "phonics": [
+        "/l",
+        "er",
+        "n/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；ear 為 r-controlled；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "☿️ 水星",
+      "word": "Mercury",
+      "ipa": "/ˈmɝkjəri/",
+      "graphemes": [
+        "M",
+        "er",
+        "c",
+        "u",
+        "r",
+        "y"
+      ],
+      "phonemes": [
+        "/'m",
+        "ɝ",
+        "k",
+        "jə",
+        "r",
+        "i/"
+      ],
+      "phonics": [
+        "/'m",
+        "er",
+        "k",
+        "yə",
+        "r",
+        "ē/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "er 發 /er/；u 發 /yə/；y 發 /ē/。"
+    },
+    {
+      "number": "🔀 併入；合併",
+      "word": "merge",
+      "ipa": "/mɝdʒ/",
+      "graphemes": [
+        "m",
+        "er",
+        "ge"
+      ],
+      "phonemes": [
+        "/m",
+        "ɝ",
+        "dʒ/"
+      ],
+      "phonics": [
+        "/m",
+        "er",
+        "-j/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "er 發捲舌音 /ɝ/；r 後面的 /dʒ/ 拼成 ge，字尾 e 不發音。"
+    },
+    {
+      "number": "😰 緊張的",
+      "word": "nervous",
+      "ipa": "/ˈnɝvəs/",
+      "graphemes": [
+        "n",
+        "er",
+        "v",
+        "ou",
+        "s"
+      ],
+      "phonemes": [
+        "/'n",
+        "ɝ",
+        "v",
+        "ə",
+        "s/"
+      ],
+      "phonics": [
+        "/'n",
+        "er",
+        "v",
+        "ə",
+        "s/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "er 發 /ɝ/；ou 發 /ə/。"
+    },
+    {
+      "number": "👩‍⚕️ 護士",
+      "word": "nurse",
+      "ipa": "/nɝs/",
+      "graphemes": [
+        "n",
+        "ur",
+        "s",
+        "e"
+      ],
+      "phonemes": [
+        "/n",
+        "ɝ",
+        "s",
+        "-/"
+      ],
+      "phonics": [
+        "/n",
+        "er",
+        "s",
+        "-/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "hint": "ur 發 er /ɝ/；s 後面字尾補靜音 e。"
+    },
+    {
+      "number": "🦪 珍珠",
+      "word": "pearl",
+      "ipa": "/pɝl/",
+      "graphemes": [
+        "p",
+        "ear",
+        "l"
+      ],
+      "phonemes": [
+        "/p",
+        "ɝ",
+        "l/"
+      ],
+      "phonics": [
+        "/p",
+        "er",
+        "l/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "ear 這裡發 /ɝ/（像 learn）。"
+    },
+    {
+      "number": "💯 完美的",
+      "word": "perfect",
+      "ipa": "/ˈpɝfɛkt/",
+      "graphemes": [
+        "p",
+        "er",
+        "f",
+        "e",
+        "c",
+        "t"
+      ],
+      "phonemes": [
+        "/'p",
+        "ɝ",
+        "f",
+        "ɛ",
+        "k",
+        "t/"
+      ],
+      "phonics": [
+        "/'p",
+        "er",
+        "f",
+        "ĕ",
+        "k",
+        "t/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 per-；er 在重音音節 r-controlled；第二音節閉音節。"
+    },
+    {
+      "number": "💇 燙髮",
+      "word": "perm",
+      "ipa": "/pɝm/",
+      "graphemes": [
+        "p",
+        "er",
+        "m"
+      ],
+      "phonemes": [
+        "/p",
+        "ɝ",
+        "m/"
+      ],
+      "phonics": [
+        "/p",
+        "er",
+        "m/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "er 發 /ɝ/。"
+    },
+    {
+      "number": "🧍🏻人",
+      "word": "person",
+      "ipa": "/ˈpɝ.sən/",
+      "graphemes": [
+        "p",
+        "er",
+        "s",
+        "o",
+        "n"
+      ],
+      "phonemes": [
+        "/'p",
+        "ɝ",
+        "s",
+        "ə",
+        "n/"
+      ],
+      "phonics": [
+        "/'p",
+        "er",
+        "s",
+        "ə",
+        "n/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "er 發 /ɝ/。"
+    },
+    {
+      "number": "👤 個人的",
+      "word": "personal",
+      "ipa": "/ˈpɝsənəl/",
+      "graphemes": [
+        "p",
+        "er",
+        "s",
+        "o",
+        "n",
+        "a",
+        "l"
+      ],
+      "phonemes": [
+        "/'p",
+        "ɝ",
+        "s",
+        "ə",
+        "n",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'p",
+        "er",
+        "s",
+        "ə",
+        "n",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 per-；er 在重音音節 r-controlled；-al 字尾。"
+    },
+    {
+      "number": "🟣 紫色；紫色的",
+      "word": "purple",
+      "ipa": "/ˈpɝpəl/",
+      "graphemes": [
+        "p",
+        "ur",
+        "p",
+        "le"
+      ],
+      "phonemes": [
+        "/'p",
+        "ɝ",
+        "p",
+        "əl/"
+      ],
+      "phonics": [
+        "/'p",
+        "er",
+        "p",
+        "əl/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "cle"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "ur 發 er /ɝ/。"
+    },
+    {
+      "number": "🎯 目的",
+      "word": "purpose",
+      "ipa": "/ˈpɝpəs/",
+      "graphemes": [
+        "p",
+        "ur",
+        "p",
+        "o",
+        "s",
+        "e"
+      ],
+      "phonemes": [
+        "/'p",
+        "ɝ",
+        "p",
+        "ə",
+        "s",
+        "-/"
+      ],
+      "phonics": [
+        "/'p",
+        "er",
+        "p",
+        "ə",
+        "s",
+        "-/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 pur-；ur 為 r-controlled；o 弱化為 /ə/。"
+    },
+    {
+      "number": "👛 錢包（女用小包）",
+      "word": "purse",
+      "ipa": "/pɝs/",
+      "graphemes": [
+        "p",
+        "ur",
+        "s",
+        "e"
+      ],
+      "phonemes": [
+        "/p",
+        "ɝ",
+        "s",
+        "-/"
+      ],
+      "phonics": [
+        "/p",
+        "er",
+        "s",
+        "-/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "hint": "ur 發 er /ɝ/；字尾 e 不發音。"
+    },
+    {
+      "number": "↩️ 返回",
+      "word": "return",
+      "ipa": "/rɪˈtɝn/",
+      "graphemes": [
+        "r",
+        "e",
+        "t",
+        "ur",
+        "n"
+      ],
+      "phonemes": [
+        "/r",
+        "ɪ",
+        "'t",
+        "ɝ",
+        "n/"
+      ],
+      "phonics": [
+        "/r",
+        "ĭ",
+        "'t",
+        "er",
+        "n/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 -turn；ur 為 r-controlled；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "🔍 搜尋",
+      "word": "search",
+      "ipa": "/sɝtʃ/",
+      "graphemes": [
+        "s",
+        "ear",
+        "ch"
+      ],
+      "phonemes": [
+        "/s",
+        "ɝ",
+        "tʃ/"
+      ],
+      "phonics": [
+        "/s",
+        "er",
+        "ch/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "digraph"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；ear 為 r-controlled；ch 為 digraph；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "🧹 佣人",
+      "word": "servant",
+      "ipa": "/ˈsɝvənt/",
+      "graphemes": [
+        "s",
+        "er",
+        "v",
+        "a",
+        "n",
+        "t"
+      ],
+      "phonemes": [
+        "/'s",
+        "ɝ",
+        "v",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "phonics": [
+        "/'s",
+        "er",
+        "v",
+        "ə",
+        "n",
+        "t/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "suffix",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 ser；er 對應 /ɝ/；a 弱化 /ə/；-ant 字尾。"
+    },
+    {
+      "number": "🍽 服務",
+      "word": "serve",
+      "ipa": "/sɝv/",
+      "graphemes": [
+        "s",
+        "er",
+        "v",
+        "e"
+      ],
+      "phonemes": [
+        "/s",
+        "ɝ",
+        "v",
+        "-/"
+      ],
+      "phonics": [
+        "/s",
+        "er",
+        "v",
+        "-/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "hint": "單音節；er 為 r-controlled；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "🛎️ 服務",
+      "word": "service",
+      "ipa": "/ˈsɝvɪs/",
+      "graphemes": [
+        "s",
+        "er",
+        "v",
+        "i",
+        "ce"
+      ],
+      "phonemes": [
+        "/'s",
+        "ɝ",
+        "v",
+        "ɪ",
+        "s/"
+      ],
+      "phonics": [
+        "/'s",
+        "er",
+        "v",
+        "ĭ",
+        "s/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "重音在 ser-；er 發 /ɝ/；ce 發 /s/。"
+    },
+    {
+      "number": "👔 襯衫",
+      "word": "shirt",
+      "ipa": "/ʃɝt/",
+      "graphemes": [
+        "sh",
+        "ir",
+        "t"
+      ],
+      "phonemes": [
+        "/ʃ",
+        "ɝ",
+        "t/"
+      ],
+      "phonics": [
+        "/sh",
+        "er",
+        "t/"
+      ],
+      "tags": [
+        "digraph",
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "ir 發 er /ɝ/。"
+    },
+    {
+      "number": "👨 先生(敬稱)",
+      "word": "sir",
+      "ipa": "/sɝ/",
+      "graphemes": [
+        "s",
+        "ir"
+      ],
+      "phonemes": [
+        "/s",
+        "ɝ/"
+      ],
+      "phonics": [
+        "/s",
+        "er/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "ir 發 /ɝ/。"
+    },
+    {
+      "number": "👗 裙子",
+      "word": "skirt",
+      "ipa": "/skɝt/",
+      "graphemes": [
+        "s",
+        "k",
+        "ir",
+        "t"
+      ],
+      "phonemes": [
+        "/s",
+        "k",
+        "ɝ",
+        "t/"
+      ],
+      "phonics": [
+        "/s",
+        "k",
+        "er",
+        "t/"
+      ],
+      "tags": [
+        "cluster",
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "sk- 連讀時，k 音如 ㄍ；ir 發 er /ɝ/。"
+    },
+    {
+      "number": "🐿 松鼠",
+      "word": "squirrel",
+      "ipa": "/ˈskwɝəl/",
+      "graphemes": [
+        "s",
+        "qu",
+        "irr",
+        "e",
+        "l"
+      ],
+      "phonemes": [
+        "/'s",
+        "kw",
+        "ɝ",
+        "ə",
+        "l/"
+      ],
+      "phonics": [
+        "/'s",
+        "kw",
+        "er",
+        "ə",
+        "l/"
+      ],
+      "tags": [
+        "cluster",
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "hint": "squ- 發 /skw/；ir 在此發 er /ɝ/；後半 -rel 弱讀 /rəl/。"
+    },
+    {
+      "number": "🥄 攪拌",
+      "word": "stir",
+      "ipa": "/stɝ/",
+      "graphemes": [
+        "s",
+        "t",
+        "ir"
+      ],
+      "phonemes": [
+        "/s",
+        "t",
+        "ɝ/"
+      ],
+      "phonics": [
+        "/s",
+        "t",
+        "er/"
+      ],
+      "tags": [
+        "cluster",
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ir 發 /ɝ/。"
+    },
+    {
+      "number": "🏄 衝浪",
+      "word": "surf",
+      "ipa": "/sɝf/",
+      "graphemes": [
+        "s",
+        "ur",
+        "f"
+      ],
+      "phonemes": [
+        "/s",
+        "ɝ",
+        "f/"
+      ],
+      "phonics": [
+        "/s",
+        "er",
+        "f/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "ur 對應 /er/（捲舌音）。"
+    },
+    {
+      "number": "🏄 衝浪",
+      "word": "surfing",
+      "ipa": "/ˈsɝfɪŋ/",
+      "graphemes": [
+        "s",
+        "ur",
+        "f",
+        "i",
+        "ng"
+      ],
+      "phonemes": [
+        "/'s",
+        "ɝ",
+        "f",
+        "ɪ",
+        "ŋ/"
+      ],
+      "phonics": [
+        "/'s",
+        "er",
+        "f",
+        "ĭ",
+        "ŋ/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "digraph",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "surf + ing；ur 發 /ɝ/。"
+    },
+    {
+      "number": "姓氏",
+      "word": "surname",
+      "ipa": "/ˈsɝneɪm/",
+      "graphemes": [
+        "s",
+        "ur",
+        "n",
+        "a",
+        "m",
+        "e"
+      ],
+      "phonemes": [
+        "/'s",
+        "ɝ",
+        "n",
+        "eɪ",
+        "m",
+        "-/"
+      ],
+      "phonics": [
+        "/'s",
+        "er",
+        "n",
+        "ā",
+        "m",
+        "-/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "sur + name；ur 發 er /ɝ/；a_e：a 發長母音 a /eɪ/，e 不發音。"
+    },
+    {
+      "number": "📆 學期；術語",
+      "word": "term",
+      "ipa": "/tɝm/",
+      "graphemes": [
+        "t",
+        "er",
+        "m"
+      ],
+      "phonemes": [
+        "/t",
+        "ɝ",
+        "m/"
+      ],
+      "phonics": [
+        "/t",
+        "er",
+        "m/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "er 發 /ɝ/。"
+    },
+    {
+      "number": "3rd 第三",
+      "word": "third",
+      "ipa": "/θɝd/",
+      "graphemes": [
+        "th",
+        "ir",
+        "d"
+      ],
+      "phonemes": [
+        "/θ",
+        "ɝ",
+        "d/"
+      ],
+      "phonics": [
+        "/th",
+        "er",
+        "d/"
+      ],
+      "tags": [
+        "digraph",
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        false
+      ],
+      "hint": "重音在 /ɝ/；ir 發 er /ɝ/；th 發無聲吐舌音 /θ/。"
+    },
+    {
+      "number": "🥵 口渴的",
+      "word": "thirsty",
+      "ipa": "/ˈθɝsti/",
+      "graphemes": [
+        "th",
+        "ir",
+        "s",
+        "t",
+        "y"
+      ],
+      "phonemes": [
+        "/'θ",
+        "ɝ",
+        "s",
+        "t",
+        "i/"
+      ],
+      "phonics": [
+        "/'th",
+        "er",
+        "s",
+        "t",
+        "ē/"
+      ],
+      "tags": [
+        "digraph",
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "ir 發 /ɝ/；y 字尾發 /i/。"
+    },
+    {
+      "number": 13,
+      "word": "thirteen",
+      "ipa": "/ˈθɝ.tiːn/",
+      "graphemes": [
+        "th",
+        "ir",
+        "t",
+        "ee",
+        "n"
+      ],
+      "phonemes": [
+        "/θ",
+        "ɝ",
+        "'t",
+        "i",
+        "n/"
+      ],
+      "phonics": [
+        "/th",
+        "er",
+        "'t",
+        "ē",
+        "n/"
+      ],
+      "tags": [
+        "digraph",
+        "vowel_team"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "th 發無聲吐舌音 /θ/。"
+    },
+    {
+      "number": 30,
+      "word": "thirty",
+      "ipa": "/ˈθɝti/",
+      "graphemes": [
+        "th",
+        "ir",
+        "t",
+        "y"
+      ],
+      "phonemes": [
+        "/'θ",
+        "ɝ",
+        "t",
+        "i/"
+      ],
+      "phonics": [
+        "/'th",
+        "er",
+        "t",
+        "ē/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "digraph"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "th 發無聲吐舌音 /θ/；ir 發 er /ɝ/；字尾 y 發長母音 e /i/。"
+    },
+    {
+      "number": "🟢 星期四",
+      "word": "Thursday",
+      "ipa": "/ˈθɝzdeɪ/",
+      "graphemes": [
+        "Th",
+        "ur",
+        "s",
+        "d",
+        "ay"
+      ],
+      "phonemes": [
+        "/'θ",
+        "ɝ",
+        "z",
+        "d",
+        "eɪ/"
+      ],
+      "phonics": [
+        "/'th",
+        "er",
+        "z",
+        "d",
+        "ā/"
+      ],
+      "tags": [
+        "digraph",
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "th 發無聲 /th/；ur 發 /er/；s 發 /z/。"
+    },
+    {
+      "number": "🦃 火雞",
+      "word": "turkey",
+      "ipa": "/ˈtɝki/",
+      "graphemes": [
+        "t",
+        "ur",
+        "k",
+        "ey"
+      ],
+      "phonemes": [
+        "/'t",
+        "ɝ",
+        "k",
+        "i/"
+      ],
+      "phonics": [
+        "/'t",
+        "er",
+        "k",
+        "ē/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "hint": "ur 發 er /ɝ/；ey 發長母音 e /i/。"
+    },
+    {
+      "number": "🔄 轉",
+      "word": "turn",
+      "ipa": "/tɝn/",
+      "graphemes": [
+        "t",
+        "ur",
+        "n"
+      ],
+      "phonemes": [
+        "/t",
+        "ɝ",
+        "n/"
+      ],
+      "phonics": [
+        "/t",
+        "er",
+        "n/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "單音節；ur 為 r-controlled；字尾有聲子音加 -ed 發 /d/。"
+    },
+    {
+      "number": "🐢 烏龜",
+      "word": "turtle",
+      "ipa": "/ˈtɝtəl/",
+      "graphemes": [
+        "t",
+        "ur",
+        "t",
+        "le"
+      ],
+      "phonemes": [
+        "/'t",
+        "ɝ",
+        "t",
+        "əl/"
+      ],
+      "phonics": [
+        "/'t",
+        "er",
+        "t",
+        "əl/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "cle"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "ur 發 er /ɝ/；-le 發 /əl/。"
+    },
+    {
+      "number": "21st 第二十一",
+      "word": "twenty-first",
+      "ipa": "/ˌtwɛntiˈfɝst/",
+      "graphemes": [
+        "t",
+        "w",
+        "e",
+        "n",
+        "t",
+        "y",
+        "-",
+        "f",
+        "ir",
+        "s",
+        "t"
+      ],
+      "phonemes": [
+        "/t",
+        "w",
+        "ɛ",
+        "n",
+        "t",
+        "i",
+        "-",
+        "'f",
+        "ɝ",
+        "s",
+        "t/"
+      ],
+      "phonics": [
+        "/t",
+        "w",
+        "ĕ",
+        "n",
+        "t",
+        "ē",
+        "-",
+        "'f",
+        "er",
+        "s",
+        "t/"
+      ],
+      "tags": [
+        "cluster",
+        "rcontrolled",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "hint": "重音在 second part「first」的 /ɝ/；ir 發 er /ɝ/；twenty + first 合成。"
+    },
+    {
+      "number": "🎓 大學",
+      "word": "university",
+      "ipa": "/ˌjunəˈvɝsəti/",
+      "graphemes": [
+        "u",
+        "n",
+        "i",
+        "v",
+        "er",
+        "s",
+        "i",
+        "t",
+        "y"
+      ],
+      "phonemes": [
+        "/ju",
+        "n",
+        "ə",
+        "'v",
+        "ɝ",
+        "s",
+        "ə",
+        "t",
+        "i/"
+      ],
+      "phonics": [
+        "/yū",
+        "n",
+        "ə",
+        "'v",
+        "er",
+        "s",
+        "ə",
+        "t",
+        "ē/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "er 在重音節發 /ɝ/。"
+    },
+    {
+      "number": "💪 衝動；催促",
+      "word": "urge",
+      "ipa": "/ɝdʒ/",
+      "graphemes": [
+        "ur",
+        "ge"
+      ],
+      "phonemes": [
+        "/ɝ",
+        "dʒ/"
+      ],
+      "phonics": [
+        "/er",
+        "-j/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        0
+      ],
+      "hint": "ur 發捲舌音 /ɝ/；r 後面的 /dʒ/ 拼成 ge，字尾 e 不發音。"
+    },
+    {
+      "number": "是（過去式；複數/第二人稱單數）",
+      "word": "were",
+      "ipa": "/wɝ/",
+      "graphemes": [
+        "w",
+        "ere"
+      ],
+      "phonemes": [
+        "/w",
+        "ɝ/"
+      ],
+      "phonics": [
+        "/w",
+        "er/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        false,
+        true
+      ],
+      "hint": "er 發 /ɝ/；字尾 e 不發音。"
+    },
+    {
+      "number": "不是（were not）",
+      "word": "weren't",
+      "ipa": "/wɝnt/",
+      "graphemes": [
+        "w",
+        "ere",
+        "n",
+        "'",
+        "t"
+      ],
+      "phonemes": [
+        "/w",
+        "ɝ",
+        "n",
+        " ",
+        "t/"
+      ],
+      "phonics": [
+        "/w",
+        "er",
+        "n",
+        " ",
+        "t/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster",
+        "silent_consonant"
+      ],
+      "hearts": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "audio": "audio/be/werent.mp3",
+      "hint": "were + not；er 發 er /ɝ/；e 與 ' 不發音。"
+    },
+    {
+      "number": "🔤 單字",
+      "word": "word",
+      "ipa": "/wɝd/",
+      "graphemes": [
+        "w",
+        "or",
+        "d"
+      ],
+      "phonemes": [
+        "/w",
+        "ɝ",
+        "d/"
+      ],
+      "phonics": [
+        "/w",
+        "er",
+        "d/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "w 後面的 or 發 /ɝ/（像 work、world）。"
+    },
+    {
+      "number": "💼 工作",
+      "word": "work",
+      "ipa": "/wɝk/",
+      "graphemes": [
+        "w",
+        "or",
+        "k"
+      ],
+      "phonemes": [
+        "/w",
+        "ɝ",
+        "k/"
+      ],
+      "phonics": [
+        "/w",
+        "er",
+        "k/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0
+      ],
+      "hint": "單音節；or 對應 /ɝ/（需記）；字尾無聲子音加 -ed 發 /t/。"
+    },
+    {
+      "number": "📓 習作",
+      "word": "workbook",
+      "ipa": "/ˈwɝkbʊk/",
+      "graphemes": [
+        "w",
+        "or",
+        "k",
+        "b",
+        "oo",
+        "k"
+      ],
+      "phonemes": [
+        "/'w",
+        "ɝ",
+        "k",
+        "b",
+        "ʊ",
+        "k/"
+      ],
+      "phonics": [
+        "/'w",
+        "er",
+        "k",
+        "b",
+        "oo",
+        "k/"
+      ],
+      "tags": [
+        "rcontrolled"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hint": "or 在 w 後發 /er/。"
+    },
+    {
+      "number": "🧑‍🏭 工人",
+      "word": "worker",
+      "ipa": "/ˈwɝkɚ/",
+      "graphemes": [
+        "w",
+        "or",
+        "k",
+        "er"
+      ],
+      "phonemes": [
+        "/'w",
+        "ɝ",
+        "k",
+        "ɚ/"
+      ],
+      "phonics": [
+        "/'w",
+        "er",
+        "k",
+        "er/"
+      ],
+      "tags": [
+        "irregular",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "重音在 wor-；or 對應 /ɝ/（需記）；-er 字尾。"
+    },
+    {
+      "number": "世界",
+      "word": "world",
+      "ipa": "/wɝld/",
+      "graphemes": [
+        "w",
+        "or",
+        "l",
+        "d"
+      ],
+      "phonemes": [
+        "/w",
+        "ɝ",
+        "l",
+        "d/"
+      ],
+      "phonics": [
+        "/w",
+        "er",
+        "l",
+        "d/"
+      ],
+      "tags": [
+        "irregular",
+        "cluster"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "or 在 w 後面常對應捲舌音 /er/。"
+    },
+    {
+      "number": "🪱 蠕蟲",
+      "word": "worm",
+      "ipa": "/wɝm/",
+      "graphemes": [
+        "w",
+        "or",
+        "m"
+      ],
+      "phonemes": [
+        "/w",
+        "ɝ",
+        "m/"
+      ],
+      "phonics": [
+        "/w",
+        "er",
+        "m/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        false,
+        true,
+        false
+      ],
+      "hint": "or 發 er /ɝ/。"
+    },
+    {
+      "number": "😟 擔心的",
+      "word": "worried",
+      "ipa": "/ˈwɝid/",
+      "graphemes": [
+        "w",
+        "orr",
+        "ie",
+        "d"
+      ],
+      "phonemes": [
+        "/'w",
+        "ɝ",
+        "i",
+        "d/"
+      ],
+      "phonics": [
+        "/'w",
+        "er",
+        "ē",
+        "d/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "hint": "worry 的 y 改 i 加 ed；w 後的 or 發 /ɝ/。"
+    },
+    {
+      "number": "😰 擔心",
+      "word": "worry",
+      "ipa": "/ˈwɝi/",
+      "graphemes": [
+        "w",
+        "o",
+        "rr",
+        "y"
+      ],
+      "phonemes": [
+        "/'w",
+        "ɝ",
+        "r",
+        "i/"
+      ],
+      "phonics": [
+        "/'w",
+        "er",
+        "r",
+        "ē/"
+      ],
+      "tags": [
+        "irregular"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "hint": "重音在 wor-；o 對應 /ɜ/（需記）；or 為 r-controlled；y 字尾發 /i/。"
+    },
+    {
+      "number": "🗑️ 無價值的",
+      "word": "worthless",
+      "ipa": "/ˈwɝθləs/",
+      "graphemes": [
+        "w",
+        "or",
+        "th",
+        "l",
+        "e",
+        "ss"
+      ],
+      "phonemes": [
+        "/'w",
+        "ɝ",
+        "θ",
+        "l",
+        "ə",
+        "s/"
+      ],
+      "phonics": [
+        "/'w",
+        "er",
+        "th",
+        "l",
+        "ə",
+        "s/"
+      ],
+      "tags": [
+        "rcontrolled",
+        "digraph",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "hint": "worth + less；w 後的 or 發 /ɝ/。"
+    }
+  ]
+}
