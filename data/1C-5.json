@@ -1149,6 +1149,97 @@
         0
       ],
       "hint": "rain + ed；n 後的 ed 發 /d/。"
+    },
+    {
+      "number": "🕊️ 鴿子咕咕叫；輕聲說（過去式）",
+      "word": "cooed",
+      "ipa": "/kud/",
+      "graphemes": [
+        "c",
+        "oo",
+        "ed"
+      ],
+      "phonemes": [
+        "/k",
+        "u",
+        "d/"
+      ],
+      "phonics": [
+        "/k",
+        "ū",
+        "d/"
+      ],
+      "tags": [
+        "vowel_team",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "coo + ed；oo 發長母音 u /u/；母音後的 ed 發 /d/。"
+    },
+    {
+      "number": "👋 發出噓聲趕走（過去式）",
+      "word": "shooed",
+      "ipa": "/ʃud/",
+      "graphemes": [
+        "sh",
+        "oo",
+        "ed"
+      ],
+      "phonemes": [
+        "/ʃ",
+        "u",
+        "d/"
+      ],
+      "phonics": [
+        "/sh",
+        "ū",
+        "d/"
+      ],
+      "tags": [
+        "digraph",
+        "vowel_team",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "shoo + ed；sh 發 /ʃ/；oo 發長母音 u /u/；母音後的 ed 發 /d/。"
+    },
+    {
+      "number": "💐 追求；爭取（過去式）",
+      "word": "wooed",
+      "ipa": "/wud/",
+      "graphemes": [
+        "w",
+        "oo",
+        "ed"
+      ],
+      "phonemes": [
+        "/w",
+        "u",
+        "d/"
+      ],
+      "phonics": [
+        "/w",
+        "ū",
+        "d/"
+      ],
+      "tags": [
+        "vowel_team",
+        "suffix"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "woo + ed；oo 發長母音 u /u/；母音後的 ed 發 /d/。"
     }
   ]
 }

@@ -932,6 +932,35 @@
         0
       ],
       "hint": "dress 的複數：ss 後加 es，多一個音節發 /ɪz/。"
+    },
+    {
+      "number": "🥾 靴子（單數）",
+      "word": "boot",
+      "ipa": "/but/",
+      "graphemes": [
+        "b",
+        "oo",
+        "t"
+      ],
+      "phonemes": [
+        "/b",
+        "u",
+        "t/"
+      ],
+      "phonics": [
+        "/b",
+        "ū",
+        "t/"
+      ],
+      "tags": [
+        "vowel_team"
+      ],
+      "hearts": [
+        0,
+        0,
+        0
+      ],
+      "hint": "oo 發長母音 u /u/。"
     }
   ]
 }

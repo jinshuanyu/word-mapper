@@ -340,6 +340,41 @@
         0
       ],
       "hint": "what + is；wh 發 /w/；a 發 /ʌ/；' 不發音。"
+    },
+    {
+      "number": "誰會；誰已經",
+      "word": "who'd",
+      "ipa": "/hud/",
+      "graphemes": [
+        "wh",
+        "o",
+        "'",
+        "d"
+      ],
+      "phonemes": [
+        "/h",
+        "u",
+        "-",
+        "d/"
+      ],
+      "phonics": [
+        "/h",
+        "ū",
+        "-",
+        "d/"
+      ],
+      "tags": [
+        "irregular",
+        "digraph"
+      ],
+      "hearts": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "audio": "audio/wh-words/whod.mp3",
+      "hint": "who + would 或 who + had；wh 發 /h/；o 發長母音 u /u/；' 不發音。"
     }
   ]
 }
